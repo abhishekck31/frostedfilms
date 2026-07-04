@@ -156,8 +156,8 @@ export default function Hero() {
             className="mt-6 max-w-[500px] text-lg leading-[1.7] text-muted lg:mx-0 mx-auto"
           >
             Since 2018, FrostedFilms has been Bengaluru&apos;s trusted name for
-            Frosted Films, Sun Control Films, Decorative Glass Films, Heat
-            Control Films and more — crafted for homes, offices, and apartments.
+            Frosted Films, Sun Protection Films, Decorative Glass Screens, Heat
+            Rejection Window Tinting and more — crafted for homes, offices, and apartments.
           </motion.p>
 
           <motion.div

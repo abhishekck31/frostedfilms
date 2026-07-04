@@ -18,20 +18,24 @@ const playfair = Playfair_Display({
 });
 
 const siteTitle =
-  "FrostedFilms | Frosted, Sun Control & Decorative Glass Films in Bengaluru";
+  "FrostedFilms | Sun Protection Films, Frosted & Decorative Glass Screens in Bengaluru";
 
 const siteDescription =
-  "Premium glass films for offices, homes & apartments in Bengaluru. Frosted Film ₹100/sqft, Sun Control Film ₹105/sqft, Decorative Film ₹125/sqft. Professional installation in HBR Layout & nearby areas.";
+  "Premium glass privacy screens, sun protection films, and window tinting for offices, homes & apartments in Bengaluru. Frosted Film ₹100/sqft, Sun Protection Film ₹105/sqft, Decorative Screens ₹125/sqft. Professional installation.";
 
 export const metadata: Metadata = {
   title: siteTitle,
   description: siteDescription,
   keywords: [
+    "sun protection films bangalore",
+    "sun control screens",
     "frosted film bangalore",
-    "sun control film bangalore",
-    "glass film hbr layout",
-    "privacy film bengaluru",
+    "glass privacy screens bengaluru",
+    "window tinting hbr layout",
     "decorative glass film",
+    "heat rejection window films",
+    "office glass frosting",
+    "residential window tinting",
   ],
   openGraph: {
     title: siteTitle,

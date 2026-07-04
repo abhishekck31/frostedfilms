@@ -31,11 +31,11 @@ export const serviceData: Record<string, ServiceDetails> = {
   },
   "sun-control": {
     id: "sun-control",
-    name: "Sun Control Film",
+    name: "Sun Protection & Control Film",
     price: 105,
     priceUnit: "per sqft",
     tagline: "Beat the heat without losing the view.",
-    description: "Our sun control films reflect solar energy, significantly reducing heat buildup and glare. Perfect for sun-facing windows in homes or offices, they keep your space cooler and protect your interiors from fading.",
+    description: "Our sun protection screens and films reflect solar energy, significantly reducing heat buildup and glare. Perfect for sun-facing windows in homes or offices, they keep your space cooler and protect your interiors from fading.",
     features: [
       "Rejects up to 70% of solar heat",
       "Blocks 99% of harmful UV rays",

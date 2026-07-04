@@ -26,10 +26,10 @@ const services = [
   },
   {
     id: "sun-control",
-    name: "Sun Control Film (Window Glasses)",
+    name: "Sun Protection & Control Screens",
     price: 105,
     description:
-      "Blocks UV rays and heat while maintaining clear views",
+      "Blocks UV rays and heat while maintaining clear views for windows",
     Icon: SunControlIcon,
   },
   {
