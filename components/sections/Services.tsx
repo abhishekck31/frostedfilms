@@ -1,11 +1,10 @@
 "use client";
 
 import { motion, useScroll, useTransform } from "framer-motion";
-import { useRef, useState } from "react";
+import { useRef } from "react";
+import Link from "next/link";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { GradientHeadline, SplitReveal } from "@/components/ui/AnimatedText";
-import { ServiceModal } from "@/components/ui/ServiceModal";
-import { serviceData, ServiceDetails } from "@/lib/services";
 
 const services = [
   {
@@ -15,6 +14,7 @@ const services = [
     description:
       "Classic privacy solution for offices, bathrooms, and glass partitions",
     Icon: FrostedFilmIcon,
+    slug: "/frosted-film-bengaluru"
   },
   {
     id: "office-cabin",
@@ -23,6 +23,7 @@ const services = [
     description:
       "Professional striped frosted patterns for corporate spaces",
     Icon: CabinLinesIcon,
+    slug: "/office-cabin-frosted-film-bengaluru"
   },
   {
     id: "sun-control",
@@ -31,6 +32,7 @@ const services = [
     description:
       "Blocks UV rays and heat while maintaining clear views for windows",
     Icon: SunControlIcon,
+    slug: "/sun-control-film-bengaluru"
   },
   {
     id: "one-way-vision",
@@ -39,6 +41,7 @@ const services = [
     description:
       "See out, not in. Superior heat rejection for windows",
     Icon: OneWayVisionIcon,
+    slug: "/one-way-vision-film-bengaluru"
   },
   {
     id: "decorative",
@@ -47,6 +50,7 @@ const services = [
     description:
       "Artistic patterns and textures that elevate any space",
     Icon: DecorativeFilmIcon,
+    slug: "/decorative-glass-film-bengaluru"
   },
   {
     id: "black-out",
@@ -55,6 +59,7 @@ const services = [
     description:
       "Complete light blockage for total privacy and darkness",
     Icon: BlackoutFilmIcon,
+    slug: "/blackout-film-bengaluru"
   },
   {
     id: "digital-printing",
@@ -63,6 +68,7 @@ const services = [
     description:
       "Custom designs, logos, and high-resolution images for your glass",
     Icon: DecorativeFilmIcon,
+    slug: "/digital-printing-glass-film-bengaluru"
   },
 ] as const;
 
@@ -243,8 +249,6 @@ function BlackoutFilmIcon() {
 
 export default function Services() {
   const targetRef = useRef<HTMLElement>(null);
-  const [selectedService, setSelectedService] = useState<ServiceDetails | null>(null);
-  const [isModalOpen, setIsModalOpen] = useState(false);
 
   const { scrollYProgress } = useScroll({
     target: targetRef,
@@ -252,14 +256,8 @@ export default function Services() {
   });
   const eyebrowColor = useTransform(scrollYProgress, [0, 1], ["#6BB8A0", "#9B8CC8"]);
 
-  const handleOpenModal = (id: string) => {
-    setSelectedService(serviceData[id]);
-    setIsModalOpen(true);
-  };
-
   return (
-    <>
-      <section id="services" ref={targetRef} className="flow-section relative">
+    <section id="services" ref={targetRef} className="flow-section relative">
       <div className="container-xl">
         <header className="mx-auto mb-16 max-w-2xl text-center">
           <motion.div style={{ color: eyebrowColor }}>
@@ -311,24 +309,17 @@ export default function Services() {
                   {service.description}
                 </p>
 
-                <button
-                  onClick={() => handleOpenModal(service.id)}
+                <Link
+                  href={service.slug}
                   className="text-sm font-medium text-lavender transition-colors hover:text-lavender-dark"
                 >
                   Learn More →
-                </button>
+                </Link>
               </GlassCard>
             </motion.article>
           ))}
         </motion.div>
       </div>
     </section>
-
-    <ServiceModal 
-      isOpen={isModalOpen}
-      onClose={() => setIsModalOpen(false)}
-      service={selectedService}
-    />
-    </>
   );
 }

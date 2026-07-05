@@ -2,8 +2,6 @@
 
 import { motion } from "framer-motion";
 
-const WHATSAPP_URL =
-  "https://wa.me/918088320993?text=Hi, I'm interested in glass film installation";
 
 function WhatsAppIcon({ className }: { className?: string }) {
   return (
@@ -18,10 +16,14 @@ function WhatsAppIcon({ className }: { className?: string }) {
   );
 }
 
-export default function WhatsAppButton() {
+export default function WhatsAppButton({ message }: { message?: string }) {
+  const defaultMessage = "Hi, I'm interested in glass film installation";
+  const textMessage = message || defaultMessage;
+  const whatsappUrl = `https://wa.me/918088320993?text=${encodeURIComponent(textMessage)}`;
+
   return (
     <motion.a
-      href={WHATSAPP_URL}
+      href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"

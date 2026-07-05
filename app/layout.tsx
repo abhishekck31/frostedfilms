@@ -24,6 +24,7 @@ const siteDescription =
   "Premium glass privacy screens, sun protection films, and window tinting for offices, homes & apartments in Bengaluru. Frosted Film ₹100/sqft, Sun Protection Film ₹105/sqft, Decorative Screens ₹125/sqft. Professional installation.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.frostedfilms.in"),
   title: siteTitle,
   description: siteDescription,
   keywords: [
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: siteTitle,
     description: siteDescription,
-    url: "https://frostedfilm.in",
+    url: "https://www.frostedfilms.in",
     siteName: "FrostedFilms",
     type: "website",
     locale: "en_IN",
