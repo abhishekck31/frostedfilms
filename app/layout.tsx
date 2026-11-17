@@ -44,6 +44,9 @@ export const metadata: Metadata = {
     "one way vision film bangalore",
     "glass sticker bangalore",
     "window film near me",
+    "garware sun control film bangalore",
+    "3m window film bangalore",
+    "3m sun control film bangalore",
     "frosted film near me",
   ],
   openGraph: {

@@ -1,4 +1,5 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
+import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -25,7 +26,7 @@ export default function CommercialSunControlFilmPage() {
     },
     {
       question: "Do you install branded films?",
-      answer: "Yes, we deal with premium brands and can install 3M sun control film and LLumar sun control film based on your project requirements.",
+      answer: "Yes, we deal with premium brands and can install Garware and 3M sun control films based on your project requirements.",
     }
   ];
 
@@ -56,7 +57,7 @@ export default function CommercialSunControlFilmPage() {
 
           <h2>Premium Materials & Brands</h2>
           <p>
-            Depending on your aesthetic and performance needs, we offer <strong>reflective sun control film</strong> for maximum heat rejection, <strong>dyed sun control film</strong>, and top-tier <strong>nano ceramic window film</strong>. We are trusted installers of industry-leading brands, including <strong>3M sun control film</strong> and <strong>LLumar sun control film</strong>.
+            Depending on your aesthetic and performance needs, we offer <strong>reflective sun control film</strong> for maximum heat rejection, <strong>dyed sun control film</strong>, and top-tier <strong>nano ceramic window film</strong>. We are trusted installers of industry-leading brands, including <Link href="/garware-sun-control-film-bengaluru"><strong>Garware sun control film</strong></Link> and <Link href="/3m-window-film-bengaluru"><strong>3M window film</strong></Link>.
           </p>
 
           <h2>Your Trusted B2B Partner in Bangalore</h2>

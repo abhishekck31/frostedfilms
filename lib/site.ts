@@ -32,6 +32,8 @@ export const servicePages: ServicePage[] = [
   { slug: "glass-film-installation-bengaluru", label: "Glass Film Installation", price: 100, group: "window-films" },
   { slug: "frosted-film-bengaluru", label: "Frosted Window Film", price: 100, group: "privacy" },
   { slug: "sun-control-film-bengaluru", label: "Sun Control Film", price: 105, group: "window-films" },
+  { slug: "garware-sun-control-film-bengaluru", label: "Garware Sun Control Film", price: 105, group: "window-films" },
+  { slug: "3m-window-film-bengaluru", label: "3M Window Film", price: 105, group: "window-films" },
   { slug: "heat-rejection-film-bengaluru", label: "Heat Rejection Film", price: 105, group: "window-films" },
   { slug: "window-tinting-bengaluru", label: "Home & Office Window Tinting", price: 105, group: "window-films" },
   { slug: "reflective-sun-film-bengaluru", label: "Reflective Mirror Sun Film", price: 105, group: "window-films" },

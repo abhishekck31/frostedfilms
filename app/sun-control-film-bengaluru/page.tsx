@@ -1,4 +1,5 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
+import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -50,7 +51,7 @@ export default function SunControlFilmPage() {
 
           <h2>Comprehensive Heat Control Window Film Solutions</h2>
           <p>
-            We provide top-tier <strong>solar window film</strong> installations across Bengaluru. Whether you need <strong>sun control film for home</strong>, <strong>solar control film for offices</strong>, or <strong>sun control film for skylight</strong> applications, we have you covered. Our films range from <strong>nano ceramic window film</strong> and <strong>dyed sun control film</strong> to premium brands like <strong>3M sun control film</strong> and <strong>LLumar sun control film</strong>.
+            We provide top-tier <strong>solar window film</strong> installations across Bengaluru. Whether you need <strong>sun control film for home</strong>, <strong>solar control film for offices</strong>, or <strong>sun control film for skylight</strong> applications, we have you covered. Our films range from <strong>nano ceramic window film</strong> and <strong>dyed sun control film</strong> to premium brands like <Link href="/garware-sun-control-film-bengaluru"><strong>Garware sun control film</strong></Link> and <Link href="/3m-window-film-bengaluru"><strong>3M window film</strong></Link>.
           </p>
 
           <h2>Key Benefits of Solar Window Film</h2>

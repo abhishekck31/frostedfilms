@@ -63,6 +63,11 @@ export default function GlassFilmInstallationPage() {
             </tbody>
           </table>
 
+          <h2>Brands We Install</h2>
+          <p>
+            We supply and install genuine <Link href="/garware-sun-control-film-bengaluru">Garware sun control film</Link> and <Link href="/3m-window-film-bengaluru">3M window film</Link>, along with our own range of frosted and decorative films.
+          </p>
+
           <h2>Why Bengaluru Clients Choose FrostedFilms</h2>
           <ul>
             <li><strong>Transparent installed pricing</strong> — the per-sq.ft price includes material, cutting and fitting.</li>

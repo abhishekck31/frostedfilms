@@ -25,6 +25,8 @@ const serviceLinks = [
   { label: "Frosted Film", href: "/frosted-film-bengaluru" },
   { label: "Sun Control Film", href: "/sun-control-film-bengaluru" },
   { label: "Heat Rejection Film", href: "/heat-rejection-film-bengaluru" },
+  { label: "Garware Sun Control Film", href: "/garware-sun-control-film-bengaluru" },
+  { label: "3M Window Film", href: "/3m-window-film-bengaluru" },
   { label: "Window Tinting", href: "/window-tinting-bengaluru" },
   { label: "Glass Partition Frosting", href: "/glass-partition-frosting-bengaluru" },
   { label: "Office Cabin Film", href: "/office-cabin-frosted-film-bengaluru" },

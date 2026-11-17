@@ -52,7 +52,7 @@ Competitors such as AFS Stickering, Custom Kings and Ravi & Co get most of their
 - **Builders and apartment associations**: offer a resident discount and ask them to post it on the association website or MyGate/ApnaComplex notice board.
 - **Office fit-out and co-working companies**: be their glass-film subcontractor and ask for a vendor or case-study link.
 - **Local media and blogs** (Bangalore-focused blogs, LBB Bengaluru): pitch "How to keep your flat cool without AC" with your heat-film data.
-- **Suppliers**: if you buy from 3M, Garware or LLumar distributors, ask to be listed on their "authorised installers / dealers" page. These are some of the strongest links in this industry.
+- **Suppliers**: ask your Garware and 3M distributors to list you on their "authorised installers / dealers" page. These are some of the strongest links in this industry.
 
 ## 4. Capturing people who search for competitors
 
@@ -63,7 +63,7 @@ Done the legitimate way, so it can't backfire on you:
 - ✅ Listing on Justdial and IndiaMART puts you **next to competitors on the same results page**.
 - 💰 **Google Ads competitor bidding:** you can bid on competitor brand names as keywords. You cannot use their trademarks in your ad text. Send those clicks to `/glass-film-installation-bengaluru`.
 - ❌ Don't put competitor business names on your pages or claim to be them. That breaks Google's spam policies, can get you trademark complaints, and can get pages removed from search.
-- ❓ **Brand pages ("Garware sun control film Bangalore", "3M window film dealer")** get a lot of searches. Only create them if you really sell and install those brands. Tell me which brands you use and I'll build the pages.
+- ✅ **Brand pages are live:** `/garware-sun-control-film-bengaluru` and `/3m-window-film-bengaluru`. In Google Business Profile, add "Garware Sun Control Film" and "3M Window Film" as services linking to these pages.
 
 ## 5. Tracking (so you know which pages bring calls)
 
