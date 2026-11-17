@@ -49,6 +49,7 @@ const config: Config = {
           dark: "#9B8CC8",
         },
         deep: "#2C2C3E",
+        charcoal: "#2C2C3E",
         muted: "#6B6B80",
         "frost-white": "#F8F9FC",
         "lavender-light": "#EAE5F5",

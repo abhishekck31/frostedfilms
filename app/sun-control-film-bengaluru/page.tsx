@@ -39,7 +39,7 @@ export default function SunControlFilmPage() {
       description="Keep your interiors cool with solar control film while protecting your furniture from harmful UV rays. Perfect for homes and offices."
       price="105"
       slug="sun-control-film-bengaluru"
-      imagePath="/images/gallery/IMG-20250125-WA0037.jpg"
+      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.20 PM.jpeg"
       imageAlt="Sun control film being installed on a large residential window in Bengaluru to block heat"
       faqs={faqs}
       content={

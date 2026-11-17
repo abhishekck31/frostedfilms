@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { getArea } from "@/lib/areas";
+import { BUSINESS } from "@/lib/site";
 
 function InstagramIcon({ className }: { className?: string }) {
   return (
@@ -20,19 +22,36 @@ function InstagramIcon({ className }: { className?: string }) {
 }
 
 const serviceLinks = [
-  { label: "Frosted Film", href: "#services" },
-  { label: "Sun Control Film", href: "#services" },
-  { label: "Decorative Film", href: "#services" },
-  { label: "Office Cabin Film", href: "#services" },
-  { label: "One Way Vision Film", href: "#services" },
-  { label: "Black Out Film", href: "#services" },
+  { label: "Frosted Film", href: "/frosted-film-bengaluru" },
+  { label: "Sun Control Film", href: "/sun-control-film-bengaluru" },
+  { label: "Heat Rejection Film", href: "/heat-rejection-film-bengaluru" },
+  { label: "Window Tinting", href: "/window-tinting-bengaluru" },
+  { label: "Glass Partition Frosting", href: "/glass-partition-frosting-bengaluru" },
+  { label: "Office Cabin Film", href: "/office-cabin-frosted-film-bengaluru" },
+  { label: "Decorative Glass Film", href: "/decorative-glass-film-bengaluru" },
+  { label: "One Way Vision Film", href: "/one-way-vision-film-bengaluru" },
+  { label: "Frosted Glass Stickers", href: "/frosted-glass-sticker-bengaluru" },
+  { label: "All Glass Film Services", href: "/glass-film-installation-bengaluru" },
+] as const;
+
+const areaLinks = [
+  "whitefield",
+  "koramangala",
+  "indiranagar",
+  "hsr-layout",
+  "hebbal",
+  "electronic-city",
+  "marathahalli",
+  "jayanagar",
+  "yelahanka",
 ] as const;
 
 const companyLinks = [
-  { label: "About", href: "#why-us" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Pricing", href: "#pricing" },
-  { label: "Contact Us", href: "#contact" },
+  { label: "About", href: "/#why-us" },
+  { label: "Gallery", href: "/#gallery" },
+  { label: "Areas We Serve", href: "/areas-we-serve" },
+  { label: "Blog & Price Guides", href: "/blog" },
+  { label: "Contact Us", href: "/#contact" },
 ] as const;
 
 function ShieldLogoWhite({ className }: { className?: string }) {
@@ -81,9 +100,9 @@ function FooterColumn({
 
 export default function Footer() {
   return (
-    <footer id="footer" className="relative text-white z-10 pt-8 bg-[#1E1E2E]">
+    <footer id="footer" className="relative text-white z-10 pt-8 pb-14 md:pb-0 bg-[#1E1E2E]">
       <div className="container-xl pb-14 md:pb-16">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-8">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link
               href="/"
@@ -108,7 +127,7 @@ export default function Footer() {
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="inline-flex min-h-[44px] items-center text-sm text-lavender-light/70 transition-colors hover:text-mint-light"
+                    className="inline-flex min-h-[36px] items-center text-sm text-lavender-light/70 transition-colors hover:text-mint-light"
                   >
                     {link.label}
                   </Link>
@@ -123,7 +142,7 @@ export default function Footer() {
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="inline-flex min-h-[44px] items-center text-sm text-lavender-light/70 transition-colors hover:text-mint-light"
+                    className="inline-flex min-h-[36px] items-center text-sm text-lavender-light/70 transition-colors hover:text-mint-light"
                   >
                     {link.label}
                   </Link>
@@ -132,24 +151,47 @@ export default function Footer() {
             </ul>
           </FooterColumn>
 
+          <FooterColumn title="Areas in Bengaluru">
+            <ul className="space-y-1">
+              {areaLinks.map((slug) => (
+                <li key={slug}>
+                  <Link
+                    href={`/glass-film/${slug}`}
+                    className="inline-flex min-h-[36px] items-center text-sm text-lavender-light/70 transition-colors hover:text-mint-light"
+                  >
+                    Glass Film in {getArea(slug)?.name}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link
+                  href="/areas-we-serve"
+                  className="inline-flex min-h-[36px] items-center text-sm font-medium text-mint-light"
+                >
+                  All 40+ areas →
+                </Link>
+              </li>
+            </ul>
+          </FooterColumn>
+
           <FooterColumn title="Get in Touch">
             <ul className="space-y-3 text-sm text-lavender-light/80">
               <li className="flex min-h-[44px] items-center gap-2.5">
                 <span aria-hidden>📞</span>
                 <a
-                  href="tel:8088320993"
+                  href={BUSINESS.phoneHref}
                   className="transition-colors hover:text-mint-light"
                 >
-                  8088320993
+                  {BUSINESS.phoneDisplay}
                 </a>
               </li>
               <li className="flex min-h-[44px] items-center gap-2.5">
                 <span aria-hidden>📍</span>
-                <span>HBR Layout, Bengaluru</span>
+                <span>{BUSINESS.streetAddress}, Bengaluru {BUSINESS.postalCode}</span>
               </li>
               <li className="flex min-h-[44px] items-center gap-2.5">
                 <span aria-hidden>🕐</span>
-                <span>9AM – 6PM</span>
+                <span>{BUSINESS.hours}</span>
               </li>
               <li>
                 <a
@@ -171,7 +213,7 @@ export default function Footer() {
       <div className="border-t border-mint/30">
         <div className="container-xl py-6">
           <p className="text-center text-sm text-lavender-light/60">
-            © 2024 FrostedFilms. All rights reserved.
+            © {new Date().getFullYear()} FrostedFilms, HBR Layout, Bengaluru. Frosted film, sun control film &amp; glass film installation across Bangalore.
           </p>
         </div>
       </div>

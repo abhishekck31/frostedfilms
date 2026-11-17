@@ -31,7 +31,7 @@ export default function OfficeCabinFilmPage() {
       description="Create a professional, semi-private workspace with striped or patterned frosted films for office cabins and meeting rooms."
       price="115"
       slug="office-cabin-frosted-film-bengaluru"
-      imagePath="/images/gallery/IMG-20250125-WA0016.jpg"
+      imagePath="/Lines frosted for office/image.png"
       imageAlt="Office cabin glass partition with striped frosted film installed"
       faqs={faqs}
       content={

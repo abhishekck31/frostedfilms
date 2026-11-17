@@ -4,6 +4,8 @@ import "./globals.css";
 import { CustomCursor } from "@/components/ui/CustomCursor";
 import { ScrollToTop } from "@/components/ui/ScrollToTop";
 import LenisProvider from "@/components/providers/LenisProvider";
+import Schema from "@/components/seo/Schema";
+import MobileCallBar from "@/components/layout/MobileCallBar";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -18,33 +20,54 @@ const playfair = Playfair_Display({
 });
 
 const siteTitle =
-  "FrostedFilms | Sun Protection Films, Frosted & Decorative Glass Screens in Bengaluru";
+  "Frosted Film, Sun Control Film & Glass Film Installation in Bengaluru | FrostedFilms";
 
 const siteDescription =
-  "Premium glass privacy screens, sun protection films, and window tinting for offices, homes & apartments in Bengaluru. Frosted Film ₹100/sqft, Sun Protection Film ₹105/sqft, Decorative Screens ₹125/sqft. Professional installation.";
+  "Bengaluru's glass film specialists since 2018. Frosted film ₹100/sqft, sun control & heat rejection film ₹105/sqft, decorative & office cabin film, one way vision and vinyl printing. Free site visit across Bangalore — call +91 80883 20993.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.frostedfilms.in"),
   title: siteTitle,
   description: siteDescription,
+  applicationName: "FrostedFilms",
   keywords: [
-    "sun protection films bangalore",
-    "sun control screens",
     "frosted film bangalore",
-    "glass privacy screens bengaluru",
-    "window tinting hbr layout",
-    "decorative glass film",
-    "heat rejection window films",
-    "office glass frosting",
-    "residential window tinting",
+    "frosted glass film bangalore",
+    "glass film installation bangalore",
+    "sun control film bangalore",
+    "sun control film for windows bangalore",
+    "heat rejection film bangalore",
+    "window tinting bangalore",
+    "glass frosting bangalore",
+    "office glass frosting bengaluru",
+    "decorative glass film bangalore",
+    "one way vision film bangalore",
+    "glass sticker bangalore",
+    "window film near me",
+    "frosted film near me",
   ],
   openGraph: {
     title: siteTitle,
     description: siteDescription,
-    url: "https://www.frostedfilms.in",
     siteName: "FrostedFilms",
     type: "website",
     locale: "en_IN",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  },
+  other: {
+    "geo.region": "IN-KA",
+    "geo.placename": "Bengaluru",
+    "geo.position": "13.0279;77.6271",
+    ICBM: "13.0279, 77.6271",
   },
 };
 
@@ -54,12 +77,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <body className={`${inter.variable} ${playfair.variable} antialiased`}>
+        <Schema type="LocalBusiness" data={{}} />
         <LenisProvider>
           {children}
           <ScrollToTop />
           <CustomCursor />
+          <MobileCallBar />
         </LenisProvider>
       </body>
     </html>

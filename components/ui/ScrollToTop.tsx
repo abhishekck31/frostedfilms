@@ -42,7 +42,7 @@ export function ScrollToTop() {
           whileHover="hover"
           whileTap={{ scale: 0.95 }}
           transition={{ type: "spring", stiffness: 400, damping: 25 }}
-          className="fixed bottom-6 right-6 z-[90] flex h-12 w-12 items-center justify-center rounded-full glass-card text-mint-dark shadow-[0_4px_24px_rgba(168,213,194,0.3)] transition-colors hover:text-mint hover:shadow-[0_4px_32px_rgba(168,213,194,0.5)]"
+          className="fixed bottom-36 right-5 md:bottom-24 md:right-7 z-[90] flex h-12 w-12 items-center justify-center rounded-full glass-card text-mint-dark shadow-[0_4px_24px_rgba(168,213,194,0.3)] transition-colors hover:text-mint hover:shadow-[0_4px_32px_rgba(168,213,194,0.5)]"
           aria-label="Scroll to top"
         >
           <motion.div

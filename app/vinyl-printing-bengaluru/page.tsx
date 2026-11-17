@@ -39,7 +39,7 @@ export default function VinylPrintingPage() {
       description="High-quality, durable vinyl printing solutions. From custom die-cut stickers and labels to large outdoor flex banners."
       price="Custom"
       slug="vinyl-printing-bengaluru"
-      imagePath="/images/gallery/IMG-20250125-WA0019.jpg"
+      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.47 PM.jpeg"
       imageAlt="Custom digital vinyl printing services in Bengaluru"
       faqs={faqs}
       content={

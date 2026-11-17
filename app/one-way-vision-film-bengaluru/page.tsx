@@ -31,7 +31,7 @@ export default function OneWayVisionFilmPage() {
       description="Enjoy clear views of the outside while preventing outsiders from looking into your home or office during the day."
       price="130"
       slug="one-way-vision-film-bengaluru"
-      imagePath="/images/gallery/IMG-20250125-WA0018.jpg"
+      imagePath="/Sunfilm reflective/image copy.png"
       imageAlt="Reflective one way vision film on exterior commercial windows in Bengaluru"
       faqs={faqs}
       content={

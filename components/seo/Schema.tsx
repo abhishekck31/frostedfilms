@@ -1,4 +1,6 @@
 import React from "react";
+import { BUSINESS, SITE_URL, servicePages } from "@/lib/site";
+import { areas } from "@/lib/areas";
 
 type SchemaProps = {
   type: "LocalBusiness" | "Service" | "FAQPage" | "BreadcrumbList";
@@ -12,58 +14,72 @@ export default function Schema({ type, data }: SchemaProps) {
   if (type === "LocalBusiness") {
     schemaData = {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      name: "FrostedFilms",
-      image: "https://www.frostedfilms.in/og-image.jpg", // Ensure you have this
-      "@id": "https://www.frostedfilms.in",
-      url: "https://www.frostedfilms.in",
-      telephone: "8088320993",
-      priceRange: "₹100 - ₹135 per sqft",
+      "@type": "HomeAndConstructionBusiness",
+      "@id": `${SITE_URL}/#business`,
+      name: BUSINESS.name,
+      alternateName: ["Frosted Films Bangalore", "FrostedFilms Bengaluru", "Frosted Film Bangalore"],
+      description:
+        "Frosted glass film, sun control film, decorative glass film, one way vision film and vinyl printing with professional installation across Bengaluru.",
+      image: `${SITE_URL}/opengraph-image`,
+      logo: `${SITE_URL}/icon.svg`,
+      url: SITE_URL,
+      telephone: BUSINESS.phone,
+      email: BUSINESS.email,
+      priceRange: "₹₹",
+      foundingDate: BUSINESS.foundingYear,
       address: {
         "@type": "PostalAddress",
-        streetAddress: "432, 5th Cross Rd, HBR Layout 2nd Block, 1st Stage",
+        streetAddress: BUSINESS.streetAddress,
         addressLocality: "Bengaluru",
         addressRegion: "KA",
-        postalCode: "560043",
+        postalCode: BUSINESS.postalCode,
         addressCountry: "IN",
       },
       geo: {
         "@type": "GeoCoordinates",
-        latitude: 13.0279,
-        longitude: 77.6271, // Approximation for HBR layout 1st stage
+        latitude: BUSINESS.geo.latitude,
+        longitude: BUSINESS.geo.longitude,
       },
       openingHoursSpecification: {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-        ],
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
         opens: "09:00",
         closes: "18:00",
       },
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: BUSINESS.phone,
+        contactType: "sales",
+        areaServed: "IN",
+        availableLanguage: ["English", "Kannada", "Hindi"],
+      },
+      sameAs: [BUSINESS.instagram],
       areaServed: [
-        "Bengaluru",
-        "HBR Layout",
-        "Indiranagar",
-        "Whitefield",
-        "Koramangala",
-        "Hebbal",
-        "Yelahanka",
+        { "@type": "City", name: "Bengaluru" },
+        ...areas.map((a) => ({ "@type": "Place", name: `${a.name}, Bengaluru` })),
       ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Glass Film & Printing Services",
+        itemListElement: servicePages.map((s) => ({
+          "@type": "Offer",
+          url: `${SITE_URL}/${s.slug}`,
+          itemOffered: { "@type": "Service", name: `${s.label} in Bengaluru` },
+          priceSpecification: {
+            "@type": "UnitPriceSpecification",
+            price: s.price,
+            priceCurrency: "INR",
+            unitText: "per sq.ft",
+          },
+        })),
+      },
       ...data,
     };
   } else if (type === "Service") {
     schemaData = {
       "@context": "https://schema.org",
       "@type": "Service",
-      provider: {
-        "@type": "LocalBusiness",
-        name: "FrostedFilms",
-      },
+      provider: { "@id": `${SITE_URL}/#business` },
       areaServed: {
         "@type": "City",
         name: "Bengaluru",

@@ -35,7 +35,7 @@ export default function DesignerGlassFilmPage() {
       description="Transform plain glass into stunning architectural features with our premium patterned, stained, and 3D decorative window films."
       price="Contact us"
       slug="designer-glass-film-bengaluru"
-      imagePath="/decorativefilm/image.png"
+      imagePath="/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.28 PM.jpeg"
       imageAlt="Beautiful stained glass and patterned decorative window film"
       faqs={faqs}
       content={

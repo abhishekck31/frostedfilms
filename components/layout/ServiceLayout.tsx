@@ -9,6 +9,9 @@ import PricingTable from "@/components/sections/PricingTable";
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
+import Link from "next/link";
+import { Phone } from "lucide-react";
+import { BUSINESS, SITE_URL, relatedServices } from "@/lib/site";
 
 type FAQ = {
   question: string;
@@ -41,6 +44,8 @@ export default function ServiceLayout({
   
   const schemaData = {
     name: title,
+    serviceType: title,
+    url: `${SITE_URL}/${slug}`,
     description: description,
     offers: {
       "@type": "Offer",
@@ -60,7 +65,7 @@ export default function ServiceLayout({
       <main className="pt-24 pb-12">
         <Breadcrumbs 
           items={[
-            { name: "Services", href: "/#services" },
+            { name: "Services", href: "/glass-film-installation-bengaluru" },
             { name: title, href: `/${slug}` }
           ]} 
         />
@@ -92,6 +97,23 @@ export default function ServiceLayout({
 
               {children}
 
+              {/* Related services — internal links */}
+              <div className="mt-16">
+                <h2 className="text-3xl font-serif text-charcoal mb-6">Related Services in Bengaluru</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {relatedServices(slug).map((s) => (
+                    <Link
+                      key={s.slug}
+                      href={`/${s.slug}`}
+                      className="flex items-center justify-between rounded-xl border border-gray-100 bg-white px-5 py-4 transition-colors hover:border-mint"
+                    >
+                      <span className="font-medium text-charcoal">{s.label}</span>
+                      <span className="text-sm text-gray-500">from ₹{s.price}/sqft</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
               {/* FAQs */}
               <div className="mt-16">
                 <h2 className="text-3xl font-serif text-charcoal mb-8">Frequently Asked Questions</h2>
@@ -110,6 +132,16 @@ export default function ServiceLayout({
             <div className="lg:col-span-1">
               <div className="sticky top-28">
                 <QuickQuoteForm serviceName={title} />
+                <a
+                  href={BUSINESS.phoneHref}
+                  className="mt-4 flex items-center justify-center gap-3 rounded-xl bg-charcoal px-6 py-4 text-white transition-opacity hover:opacity-90"
+                >
+                  <Phone className="h-5 w-5" />
+                  <span>
+                    <span className="block text-xs uppercase tracking-wider text-white/70">Call for a free site visit</span>
+                    <span className="block text-lg font-semibold">{BUSINESS.phoneDisplay}</span>
+                  </span>
+                </a>
               </div>
             </div>
 

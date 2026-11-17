@@ -31,7 +31,7 @@ export default function DigitalPrintingFilmPage() {
       description="Turn your glass partitions into a branding canvas with vibrant, high-resolution custom graphics, logos, and designs."
       price="135"
       slug="digital-printing-glass-film-bengaluru"
-      imagePath="/images/gallery/IMG-20250125-WA0011.jpg"
+      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.56 PM.jpeg"
       imageAlt="Custom digital printing on glass partition in an office"
       faqs={faqs}
       content={

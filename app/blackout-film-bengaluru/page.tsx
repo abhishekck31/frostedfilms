@@ -31,7 +31,7 @@ export default function BlackoutFilmPage() {
       description="Achieve total darkness and complete privacy. The ultimate solution for shift workers, home theaters, and photography studios."
       price="110"
       slug="blackout-film-bengaluru"
-      imagePath="/images/gallery/IMG-20250125-WA0006.jpg"
+      imagePath="/Sunfilm reflective/image copy 2.png"
       imageAlt="Solid black blackout film installed on a window"
       faqs={faqs}
       content={

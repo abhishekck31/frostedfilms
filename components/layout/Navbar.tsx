@@ -3,7 +3,8 @@
 import { useScrollPosition } from "@/hooks/useScrollPosition";
 import { cn } from "@/lib/utils";
 import { AnimatePresence, motion, useScroll } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, Phone, X } from "lucide-react";
+import { BUSINESS } from "@/lib/site";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { useLenis } from "lenis/react";
@@ -160,6 +161,12 @@ export default function Navbar() {
     e.preventDefault();
     if (wipePhase !== "hidden") return;
 
+    // Section anchors only exist on the homepage; from landing pages, go there instead.
+    if (!document.querySelector(href)) {
+      window.location.href = `/${href}`;
+      return;
+    }
+
     closeMenu();
     setWipePhase("entering");
 
@@ -247,6 +254,13 @@ export default function Navbar() {
           </nav>
 
           <div className="hidden items-center gap-4 md:flex">
+            <a
+              href={BUSINESS.phoneHref}
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-deep transition-colors hover:text-mint-dark"
+            >
+              <Phone className="h-4 w-4" strokeWidth={2} />
+              {BUSINESS.phoneDisplay}
+            </a>
             <a
               href="#contact"
               onClick={(e) => handleNavClick(e, "#contact")}

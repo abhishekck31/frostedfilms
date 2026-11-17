@@ -35,7 +35,7 @@ export default function FrostedFilmPage() {
       description="Enhance privacy and aesthetics with our premium frosted glass films. Perfect for bathroom windows, office partitions, and home balconies."
       price="100"
       slug="frosted-film-bengaluru"
-      imagePath="/images/gallery/IMG-20250125-WA0019.jpg"
+      imagePath="/frostedfilm/image.png"
       imageAlt="Frosted glass film installed on a bathroom window in Bengaluru"
       faqs={faqs}
       content={
