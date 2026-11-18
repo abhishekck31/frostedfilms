@@ -68,6 +68,16 @@ export default function GlassFilmInstallationPage() {
             We supply and install genuine <Link href="/garware-sun-control-film-bengaluru">Garware sun control film</Link> and <Link href="/3m-window-film-bengaluru">3M window film</Link>, along with our own range of frosted and decorative films.
           </p>
 
+          <h2>Specialist Films and Services</h2>
+          <ul>
+            <li><strong>Heat, glare and UV:</strong> <Link href="/nano-ceramic-window-film-bengaluru">nano ceramic film</Link>, <Link href="/uv-protection-window-film-bengaluru">UV protection film</Link>, <Link href="/anti-glare-window-film-bengaluru">anti-glare film</Link> and <Link href="/skylight-glass-film-bengaluru">skylight film</Link>.</li>
+            <li><strong>Homes:</strong> <Link href="/balcony-glass-film-bengaluru">balcony glass film</Link>, <Link href="/window-film-for-villas-bengaluru">window film for villas</Link> and <Link href="/glass-door-film-bengaluru">glass door film</Link>.</li>
+            <li><strong>Design:</strong> <Link href="/gradient-frosted-film-bengaluru">gradient frosted film</Link>, <Link href="/glass-etching-film-bengaluru">glass etching film</Link>, <Link href="/3d-decorative-glass-film-bengaluru">3D decorative film</Link> and <Link href="/coloured-glass-film-bengaluru">coloured glass film</Link>.</li>
+            <li><strong>Safety and protection:</strong> <Link href="/glass-manifestation-film-bengaluru">glass manifestation</Link>, <Link href="/anti-graffiti-window-film-bengaluru">anti-graffiti film</Link> and <Link href="/window-film-replacement-bengaluru">old film removal and replacement</Link>.</li>
+            <li><strong>Branding:</strong> <Link href="/shop-window-graphics-bengaluru">shop window graphics</Link>, <Link href="/frosted-glass-printing-bengaluru">frosted glass printing</Link> and <Link href="/radium-sticker-printing-bengaluru">radium stickers</Link>.</li>
+            <li><strong>By industry:</strong> <Link href="/glass-film-for-hospitals-clinics-bengaluru">hospitals and clinics</Link>, <Link href="/glass-film-for-schools-bengaluru">schools</Link> and <Link href="/glass-film-for-restaurants-cafes-bengaluru">restaurants and cafés</Link>.</li>
+          </ul>
+
           <h2>Why Bengaluru Clients Choose FrostedFilms</h2>
           <ul>
             <li><strong>Transparent installed pricing</strong> — the per-sq.ft price includes material, cutting and fitting.</li>
