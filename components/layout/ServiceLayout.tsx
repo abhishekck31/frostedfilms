@@ -78,7 +78,31 @@ export default function ServiceLayout({
               <h1 className="text-4xl md:text-5xl font-serif text-charcoal mb-6 leading-tight">
                 {title}
               </h1>
-              
+
+              {/* Above-the-fold call to action: on phones the quote form is far below the content */}
+              <div className="mb-6 flex flex-col gap-3 rounded-2xl border border-gray-100 bg-gray-50 p-4 sm:flex-row sm:items-center sm:justify-between">
+                <p className="text-charcoal">
+                  <span className="font-semibold">From ₹{price}/sq.ft installed</span>
+                  <span className="text-gray-500"> · Free site visit across Bengaluru · Written quote</span>
+                </p>
+                <div className="flex gap-2">
+                  <a
+                    href={BUSINESS.phoneHref}
+                    className="flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-charcoal px-4 py-3 text-sm font-semibold text-white"
+                  >
+                    <Phone className="h-4 w-4" /> Call now
+                  </a>
+                  <a
+                    href={`${BUSINESS.whatsappHref}?text=${encodeURIComponent(`Hi, I need a quote for ${title}. I found you on frostedfilms.in/${slug}`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#25D366] px-4 py-3 text-sm font-semibold text-white"
+                  >
+                    WhatsApp photos
+                  </a>
+                </div>
+              </div>
+
               <div className="relative w-full h-[400px] md:h-[500px] rounded-2xl overflow-hidden mb-8 shadow-lg">
                 <Image 
                   src={imagePath}
