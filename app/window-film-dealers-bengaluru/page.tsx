@@ -38,8 +38,8 @@ export default function WindowFilmDealersPage() {
       description="Supply and installation of sun control, frosted, decorative, safety and printed glass films for homes, offices, builders and interior contractors across Bengaluru."
       price="100"
       slug="window-film-dealers-bengaluru"
-      imagePath="/Lines frosted for office/image.png"
-      imageAlt="Window film supplied and installed by FrostedFilms in a Bengaluru office"
+      imagePath="/work/frosted-film-logo-office-cabin-bengaluru.jpg"
+      imageAlt="Frosted glass cabin with printed company logo and wave graphic in a Bengaluru office"
       faqs={faqs}
       content={
         <>

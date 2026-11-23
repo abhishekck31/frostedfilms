@@ -34,8 +34,8 @@ export default function ShowerGlassFilmPage() {
       description="Frosted film for shower partitions and cubicles: privacy bands, full frosting, gradients and patterns that also hide hard-water spots."
       price="100"
       slug="shower-glass-film-bengaluru"
-      imagePath="/frostedfilm/image copy 2.png"
-      imageAlt="Frosted film on shower glass partition in Bengaluru"
+      imagePath="/work/fluted-glass-film-bathroom-partition-bengaluru.jpg"
+      imageAlt="Fluted (reeded) glass film on a bathroom shower partition in Bengaluru"
       faqs={faqs}
       content={
         <>

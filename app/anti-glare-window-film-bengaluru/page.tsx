@@ -38,8 +38,8 @@ export default function AntiGlareFilmPage() {
       description="Glare control window films that make screens readable, reduce eye strain and keep rooms bright for offices, home offices and living rooms."
       price="105"
       slug="anti-glare-window-film-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.41 PM.jpeg"
-      imageAlt="Anti-glare window film reducing sun glare in a Bengaluru office"
+      imagePath="/work/sun-control-film-office-facade-windows-bengaluru.jpg"
+      imageAlt="Tinted sun control film on a long run of office façade windows in Bengaluru at sunset"
       faqs={faqs}
       content={
         <>

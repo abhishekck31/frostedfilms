@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Get premium frosted window film in Bengaluru. ₹100/sq.ft. Perfect privacy window film for home, bathroom, and office glass partitions. Professional installation.",
   alternates: {
     canonical: "/frosted-film-bengaluru",
+    languages: { "en-IN": "/frosted-film-bengaluru", "kn-IN": "/kn/frosted-film-bengaluru" },
   },
 };
 
@@ -35,8 +36,8 @@ export default function FrostedFilmPage() {
       description="Enhance privacy and aesthetics with our premium frosted glass films. Perfect for bathroom windows, office partitions, and home balconies."
       price="100"
       slug="frosted-film-bengaluru"
-      imagePath="/frostedfilm/image.png"
-      imageAlt="Frosted glass film installed on a bathroom window in Bengaluru"
+      imagePath="/work/frosted-film-apartment-sliding-door-bengaluru.jpg"
+      imageAlt="Full-height frosted film on a sliding glass door in a Bengaluru apartment bedroom"
       faqs={faqs}
       content={
         <>

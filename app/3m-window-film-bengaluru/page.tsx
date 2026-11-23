@@ -40,8 +40,8 @@ export default function ThreeMWindowFilmPage() {
       description="Genuine 3M sun control, frosted, decorative and safety window films, supplied and installed by our own team across Bengaluru."
       price="105"
       slug="3m-window-film-bengaluru"
-      imagePath="/Sunfilm reflective/image copy 4.png"
-      imageAlt="3M window film installed on large glass windows in Bengaluru"
+      imagePath="/work/sun-control-film-office-corner-windows-bengaluru.jpg"
+      imageAlt="Sun control film on large corner windows of an office floor in Bengaluru"
       faqs={faqs}
       content={
         <>

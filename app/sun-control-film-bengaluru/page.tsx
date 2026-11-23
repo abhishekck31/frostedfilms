@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: "Beat the heat with Sun Control & Heat Rejection Films in Bengaluru. ₹105/sq.ft. Energy saving window film for home, office & commercial buildings.",
   alternates: {
     canonical: "/sun-control-film-bengaluru",
+    languages: { "en-IN": "/sun-control-film-bengaluru", "kn-IN": "/kn/sun-control-film-bengaluru" },
   },
 };
 
@@ -40,8 +41,8 @@ export default function SunControlFilmPage() {
       description="Keep your interiors cool with solar control film while protecting your furniture from harmful UV rays. Perfect for homes and offices."
       price="105"
       slug="sun-control-film-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.20 PM.jpeg"
-      imageAlt="Sun control film being installed on a large residential window in Bengaluru to block heat"
+      imagePath="/work/sun-control-film-office-facade-windows-bengaluru.jpg"
+      imageAlt="Tinted sun control film on a long run of office façade windows in Bengaluru at sunset"
       faqs={faqs}
       content={
         <>

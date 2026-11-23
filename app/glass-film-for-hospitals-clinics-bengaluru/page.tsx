@@ -38,8 +38,8 @@ export default function ClinicGlassFilmPage() {
       description="Patient privacy, wayfinding, branding and heat control films for clinics, dental practices, diagnostic labs, hospitals and physiotherapy centres."
       price="100"
       slug="glass-film-for-hospitals-clinics-bengaluru"
-      imagePath="/frostedfilm/image copy.png"
-      imageAlt="Frosted privacy film on clinic consultation room glass in Bengaluru"
+      imagePath="/work/frosted-film-office-glass-partitions-bengaluru.jpg"
+      imageAlt="Frosted film on frameless glass partitions during an office fit-out in Bengaluru"
       faqs={faqs}
       content={
         <>

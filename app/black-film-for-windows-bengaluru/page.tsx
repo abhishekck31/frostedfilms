@@ -38,8 +38,8 @@ export default function BlackFilmPage() {
       description="Black and smoke-tint sun film for house, flat, office and shop windows. Cuts heat and glare, adds daytime privacy, in light, medium and dark shades."
       price="105"
       slug="black-film-for-windows-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.41 PM.jpeg"
-      imageAlt="Black tinted sun film on apartment windows in Bengaluru"
+      imagePath="/work/sun-control-film-upvc-sliding-door-bengaluru.jpg"
+      imageAlt="Dark tinted sun film on a new uPVC sliding balcony door in a Bengaluru home"
       faqs={faqs}
       content={
         <>

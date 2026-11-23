@@ -56,7 +56,7 @@ const areaLinks = [
 
 const companyLinks = [
   { label: "About", href: "/#why-us" },
-  { label: "Gallery", href: "/#gallery" },
+  { label: "Our Work (Photos)", href: "/our-work" },
   { label: "Areas We Serve", href: "/areas-we-serve" },
   { label: "Blog & Price Guides", href: "/blog" },
   { label: "Contact Us", href: "/#contact" },

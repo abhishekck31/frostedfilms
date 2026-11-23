@@ -42,8 +42,8 @@ export default function NanoCeramicFilmPage() {
       description="Premium non-metal ceramic films that block solar heat and 99% UV while keeping glass clear, bright and signal-friendly."
       price="105"
       slug="nano-ceramic-window-film-bengaluru"
-      imagePath="/Sunfilm reflective/image copy 2.png"
-      imageAlt="Clear nano ceramic heat rejection film on apartment glass in Bengaluru"
+      imagePath="/work/sun-control-film-office-corner-windows-bengaluru.jpg"
+      imageAlt="Sun control film on large corner windows of an office floor in Bengaluru"
       faqs={faqs}
       content={
         <>

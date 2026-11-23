@@ -36,8 +36,8 @@ export default function FrostedGlassStickerPage() {
       description="Plotter-cut frosted stickers for logos, names, door signs and safety markings on glass — designed, cut and installed."
       price="100"
       slug="frosted-glass-sticker-bengaluru"
-      imagePath="/Lines frosted for office/image copy 2.png"
-      imageAlt="Custom frosted glass sticker design on office glass in Bengaluru"
+      imagePath="/work/frosted-stripe-film-logo-office-partition-bengaluru.jpg"
+      imageAlt="Striped frosted film with printed company logos on office glass partitions in Bengaluru"
       faqs={faqs}
       content={
         <>

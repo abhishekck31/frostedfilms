@@ -38,8 +38,8 @@ export default function ThreeDDecorativeFilmPage() {
       description="Textured and patterned films with a 3D effect: fluted, prism, crystal, wave and geometric designs for privacy with depth."
       price="125"
       slug="3d-decorative-glass-film-bengaluru"
-      imagePath="/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.37 PM.jpeg"
-      imageAlt="3D textured decorative film on glass doors in Bengaluru"
+      imagePath="/work/fluted-glass-film-bathroom-partition-bengaluru.jpg"
+      imageAlt="Fluted (reeded) glass film on a bathroom shower partition in Bengaluru"
       faqs={faqs}
       content={
         <>

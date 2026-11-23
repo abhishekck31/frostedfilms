@@ -40,8 +40,8 @@ export default function GarwareSunControlFilmPage() {
       description="Genuine Garware sun control film for homes and offices, supplied and installed by our own team across Bengaluru."
       price="105"
       slug="garware-sun-control-film-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.39 PM.jpeg"
-      imageAlt="Garware sun control film installed on windows in Bengaluru"
+      imagePath="/work/sun-control-film-office-facade-windows-bengaluru.jpg"
+      imageAlt="Tinted sun control film on a long run of office façade windows in Bengaluru at sunset"
       faqs={faqs}
       content={
         <>

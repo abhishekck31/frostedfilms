@@ -36,8 +36,8 @@ export default function SafetySecurityFilmPage() {
       description="Shatter-resistant safety film and anti-graffiti film that make existing glass safer and protect it from damage."
       price="120"
       slug="safety-security-window-film-bengaluru"
-      imagePath="/Sunfilm reflective/image copy 3.png"
-      imageAlt="Safety window film applied to large glass panels in Bengaluru"
+      imagePath="/work/sun-control-film-upvc-sliding-door-bengaluru.jpg"
+      imageAlt="Dark tinted sun film on a new uPVC sliding balcony door in a Bengaluru home"
       faqs={faqs}
       content={
         <>

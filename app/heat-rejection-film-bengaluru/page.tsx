@@ -40,8 +40,8 @@ export default function HeatRejectionFilmPage() {
       description="Clear and nano ceramic heat rejection films that keep Bengaluru homes and offices cool while letting daylight in."
       price="105"
       slug="heat-rejection-film-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.42 PM.jpeg"
-      imageAlt="Heat rejection film on large windows of a Bengaluru home"
+      imagePath="/work/sun-control-film-bedroom-balcony-door-bengaluru.jpg"
+      imageAlt="Sun control film on a bedroom balcony sliding door in a Bengaluru apartment"
       faqs={faqs}
       content={
         <>

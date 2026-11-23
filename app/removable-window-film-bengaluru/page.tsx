@@ -34,8 +34,8 @@ export default function RemovableWindowFilmPage() {
       description="Privacy, heat control and glare reduction for rented flats and leased offices, with films that peel off cleanly at move-out and protect your deposit."
       price="100"
       slug="removable-window-film-bengaluru"
-      imagePath="/frostedfilm/image copy 3.png"
-      imageAlt="Removable frosted film on rented apartment window in Bengaluru"
+      imagePath="/work/frosted-film-apartment-sliding-door-bengaluru.jpg"
+      imageAlt="Full-height frosted film on a sliding glass door in a Bengaluru apartment bedroom"
       faqs={faqs}
       content={
         <>

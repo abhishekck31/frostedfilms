@@ -34,8 +34,8 @@ export default function ShowroomsGlassFilmPage() {
       description="UV protection, near-clear heat control, safety film and branding for car, furniture, jewellery, clothing and electronics showrooms, without hiding your displays."
       price="105"
       slug="glass-film-for-showrooms-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.42 PM.jpeg"
-      imageAlt="Sun control film on showroom glass frontage in Bengaluru"
+      imagePath="/work/reflective-sun-film-ground-floor-window-bengaluru.jpg"
+      imageAlt="Reflective sun film on a ground-floor window giving daytime privacy, seen from outside in Bengaluru"
       faqs={faqs}
       content={
         <>

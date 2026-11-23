@@ -42,8 +42,8 @@ export default function SunFilmForWindowsPage() {
       description="Sun film for house, flat and office windows that cuts heat, glare and UV. Silver, black, bronze, blue and clear-view shades, installed by our own team."
       price="105"
       slug="sun-film-for-windows-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.20 PM.jpeg"
-      imageAlt="Sun film installed on house windows in Bengaluru"
+      imagePath="/work/sun-control-film-upvc-sliding-door-bengaluru.jpg"
+      imageAlt="Dark tinted sun film on a new uPVC sliding balcony door in a Bengaluru home"
       faqs={faqs}
       content={
         <>

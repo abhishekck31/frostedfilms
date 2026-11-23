@@ -38,8 +38,8 @@ export default function ColouredGlassFilmPage() {
       description="Transparent, frosted and stained-glass-effect colour films for homes, offices, schools, cafés and shopfronts."
       price="125"
       slug="coloured-glass-film-bengaluru"
-      imagePath="/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.38 PM.jpeg"
-      imageAlt="Coloured glass film on office partitions in Bengaluru"
+      imagePath="/work/leaf-pattern-decorative-film-bathroom-glass-bengaluru.jpg"
+      imageAlt="Green leaf-pattern decorative film on bathroom glass in a Bengaluru home"
       faqs={faqs}
       content={
         <>

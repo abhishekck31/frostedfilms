@@ -42,8 +42,8 @@ export default function ShopWindowGraphicsPage() {
       description="Printed window vinyl, one-way vision, frosted logos and seasonal sale graphics for shops, showrooms, salons, clinics and restaurants."
       price="135"
       slug="shop-window-graphics-bengaluru"
-      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.48 PM.jpeg"
-      imageAlt="Printed shop window graphics on a storefront in Bengaluru"
+      imagePath="/work/printed-shop-window-graphics-hbr-layout-bengaluru.jpg"
+      imageAlt="Full-colour printed window graphics on a bridal makeup studio shopfront in HBR Layout, Bengaluru"
       faqs={faqs}
       content={
         <>

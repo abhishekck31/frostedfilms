@@ -38,8 +38,8 @@ export default function GradientFrostedFilmPage() {
       description="Frosted-to-clear fade films for privacy at eye level and openness above, for office cabins, meeting rooms, bathrooms and balconies."
       price="115"
       slug="gradient-frosted-film-bengaluru"
-      imagePath="/Lines frosted for office/image copy.png"
-      imageAlt="Gradient frosted film fading to clear on office glass in Bengaluru"
+      imagePath="/work/frosted-line-film-office-cabin-windows-bengaluru.jpg"
+      imageAlt="Frosted line film with a solid lower band on office cabin windows in Bengaluru"
       faqs={faqs}
       content={
         <>

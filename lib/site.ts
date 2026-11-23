@@ -21,6 +21,16 @@ export const BUSINESS = {
   geo: { latitude: 13.0279, longitude: 77.6271 },
 } as const;
 
+/**
+ * Official profiles of the business, published as schema.org `sameAs` so Google can
+ * connect the website, Google Business Profile and directory listings as one business.
+ * Add each URL here once the listing is live (Google Maps share link, JustDial, Sulekha,
+ * IndiaMART, Facebook, Bing Places...). Only add listings you own.
+ */
+export const PROFILES: string[] = [
+  BUSINESS.instagram,
+];
+
 export type ServicePage = {
   slug: string;
   label: string;
@@ -94,6 +104,13 @@ export const servicePages: ServicePage[] = [
   { slug: "glass-film-for-showrooms-bengaluru", label: "Showroom Glass Film", price: 105, group: "window-films" },
   { slug: "glass-film-for-factories-warehouses-bengaluru", label: "Glass Film for Factories & Warehouses", price: 105, group: "window-films" },
 ];
+
+/** English service slug -> Kannada version path. */
+export const kannadaPages: Record<string, string> = {
+  "frosted-film-bengaluru": "kn/frosted-film-bengaluru",
+  "sun-control-film-bengaluru": "kn/sun-control-film-bengaluru",
+  "office-glass-film-bengaluru": "kn/office-glass-film-bengaluru",
+};
 
 export const blogPosts = [
   {

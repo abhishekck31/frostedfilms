@@ -35,8 +35,8 @@ export default function VinylBannerPrintingPage() {
       description="High-impact signage solutions including flex banners, outdoor hoardings, and retail graphics to maximize your brand visibility."
       price="Contact us"
       slug="vinyl-banner-printing-bengaluru"
-      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.49 PM.jpeg"
-      imageAlt="Large outdoor weatherproof vinyl banner printing"
+      imagePath="/work/printed-vinyl-wall-graphics-office-bengaluru.jpg"
+      imageAlt="Large printed vinyl wall graphic with a sports theme in a Bengaluru office"
       faqs={faqs}
       content={
         <>

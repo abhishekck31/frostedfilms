@@ -38,8 +38,8 @@ export default function BalconyGlassFilmPage() {
       description="Privacy, heat control and decorative films for balcony sliding doors, glass railings and enclosed balconies in Bengaluru apartments and villas."
       price="100"
       slug="balcony-glass-film-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.42 PM.jpeg"
-      imageAlt="Balcony sliding door with privacy and sun control film in a Bengaluru apartment"
+      imagePath="/work/sun-control-film-balcony-sliding-door-bengaluru.jpg"
+      imageAlt="Clear-view sun control film on a villa balcony sliding door in Bengaluru"
       faqs={faqs}
       content={
         <>

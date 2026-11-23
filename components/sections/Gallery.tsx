@@ -7,42 +7,19 @@ import { GradientHeadline, SplitReveal } from "@/components/ui/AnimatedText";
 import { WaveDivider } from "@/components/ui/WaveDivider";
 
 import Image from "next/image";
+import { work, workSrc } from "@/lib/work";
 
-type GalleryCategory = "Frosted" | "Sun Control" | "Office" | "Digital Printing" | "Blackout" | "Decorative";
+const filters = ["All", "Frosted", "Office", "Sun Control", "Decorative", "Printing"] as const;
 
-const filters = ["All", "Frosted", "Sun Control", "Office", "Digital Printing", "Blackout", "Decorative"] as const;
-
-const galleryItems: {
-  label: string;
-  category: GalleryCategory;
-  height: number;
-  image: string;
-  alt: string;
-}[] = [
-  { label: "Office Cabin Lines", category: "Office", height: 500, image: "/Lines frosted for office/image.png", alt: "Office cabin glass partition with striped frosted film in Bengaluru" },
-  { label: "Office Cabin Lines 2", category: "Office", height: 420, image: "/Lines frosted for office/image copy.png", alt: "Modern meeting room with horizontal lines frosted film installed" },
-  { label: "Office Cabin Lines 3", category: "Office", height: 500, image: "/Lines frosted for office/image copy 2.png", alt: "Corporate office glass doors with semi-private frosted patterns" },
-
-  { label: "Sunfilm Reflective", category: "Sun Control", height: 460, image: "/Sunfilm reflective/image.png", alt: "Sun control reflective film installed on apartment window Bengaluru" },
-  { label: "Sunfilm Reflective 2", category: "Sun Control", height: 500, image: "/Sunfilm reflective/image copy.png", alt: "Heat rejection window film on residential balcony sliding doors" },
-  { label: "Sunfilm Reflective 3", category: "Sun Control", height: 440, image: "/Sunfilm reflective/image copy 2.png", alt: "Dark tint sun protection film for commercial building facade" },
-  { label: "Sunfilm Reflective 4", category: "Sun Control", height: 500, image: "/Sunfilm reflective/image copy 3.png", alt: "UV blocking solar control film for living room windows" },
-  { label: "Sunfilm Reflective 5", category: "Sun Control", height: 420, image: "/Sunfilm reflective/image copy 4.png", alt: "One way vision reflective window tint for daytime privacy" },
-
-  { label: "Frosted Film", category: "Frosted", height: 500, image: "/frostedfilm/image.png", alt: "Plain frosted glass film installed on bathroom windows in HBR Layout" },
-  { label: "Frosted Film 2", category: "Frosted", height: 460, image: "/frostedfilm/image copy.png", alt: "Translucent privacy film on residential glass partition" },
-  { label: "Frosted Film 3", category: "Frosted", height: 420, image: "/frostedfilm/image copy 2.png", alt: "Opaque frosted glass screen for office privacy" },
-  { label: "Frosted Film 4", category: "Frosted", height: 500, image: "/frostedfilm/image copy 3.png", alt: "Frosted window film installation in Bengaluru home" },
-
-  { label: "Digital Printing 1", category: "Digital Printing", height: 500, image: "/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.47 PM.jpeg", alt: "Custom digital printing with company logo on office glass door" },
-  { label: "Digital Printing 2", category: "Digital Printing", height: 460, image: "/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.48 PM.jpeg", alt: "Vibrant graphic printed on window film for retail store branding" },
-
-  { label: "Decorative Film 1", category: "Decorative", height: 500, image: "/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.28 PM.jpeg", alt: "Decorative floral pattern glass film on living room partition" },
-  { label: "Decorative Film 2", category: "Decorative", height: 460, image: "/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.37 PM.jpeg", alt: "Stained glass effect decorative window film in Bengaluru villa" },
-
-  { label: "Blackout Film 1", category: "Blackout", height: 500, image: "/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.20 PM.jpeg", alt: "100% solid blackout window film installed in bedroom" },
-  { label: "Blackout Film 2", category: "Blackout", height: 460, image: "/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.39 PM.jpeg", alt: "Light blocking opaque film for home theater room" },
-];
+// Real installation photos from lib/work.ts, with titles and alt text that match each photo.
+const heights = [500, 440, 480, 420, 500, 460];
+const galleryItems = work.map((w, i) => ({
+  label: w.title,
+  category: w.category,
+  height: heights[i % heights.length],
+  image: workSrc(w.id),
+  alt: w.alt,
+}));
 
 export default function Gallery() {
   const [activeFilter, setActiveFilter] = useState<(typeof filters)[number]>("All");
@@ -169,6 +146,7 @@ export default function Gallery() {
                     src={item.image}
                     alt={item.alt}
                     fill
+                    sizes="380px"
                     loading="lazy"
                     className="absolute inset-0 -z-10 object-cover"
                   />
@@ -234,6 +212,7 @@ export default function Gallery() {
                 src={item.image}
                 alt={item.alt}
                 fill
+                sizes="(min-width: 640px) 50vw, 100vw"
                 loading="lazy"
                 className="absolute inset-0 -z-10 object-cover"
               />

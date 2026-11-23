@@ -38,8 +38,8 @@ export default function GlassEtchingFilmPage() {
       description="The look of acid-etched or sandblasted glass in a film. Custom designs for doors, windows, partitions, pooja rooms and kitchen cabinets."
       price="100"
       slug="glass-etching-film-bengaluru"
-      imagePath="/frostedfilm/image copy 3.png"
-      imageAlt="Etched glass film with custom design on a door in Bengaluru"
+      imagePath="/work/frosted-fingerprint-design-office-cabin-glass-bengaluru.jpg"
+      imageAlt="Custom fingerprint design cut into frosted film on an office cabin glass partition in Bengaluru"
       faqs={faqs}
       content={
         <>

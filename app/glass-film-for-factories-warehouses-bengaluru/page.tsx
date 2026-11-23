@@ -34,8 +34,8 @@ export default function FactoriesWarehousesGlassFilmPage() {
       description="Practical, hard-wearing window films for factories, warehouses, labs and industrial offices: sun control, safety, blackout and frosted film."
       price="105"
       slug="glass-film-for-factories-warehouses-bengaluru"
-      imagePath="/Sunfilm reflective/image copy.png"
-      imageAlt="Reflective sun control film on factory office windows in Bengaluru"
+      imagePath="/work/silver-reflective-sun-film-window-bengaluru.jpg"
+      imageAlt="Silver reflective sun film being installed on a large window pane in Bengaluru"
       faqs={faqs}
       content={
         <>

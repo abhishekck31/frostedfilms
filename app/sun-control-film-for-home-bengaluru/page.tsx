@@ -35,8 +35,8 @@ export default function HomeSunControlFilmPage() {
       description="Protect your family from harsh sunlight and lower cooling costs with our premium home window tinting solutions."
       price="Contact us"
       slug="sun-control-film-for-home-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.40 PM.jpeg"
-      imageAlt="Residential sun control window film installation"
+      imagePath="/work/sun-control-film-bedroom-balcony-door-bengaluru.jpg"
+      imageAlt="Sun control film on a bedroom balcony sliding door in a Bengaluru apartment"
       faqs={faqs}
       content={
         <>

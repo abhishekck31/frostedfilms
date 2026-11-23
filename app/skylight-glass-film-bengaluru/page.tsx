@@ -38,8 +38,8 @@ export default function SkylightFilmPage() {
       description="Heat, glare and UV control films for skylights, glass roofs, staircase domes, pergolas and atriums in homes, offices and malls."
       price="105"
       slug="skylight-glass-film-bengaluru"
-      imagePath="/Sunfilm reflective/image copy 3.png"
-      imageAlt="Sun control film on a skylight glass roof in a Bengaluru home"
+      imagePath="/work/sun-control-film-double-height-windows-bengaluru.jpg"
+      imageAlt="Window film on high double-height windows above a glass railing in a Bengaluru home"
       faqs={faqs}
       content={
         <>

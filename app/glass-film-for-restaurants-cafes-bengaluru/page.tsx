@@ -38,8 +38,8 @@ export default function RestaurantGlassFilmPage() {
       description="Window branding, decorative partitions, frosted logos and sun control for restaurants, cafés, bakeries, bars and cloud kitchens."
       price="100"
       slug="glass-film-for-restaurants-cafes-bengaluru"
-      imagePath="/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.28 PM.jpeg"
-      imageAlt="Decorative and branded glass film in a Bengaluru café"
+      imagePath="/work/frosted-film-glass-doors-commercial-kitchen-bengaluru.jpg"
+      imageAlt="Frosted film on uPVC glass doors and windows of a commercial kitchen in Bengaluru"
       faqs={faqs}
       content={
         <>

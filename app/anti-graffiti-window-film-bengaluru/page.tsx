@@ -38,8 +38,8 @@ export default function AntiGraffitiFilmPage() {
       description="Clear sacrificial films that protect glass and mirrors from scratches, paint, markers and stickers. Replace the film, not the glass."
       price="120"
       slug="anti-graffiti-window-film-bengaluru"
-      imagePath="/Sunfilm reflective/image.png"
-      imageAlt="Clear anti-graffiti protection film on a shopfront glass in Bengaluru"
+      imagePath="/work/reflective-sun-film-ground-floor-window-bengaluru.jpg"
+      imageAlt="Reflective sun film on a ground-floor window giving daytime privacy, seen from outside in Bengaluru"
       faqs={faqs}
       content={
         <>

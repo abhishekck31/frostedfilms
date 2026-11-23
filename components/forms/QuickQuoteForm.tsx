@@ -19,7 +19,12 @@ export default function QuickQuoteForm({ serviceName }: QuickQuoteFormProps) {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
+    window.gtag?.("event", "generate_lead", {
+      method: "quote_form",
+      page_path: window.location.pathname,
+      service: serviceName,
+    });
+
     // Simulate form submission
     setTimeout(() => {
       setIsSubmitting(false);

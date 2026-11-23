@@ -34,8 +34,8 @@ export default function GymsGlassFilmPage() {
       description="Branded window graphics, privacy frosting, sun control and mirror film for gyms, CrossFit boxes, yoga and dance studios."
       price="100"
       slug="glass-film-for-gyms-bengaluru"
-      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.48 PM.jpeg"
-      imageAlt="Printed window graphics on a gym glass frontage in Bengaluru"
+      imagePath="/work/printed-vinyl-wall-graphics-office-bengaluru.jpg"
+      imageAlt="Large printed vinyl wall graphic with a sports theme in a Bengaluru office"
       faqs={faqs}
       content={
         <>

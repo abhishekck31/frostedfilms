@@ -4,37 +4,39 @@ import { useEffect, useState, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export function CustomCursor() {
-  const [position, setPosition] = useState({ x: -100, y: -100 });
   const [cursorType, setCursorType] = useState("default");
-  const [isTouch, setIsTouch] = useState(false);
+  const [isTouch, setIsTouch] = useState(true);
   const [ripples, setRipples] = useState<{ id: number; x: number; y: number }[]>([]);
-  
+
+  // Mouse position lives in refs and is applied straight to the DOM, so moving the
+  // mouse never re-renders React. Only a change of cursor type does.
   const outerRef = useRef<HTMLDivElement>(null);
+  const innerRef = useRef<HTMLDivElement>(null);
   const requestRef = useRef<number>();
+  const targetPos = useRef({ x: -100, y: -100 });
   const currentPos = useRef({ x: -100, y: -100 });
 
   useEffect(() => {
-    // Check if it's a touch device
-    if (window.matchMedia("(pointer: coarse)").matches) {
-      setIsTouch(true);
-      return;
-    }
+    // Touch devices keep the native behaviour and never start the listeners.
+    if (window.matchMedia("(pointer: coarse)").matches) return;
+    setIsTouch(false);
 
     const handleMouseMove = (e: MouseEvent) => {
-      setPosition({ x: e.clientX, y: e.clientY });
+      targetPos.current = { x: e.clientX, y: e.clientY };
+      if (innerRef.current) {
+        innerRef.current.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0) translate(-50%, -50%)`;
+      }
 
       const target = e.target as HTMLElement;
       const cursorState = target.closest("[data-cursor]")?.getAttribute("data-cursor");
-      
-      if (cursorState) {
-        setCursorType(cursorState);
-      } else {
-        const isButton = target.closest("button");
-        const isLink = target.closest("a");
-        if (isButton) setCursorType("button");
-        else if (isLink) setCursorType("link");
-        else setCursorType("default");
-      }
+      const next = cursorState
+        ? cursorState
+        : target.closest("button")
+          ? "button"
+          : target.closest("a")
+            ? "link"
+            : "default";
+      setCursorType((prev) => (prev === next ? prev : next));
     };
 
     const handleClick = (e: MouseEvent) => {
@@ -58,8 +60,8 @@ export function CustomCursor() {
     if (isTouch) return;
 
     const animate = () => {
-      currentPos.current.x += (position.x - currentPos.current.x) * 0.12;
-      currentPos.current.y += (position.y - currentPos.current.y) * 0.12;
+      currentPos.current.x += (targetPos.current.x - currentPos.current.x) * 0.12;
+      currentPos.current.y += (targetPos.current.y - currentPos.current.y) * 0.12;
 
       if (outerRef.current) {
         outerRef.current.style.transform = `translate3d(${currentPos.current.x}px, ${currentPos.current.y}px, 0) translate(-50%, -50%)`;
@@ -73,7 +75,7 @@ export function CustomCursor() {
     return () => {
       if (requestRef.current) cancelAnimationFrame(requestRef.current);
     };
-  }, [position, isTouch]);
+  }, [isTouch]);
 
   if (isTouch) return null;
 
@@ -146,13 +148,14 @@ export function CustomCursor() {
   return (
     <>
       <div
+        ref={innerRef}
         style={{
           position: "fixed",
           top: 0,
           left: 0,
           pointerEvents: "none",
           zIndex: 9999,
-          transform: `translate3d(${position.x}px, ${position.y}px, 0) translate(-50%, -50%)`,
+          transform: "translate3d(-100px, -100px, 0) translate(-50%, -50%)",
         }}
       >
         <motion.div

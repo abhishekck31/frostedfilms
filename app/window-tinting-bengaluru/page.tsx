@@ -40,8 +40,8 @@ export default function WindowTintingPage() {
       description="Professional window tinting for Bengaluru homes and offices — cooler rooms, less glare and UV protection without curtains."
       price="105"
       slug="window-tinting-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.41 PM.jpeg"
-      imageAlt="Tinted window film installed on residential windows in Bengaluru"
+      imagePath="/work/sun-control-film-upvc-sliding-door-bengaluru.jpg"
+      imageAlt="Dark tinted sun film on a new uPVC sliding balcony door in a Bengaluru home"
       faqs={faqs}
       content={
         <>

@@ -36,8 +36,8 @@ export default function CommercialSunControlFilmPage() {
       description="Optimize your building's energy efficiency and enhance employee comfort with our commercial-grade heat control window films."
       price="Contact us"
       slug="commercial-sun-control-film-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.42 PM.jpeg"
-      imageAlt="Commercial building exterior with sun control window film"
+      imagePath="/work/sun-control-film-office-corner-windows-bengaluru.jpg"
+      imageAlt="Sun control film on large corner windows of an office floor in Bengaluru"
       faqs={faqs}
       content={
         <>

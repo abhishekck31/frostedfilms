@@ -6,6 +6,7 @@ import { ScrollToTop } from "@/components/ui/ScrollToTop";
 import LenisProvider from "@/components/providers/LenisProvider";
 import Schema from "@/components/seo/Schema";
 import MobileCallBar from "@/components/layout/MobileCallBar";
+import Analytics from "@/components/seo/Analytics";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -83,6 +84,7 @@ export default function RootLayout({
     <html lang="en-IN">
       <body className={`${inter.variable} ${playfair.variable} antialiased`}>
         <Schema type="LocalBusiness" data={{}} />
+        <Analytics />
         <LenisProvider>
           {children}
           <ScrollToTop />

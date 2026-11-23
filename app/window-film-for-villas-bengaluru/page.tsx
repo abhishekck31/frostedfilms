@@ -38,8 +38,8 @@ export default function VillaWindowFilmPage() {
       description="Whole-house window film planning for villas and independent homes: heat control, privacy, safety, skylights and decorative glass in one visit."
       price="100"
       slug="window-film-for-villas-bengaluru"
-      imagePath="/frostedfilm/image copy 2.png"
-      imageAlt="Frosted and sun control window film installed in a Bengaluru villa"
+      imagePath="/work/sun-control-film-double-height-windows-bengaluru.jpg"
+      imageAlt="Window film on high double-height windows above a glass railing in a Bengaluru home"
       faqs={faqs}
       content={
         <>

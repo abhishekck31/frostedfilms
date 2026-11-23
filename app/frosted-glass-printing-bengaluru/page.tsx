@@ -38,8 +38,8 @@ export default function FrostedGlassPrintingPage() {
       description="Full-colour logos, patterns, photos and text printed on frosted film. Privacy and branding in one layer."
       price="135"
       slug="frosted-glass-printing-bengaluru"
-      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.56 PM.jpeg"
-      imageAlt="Printed frosted film with company branding on office glass in Bengaluru"
+      imagePath="/work/frosted-film-logo-office-cabin-bengaluru.jpg"
+      imageAlt="Frosted glass cabin with printed company logo and wave graphic in a Bengaluru office"
       faqs={faqs}
       content={
         <>

@@ -38,8 +38,8 @@ export default function GlassDoorFilmPage() {
       description="Privacy, decorative, logo and safety films for main doors, sliding doors, office doors, cabin doors and shower doors."
       price="100"
       slug="glass-door-film-bengaluru"
-      imagePath="/frostedfilm/image.png"
-      imageAlt="Frosted film with design on a glass door in Bengaluru"
+      imagePath="/work/frosted-logo-glass-door-office-bengaluru.jpg"
+      imageAlt="Frosted office glass door with colour company logo and stripe bands in Bengaluru"
       faqs={faqs}
       content={
         <>

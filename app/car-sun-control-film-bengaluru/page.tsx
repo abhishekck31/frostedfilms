@@ -35,8 +35,8 @@ export default function CarSunControlFilmPage() {
       description="Drive in comfort with our advanced automotive heat control and UV protection window films."
       price="Contact us"
       slug="car-sun-control-film-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.39 PM.jpeg"
-      imageAlt="Premium car sun control window tinting"
+      imagePath="/work/sun-control-film-office-facade-windows-bengaluru.jpg"
+      imageAlt="Tinted sun control film on a long run of office façade windows in Bengaluru at sunset"
       faqs={faqs}
       content={
         <>

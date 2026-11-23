@@ -34,8 +34,8 @@ export default function BedroomWindowFilmPage() {
       description="Privacy from neighbouring flats, darker mornings and a cooler room: frosted, blackout, tinted and heat rejection films for bedroom windows."
       price="100"
       slug="bedroom-window-film-bengaluru"
-      imagePath="/frostedfilm/image copy.png"
-      imageAlt="Privacy film on bedroom window in a Bengaluru apartment"
+      imagePath="/work/sun-control-film-bedroom-balcony-door-bengaluru.jpg"
+      imageAlt="Sun control film on a bedroom balcony sliding door in a Bengaluru apartment"
       faqs={faqs}
       content={
         <>

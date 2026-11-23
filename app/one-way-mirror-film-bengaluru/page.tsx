@@ -38,8 +38,8 @@ export default function OneWayMirrorFilmPage() {
       description="One way mirror film for home and office windows: mirror outside, clear view inside during the day, with strong heat and glare reduction."
       price="105"
       slug="one-way-mirror-film-bengaluru"
-      imagePath="/Sunfilm reflective/image.png"
-      imageAlt="One way mirror film on office windows in Bengaluru"
+      imagePath="/work/reflective-sun-film-ground-floor-window-bengaluru.jpg"
+      imageAlt="Reflective sun film on a ground-floor window giving daytime privacy, seen from outside in Bengaluru"
       faqs={faqs}
       content={
         <>

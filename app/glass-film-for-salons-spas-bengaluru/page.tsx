@@ -34,8 +34,8 @@ export default function SalonsSpasGlassFilmPage() {
       description="Elegant frosted privacy, decorative patterns and printed branding for salon frontages, spa treatment rooms and nail studios."
       price="100"
       slug="glass-film-for-salons-spas-bengaluru"
-      imagePath="/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.28 PM.jpeg"
-      imageAlt="Decorative frosted film on salon glass in Bengaluru"
+      imagePath="/work/printed-shop-window-graphics-hbr-layout-bengaluru.jpg"
+      imageAlt="Full-colour printed window graphics on a bridal makeup studio shopfront in HBR Layout, Bengaluru"
       faqs={faqs}
       content={
         <>

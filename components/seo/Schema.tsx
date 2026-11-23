@@ -1,5 +1,5 @@
 import React from "react";
-import { BUSINESS, SITE_URL, servicePages } from "@/lib/site";
+import { BUSINESS, PROFILES, SITE_URL, servicePages } from "@/lib/site";
 import { areas } from "@/lib/areas";
 
 type SchemaProps = {
@@ -53,7 +53,7 @@ export default function Schema({ type, data }: SchemaProps) {
         areaServed: "IN",
         availableLanguage: ["English", "Kannada", "Hindi"],
       },
-      sameAs: [BUSINESS.instagram],
+      sameAs: PROFILES,
       areaServed: [
         { "@type": "City", name: "Bengaluru" },
         ...areas.map((a) => ({ "@type": "Place", name: `${a.name}, Bengaluru` })),

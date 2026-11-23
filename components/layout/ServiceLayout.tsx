@@ -11,7 +11,7 @@ import Navbar from "@/components/layout/Navbar";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import Link from "next/link";
 import { Phone } from "lucide-react";
-import { BUSINESS, SITE_URL, relatedServices } from "@/lib/site";
+import { BUSINESS, SITE_URL, kannadaPages, relatedServices } from "@/lib/site";
 
 type FAQ = {
   question: string;
@@ -79,6 +79,12 @@ export default function ServiceLayout({
                 {title}
               </h1>
 
+              {kannadaPages[slug] && (
+                <Link href={`/${kannadaPages[slug]}`} lang="kn" className="-mt-3 mb-5 inline-block text-sm text-mint-dark hover:underline">
+                  ಕನ್ನಡದಲ್ಲಿ ಓದಿ →
+                </Link>
+              )}
+
               {/* Above-the-fold call to action: on phones the quote form is far below the content */}
               <div className="mb-6 flex flex-col gap-3 rounded-2xl border border-gray-100 bg-gray-50 p-4 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-charcoal">
@@ -109,6 +115,7 @@ export default function ServiceLayout({
                   alt={imageAlt}
                   fill
                   priority
+                  sizes="(min-width: 1024px) 800px, 100vw"
                   className="object-cover"
                 />
               </div>

@@ -38,8 +38,8 @@ export default function FrostedGlassPaperPage() {
       description="Frosted glass paper (frosted window film) for bathrooms, bedrooms, offices and glass doors. Privacy with daylight, cut and fitted edge-to-edge by our own team."
       price="100"
       slug="frosted-glass-paper-bengaluru"
-      imagePath="/frostedfilm/image.png"
-      imageAlt="Frosted glass paper applied on bathroom window glass in Bengaluru"
+      imagePath="/work/frosted-film-glass-doors-commercial-kitchen-bengaluru.jpg"
+      imageAlt="Frosted film on uPVC glass doors and windows of a commercial kitchen in Bengaluru"
       faqs={faqs}
       content={
         <>

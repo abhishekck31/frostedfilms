@@ -40,8 +40,8 @@ export default function BathroomWindowFilmPage() {
       description="Day-and-night privacy for bathroom windows, ventilators and shower glass — without losing natural light."
       price="100"
       slug="bathroom-window-frosted-film-bengaluru"
-      imagePath="/frostedfilm/image copy 2.png"
-      imageAlt="Frosted privacy film on a bathroom window in a Bengaluru home"
+      imagePath="/work/frosted-film-apartment-sliding-door-bengaluru.jpg"
+      imageAlt="Full-height frosted film on a sliding glass door in a Bengaluru apartment bedroom"
       faqs={faqs}
       content={
         <>

@@ -42,8 +42,8 @@ export default function UvProtectionFilmPage() {
       description="Clear and tinted UV-blocking window films that stop up to 99% of UV rays, protect furniture and floors from fading, and keep your view open."
       price="105"
       slug="uv-protection-window-film-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.39 PM.jpeg"
-      imageAlt="UV protection window film installed on living room windows in Bengaluru"
+      imagePath="/work/sun-control-film-balcony-sliding-door-bengaluru.jpg"
+      imageAlt="Clear-view sun control film on a villa balcony sliding door in Bengaluru"
       faqs={faqs}
       content={
         <>

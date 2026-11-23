@@ -36,8 +36,8 @@ export default function SandblastGlassFilmPage() {
       description="The premium etched-glass look of sandblasting — at a fraction of the cost, installed in hours and removable anytime."
       price="100"
       slug="sandblast-glass-film-bengaluru"
-      imagePath="/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.37 PM.jpeg"
-      imageAlt="Sandblast effect glass film on a window in Bengaluru"
+      imagePath="/work/frosted-film-glass-doors-commercial-kitchen-bengaluru.jpg"
+      imageAlt="Frosted film on uPVC glass doors and windows of a commercial kitchen in Bengaluru"
       faqs={faqs}
       content={
         <>

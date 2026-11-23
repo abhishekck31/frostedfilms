@@ -35,8 +35,8 @@ export default function PrivacyWindowFilmPage() {
       description="Secure your space from prying eyes with our elegant, durable privacy films for homes, bathrooms, and office partitions."
       price="100"
       slug="privacy-window-film-bengaluru"
-      imagePath="/frostedfilm/image.png"
-      imageAlt="Privacy window film installed on residential glass doors"
+      imagePath="/work/frosted-film-staircase-duplex-windows-bengaluru.jpg"
+      imageAlt="Frosted privacy film on tall staircase windows and sliding glass in a Bengaluru duplex"
       faqs={faqs}
       content={
         <>

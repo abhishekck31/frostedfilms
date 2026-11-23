@@ -40,8 +40,8 @@ export default function GlassPartitionFrostingPage() {
       description="Frosted bands, gradients, lines and logos for office glass partitions — privacy for meetings, safety visibility for glass walls."
       price="100"
       slug="glass-partition-frosting-bengaluru"
-      imagePath="/Lines frosted for office/image copy.png"
-      imageAlt="Frosted band film on office glass partitions in a Bengaluru office"
+      imagePath="/work/frosted-film-office-glass-partitions-bengaluru.jpg"
+      imageAlt="Frosted film on frameless glass partitions during an office fit-out in Bengaluru"
       faqs={faqs}
       content={
         <>

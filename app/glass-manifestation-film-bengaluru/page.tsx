@@ -38,8 +38,8 @@ export default function GlassManifestationPage() {
       description="Safety strips, dots, patterns and branded bands for glass doors, partitions and shopfronts in offices, malls, clinics and homes."
       price="115"
       slug="glass-manifestation-film-bengaluru"
-      imagePath="/Lines frosted for office/image copy 2.png"
-      imageAlt="Frosted manifestation strips on office glass partitions in Bengaluru"
+      imagePath="/work/frosted-stripe-film-logo-office-partition-bengaluru.jpg"
+      imageAlt="Striped frosted film with printed company logos on office glass partitions in Bengaluru"
       faqs={faqs}
       content={
         <>

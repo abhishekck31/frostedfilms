@@ -1,5 +1,5 @@
 import { MetadataRoute } from "next";
-import { SITE_URL, blogPosts, servicePages } from "@/lib/site";
+import { SITE_URL, blogPosts, kannadaPages, servicePages } from "@/lib/site";
 import { areas } from "@/lib/areas";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -14,6 +14,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     })),
     { url: `${SITE_URL}/areas-we-serve`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/our-work`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    ...Object.values(kannadaPages).map((path) => ({
+      url: `${SITE_URL}/${path}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     ...areas.map((a) => ({
       url: `${SITE_URL}/glass-film/${a.slug}`,
       lastModified: now,

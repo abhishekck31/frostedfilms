@@ -38,8 +38,8 @@ export default function SchoolGlassFilmPage() {
       description="Safety film, sun control, anti-glare, privacy and colourful decorative films for schools, play schools, colleges and coaching centres."
       price="100"
       slug="glass-film-for-schools-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.40 PM.jpeg"
-      imageAlt="Sun control and safety film on classroom windows in Bengaluru"
+      imagePath="/work/sun-control-film-office-corner-windows-bengaluru.jpg"
+      imageAlt="Sun control film on large corner windows of an office floor in Bengaluru"
       faqs={faqs}
       content={
         <>

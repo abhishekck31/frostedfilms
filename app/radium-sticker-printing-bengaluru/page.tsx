@@ -38,8 +38,8 @@ export default function RadiumStickerPage() {
       description="Reflective radium stickers, logos and signs for bikes, cars, gates, apartments, shops and safety markings, cut and printed in our HBR Layout workshop."
       price="40"
       slug="radium-sticker-printing-bengaluru"
-      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.49 PM.jpeg"
-      imageAlt="Custom radium reflective stickers and logos made in Bengaluru"
+      imagePath="/work/printed-vinyl-wall-graphics-office-bengaluru.jpg"
+      imageAlt="Large printed vinyl wall graphic with a sports theme in a Bengaluru office"
       faqs={faqs}
       content={
         <>

@@ -34,8 +34,8 @@ export default function StaircaseGlassFilmPage() {
       description="Sun control, privacy, decorative and safety film for staircase windows, double-height duplex glass and glass railings in homes and villas."
       price="100"
       slug="staircase-glass-film-bengaluru"
-      imagePath="/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.37 PM.jpeg"
-      imageAlt="Decorative film on staircase glass in a Bengaluru duplex"
+      imagePath="/work/frosted-film-staircase-duplex-windows-bengaluru.jpg"
+      imageAlt="Frosted privacy film on tall staircase windows and sliding glass in a Bengaluru duplex"
       faqs={faqs}
       content={
         <>

@@ -35,8 +35,8 @@ export default function VinylStickerPrintingPage() {
       description="Custom die-cut stickers, waterproof labels, and premium product packaging vinyl printing tailored for your brand."
       price="Contact us"
       slug="vinyl-sticker-printing-bengaluru"
-      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.47 PM.jpeg"
-      imageAlt="Custom vinyl sticker printing and die cut labels"
+      imagePath="/work/printed-shop-window-graphics-hbr-layout-bengaluru.jpg"
+      imageAlt="Full-colour printed window graphics on a bridal makeup studio shopfront in HBR Layout, Bengaluru"
       faqs={faqs}
       content={
         <>

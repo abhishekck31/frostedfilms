@@ -40,8 +40,8 @@ export default function GlassFilmInstallationPage() {
       description="One team for every kind of glass film in Bengaluru — privacy, heat control, decoration and branding — supplied and installed from ₹100 per sq.ft."
       price="100"
       slug="glass-film-installation-bengaluru"
-      imagePath="/Lines frosted for office/image.png"
-      imageAlt="Glass film installed on office windows and partitions in Bengaluru"
+      imagePath="/work/frosted-fingerprint-design-office-cabin-glass-bengaluru.jpg"
+      imageAlt="Custom fingerprint design cut into frosted film on an office cabin glass partition in Bengaluru"
       faqs={faqs}
       content={
         <>

@@ -36,8 +36,8 @@ export default function ReflectiveSunFilmPage() {
       description="Silver and coloured reflective films that turn your windows into one-way mirrors by day while rejecting heat and glare."
       price="105"
       slug="reflective-sun-film-bengaluru"
-      imagePath="/Sunfilm reflective/image.png"
-      imageAlt="Reflective sun control film installed on high windows in Bengaluru"
+      imagePath="/work/silver-reflective-sun-film-window-bengaluru.jpg"
+      imageAlt="Silver reflective sun film being installed on a large window pane in Bengaluru"
       faqs={faqs}
       content={
         <>

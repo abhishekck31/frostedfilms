@@ -38,8 +38,8 @@ export default function WindowFilmReplacementPage() {
       description="Clean removal of old, bubbled, peeling or faded window film and stickers, and replacement with new long-lasting film."
       price="100"
       slug="window-film-replacement-bengaluru"
-      imagePath="/suncontrolfilm/WhatsApp Image 2026-06-30 at 3.25.20 PM.jpeg"
-      imageAlt="Old window film being replaced with new sun control film in Bengaluru"
+      imagePath="/work/reflective-sun-film-ground-floor-window-bengaluru.jpg"
+      imageAlt="Reflective sun film on a ground-floor window giving daytime privacy, seen from outside in Bengaluru"
       faqs={faqs}
       content={
         <>

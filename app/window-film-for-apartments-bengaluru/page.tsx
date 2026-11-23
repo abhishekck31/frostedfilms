@@ -36,8 +36,8 @@ export default function ApartmentWindowFilmPage() {
       description="Privacy and heat control for flats and gated communities — balcony doors, bedrooms and bathrooms — without drilling or changing the façade."
       price="100"
       slug="window-film-for-apartments-bengaluru"
-      imagePath="/frostedfilm/image copy 3.png"
-      imageAlt="Privacy window film installed in a Bengaluru apartment"
+      imagePath="/work/sun-control-film-balcony-sliding-door-bengaluru.jpg"
+      imageAlt="Clear-view sun control film on a villa balcony sliding door in Bengaluru"
       faqs={faqs}
       content={
         <>

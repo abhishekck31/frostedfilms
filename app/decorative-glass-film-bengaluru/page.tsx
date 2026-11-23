@@ -39,8 +39,8 @@ export default function DecorativeGlassFilmPage() {
       description="Transform plain glass into stunning architectural features with our wide range of decorative window films."
       price="125"
       slug="decorative-glass-film-bengaluru"
-      imagePath="/decorativefilm/WhatsApp Image 2026-06-30 at 3.23.38 PM.jpeg"
-      imageAlt="Decorative floral glass film installed on a glass partition door"
+      imagePath="/work/decorative-frosted-film-staircase-windows-bengaluru.jpg"
+      imageAlt="Patterned decorative frosted film on corner staircase windows in Bengaluru"
       faqs={faqs}
       content={
         <>

@@ -35,8 +35,8 @@ export default function CustomLogoGlassFilmPage() {
       description="Professional custom printed glass films to elevate your corporate identity on office partitions, conference rooms, and shop fronts."
       price="Contact us"
       slug="custom-logo-glass-film-bengaluru"
-      imagePath="/digitalprinting/WhatsApp Image 2026-06-30 at 3.19.48 PM.jpeg"
-      imageAlt="Custom logo printed on office glass partition"
+      imagePath="/work/frosted-logo-glass-door-office-bengaluru.jpg"
+      imageAlt="Frosted office glass door with colour company logo and stripe bands in Bengaluru"
       faqs={faqs}
       content={
         <>
