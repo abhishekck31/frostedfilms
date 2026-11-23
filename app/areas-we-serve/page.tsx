@@ -8,9 +8,9 @@ import { areas, type Area } from "@/lib/areas";
 import { BUSINESS } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Glass Film Installation Across Bangalore | 40+ Areas Served — FrostedFilms",
+  title: "Glass Film Installation Across Bangalore | 100 Areas Served — FrostedFilms",
   description:
-    "Frosted film, sun control film and decorative glass film installed across all of Bengaluru — Whitefield, Koramangala, Indiranagar, HSR, Hebbal, Electronic City and 40+ more areas. Free site visit.",
+    "Frosted film, sun control film and decorative glass film installed across all of Bengaluru — Whitefield, Koramangala, Indiranagar, HSR, Hebbal, Electronic City, RR Nagar, Yelahanka, Hoskote and 90+ more areas. Free site visit.",
   alternates: { canonical: "/areas-we-serve" },
 };
 

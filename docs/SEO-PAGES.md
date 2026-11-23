@@ -1,6 +1,6 @@
 # FrostedFilms — New Pages
 
-All 88 pages created in the SEO updates (58 in commits `ab3c671` and `f5568b9`, plus 30 on November 18, 2026). They are live once the latest version of `main` is deployed.
+All 162 pages created in the SEO updates: 58 in commits `ab3c671` and `f5568b9`, 30 on November 18, 2026, and 74 on November 23, 2026. They are live once the latest version of `main` is deployed.
 
 ## Service pages (10)
 
@@ -133,6 +133,118 @@ All 88 pages created in the SEO updates (58 in commits `ab3c671` and `f5568b9`, 
 - [Glass Door Safety Stickers Guide](https://www.frostedfilms.in/blog/glass-door-safety-stickers-guide)
 - [Glass Film for Clinics and Schools](https://www.frostedfilms.in/blog/glass-film-for-clinics-and-schools)
 - [How to Remove Old Window Film](https://www.frostedfilms.in/blog/how-to-remove-old-window-film)
+
+
+## November 23, 2026 update: 14 landing pages, 3 blog posts, 57 new area pages
+
+Area coverage went from 43 to 100 localities. Area pages now link both ways to nearby areas and list every other area in the same zone.
+
+### Landing pages (14)
+
+- [Sun Film for Windows](https://www.frostedfilms.in/sun-film-for-windows-bengaluru)
+- [Black Film for Windows](https://www.frostedfilms.in/black-film-for-windows-bengaluru)
+- [Frosted Glass Paper](https://www.frostedfilms.in/frosted-glass-paper-bengaluru)
+- [One Way Mirror Film](https://www.frostedfilms.in/one-way-mirror-film-bengaluru)
+- [Window Film Dealers & Installers](https://www.frostedfilms.in/window-film-dealers-bengaluru)
+- [Office Glass Film](https://www.frostedfilms.in/office-glass-film-bengaluru)
+- [Bedroom Window Film](https://www.frostedfilms.in/bedroom-window-film-bengaluru)
+- [Shower Glass Frosting](https://www.frostedfilms.in/shower-glass-film-bengaluru)
+- [Staircase, Duplex & Railing Glass Film](https://www.frostedfilms.in/staircase-glass-film-bengaluru)
+- [Removable Window Film for Renters](https://www.frostedfilms.in/removable-window-film-bengaluru)
+- [Glass Film for Gyms](https://www.frostedfilms.in/glass-film-for-gyms-bengaluru)
+- [Glass Film for Salons & Spas](https://www.frostedfilms.in/glass-film-for-salons-spas-bengaluru)
+- [Showroom Glass Film](https://www.frostedfilms.in/glass-film-for-showrooms-bengaluru)
+- [Glass Film for Factories & Warehouses](https://www.frostedfilms.in/glass-film-for-factories-warehouses-bengaluru)
+
+### Blog posts (3)
+
+- [Sun Control Film Price per Sq.ft in Bangalore (2026)](https://www.frostedfilms.in/blog/sun-control-film-price-bangalore)
+- [Best Window Film for Homes in Bangalore](https://www.frostedfilms.in/blog/best-window-film-for-home-bangalore)
+- [Frosted Film vs Sandblasted Glass](https://www.frostedfilms.in/blog/frosted-film-vs-sandblasted-glass)
+
+### New area pages (57)
+
+#### North Bengaluru (6)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Vidyaranyapura | 560097 | https://www.frostedfilms.in/glass-film/vidyaranyapura |
+| Sanjay Nagar | 560094 | https://www.frostedfilms.in/glass-film/sanjay-nagar |
+| Mathikere | 560054 | https://www.frostedfilms.in/glass-film/mathikere |
+| Horamavu | 560043 | https://www.frostedfilms.in/glass-film/horamavu |
+| Hegde Nagar | 560077 | https://www.frostedfilms.in/glass-film/hegde-nagar |
+| Bagalur | 562149 | https://www.frostedfilms.in/glass-film/bagalur |
+
+#### East Bengaluru (15)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Kasturi Nagar | 560043 | https://www.frostedfilms.in/glass-film/kasturi-nagar |
+| Lingarajapuram | 560084 | https://www.frostedfilms.in/glass-film/lingarajapuram |
+| Richards Town | 560005 | https://www.frostedfilms.in/glass-film/richards-town |
+| Old Airport Road (HAL) | 560017 | https://www.frostedfilms.in/glass-film/old-airport-road |
+| Jeevan Bima Nagar | 560075 | https://www.frostedfilms.in/glass-film/jeevan-bima-nagar |
+| Kaggadasapura | 560093 | https://www.frostedfilms.in/glass-film/kaggadasapura |
+| Kundalahalli | 560037 | https://www.frostedfilms.in/glass-film/kundalahalli |
+| Varthur | 560087 | https://www.frostedfilms.in/glass-film/varthur |
+| Kadugodi | 560067 | https://www.frostedfilms.in/glass-film/kadugodi |
+| Kadubeesanahalli | 560103 | https://www.frostedfilms.in/glass-film/kadubeesanahalli |
+| Harlur | 560102 | https://www.frostedfilms.in/glass-film/harlur |
+| Kasavanahalli | 560035 | https://www.frostedfilms.in/glass-film/kasavanahalli |
+| Sarjapur | 562125 | https://www.frostedfilms.in/glass-film/sarjapur |
+| Ejipura | 560047 | https://www.frostedfilms.in/glass-film/ejipura |
+| Hoskote | 562114 | https://www.frostedfilms.in/glass-film/hoskote |
+
+#### South Bengaluru (16)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Madiwala | 560068 | https://www.frostedfilms.in/glass-film/madiwala |
+| Bommanahalli | 560068 | https://www.frostedfilms.in/glass-film/bommanahalli |
+| Begur | 560068 | https://www.frostedfilms.in/glass-film/begur |
+| Akshayanagar | 560068 | https://www.frostedfilms.in/glass-film/akshayanagar |
+| Kudlu Gate | 560068 | https://www.frostedfilms.in/glass-film/kudlu-gate |
+| Hosa Road | 560100 | https://www.frostedfilms.in/glass-film/hosa-road |
+| Bommasandra | 560099 | https://www.frostedfilms.in/glass-film/bommasandra |
+| Jigani | 560105 | https://www.frostedfilms.in/glass-film/jigani |
+| Attibele | 562107 | https://www.frostedfilms.in/glass-film/attibele |
+| Hulimavu | 560076 | https://www.frostedfilms.in/glass-film/hulimavu |
+| Arekere | 560076 | https://www.frostedfilms.in/glass-film/arekere |
+| Uttarahalli | 560061 | https://www.frostedfilms.in/glass-film/uttarahalli |
+| Kumaraswamy Layout | 560078 | https://www.frostedfilms.in/glass-film/kumaraswamy-layout |
+| Padmanabhanagar | 560070 | https://www.frostedfilms.in/glass-film/padmanabhanagar |
+| Girinagar | 560085 | https://www.frostedfilms.in/glass-film/girinagar |
+| Kanakapura Road | 560062 | https://www.frostedfilms.in/glass-film/kanakapura-road |
+
+#### West Bengaluru (12)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Basaveshwaranagar | 560079 | https://www.frostedfilms.in/glass-film/basaveshwaranagar |
+| Mahalakshmi Layout | 560086 | https://www.frostedfilms.in/glass-film/mahalakshmi-layout |
+| Nandini Layout | 560096 | https://www.frostedfilms.in/glass-film/nandini-layout |
+| Nagarbhavi | 560072 | https://www.frostedfilms.in/glass-film/nagarbhavi |
+| Chandra Layout | 560040 | https://www.frostedfilms.in/glass-film/chandra-layout |
+| Rajarajeshwari Nagar | 560098 | https://www.frostedfilms.in/glass-film/rajarajeshwari-nagar |
+| Kengeri | 560060 | https://www.frostedfilms.in/glass-film/kengeri |
+| Mysore Road | 560026 | https://www.frostedfilms.in/glass-film/mysore-road |
+| Magadi Road | 560023 | https://www.frostedfilms.in/glass-film/magadi-road |
+| Jalahalli | 560013 | https://www.frostedfilms.in/glass-film/jalahalli |
+| Dasarahalli | 560057 | https://www.frostedfilms.in/glass-film/dasarahalli |
+| Nelamangala | 562123 | https://www.frostedfilms.in/glass-film/nelamangala |
+
+#### Central Bengaluru (8)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Shivajinagar | 560051 | https://www.frostedfilms.in/glass-film/shivajinagar |
+| Vasanth Nagar | 560052 | https://www.frostedfilms.in/glass-film/vasanth-nagar |
+| Sadashivanagar | 560080 | https://www.frostedfilms.in/glass-film/sadashivanagar |
+| Richmond Town | 560025 | https://www.frostedfilms.in/glass-film/richmond-town |
+| Shanti Nagar | 560027 | https://www.frostedfilms.in/glass-film/shanti-nagar |
+| Seshadripuram | 560020 | https://www.frostedfilms.in/glass-film/seshadripuram |
+| Chickpet | 560053 | https://www.frostedfilms.in/glass-film/chickpet |
+| Chamrajpet | 560018 | https://www.frostedfilms.in/glass-film/chamrajpet |
 
 ## For Google Search Console
 

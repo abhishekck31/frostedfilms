@@ -78,9 +78,42 @@ export const servicePages: ServicePage[] = [
   { slug: "shop-window-graphics-bengaluru", label: "Shop Window Graphics", price: 135, group: "printing" },
   { slug: "frosted-glass-printing-bengaluru", label: "Frosted Glass Printing", price: 135, group: "printing" },
   { slug: "radium-sticker-printing-bengaluru", label: "Radium Sticker Printing", price: 40, group: "printing" },
+  // Added 2026-11-23
+  { slug: "sun-film-for-windows-bengaluru", label: "Sun Film for Windows", price: 105, group: "window-films" },
+  { slug: "black-film-for-windows-bengaluru", label: "Black Film for Windows", price: 105, group: "window-films" },
+  { slug: "frosted-glass-paper-bengaluru", label: "Frosted Glass Paper", price: 100, group: "privacy" },
+  { slug: "one-way-mirror-film-bengaluru", label: "One Way Mirror Film", price: 105, group: "privacy" },
+  { slug: "window-film-dealers-bengaluru", label: "Window Film Dealers & Installers", price: 100, group: "window-films" },
+  { slug: "office-glass-film-bengaluru", label: "Office Glass Film", price: 100, group: "privacy" },
+  { slug: "bedroom-window-film-bengaluru", label: "Bedroom Window Film", price: 100, group: "privacy" },
+  { slug: "shower-glass-film-bengaluru", label: "Shower Glass Frosting", price: 100, group: "privacy" },
+  { slug: "staircase-glass-film-bengaluru", label: "Staircase & Duplex Glass Film", price: 100, group: "window-films" },
+  { slug: "removable-window-film-bengaluru", label: "Removable Window Film for Renters", price: 100, group: "privacy" },
+  { slug: "glass-film-for-gyms-bengaluru", label: "Glass Film for Gyms", price: 100, group: "printing" },
+  { slug: "glass-film-for-salons-spas-bengaluru", label: "Glass Film for Salons & Spas", price: 100, group: "printing" },
+  { slug: "glass-film-for-showrooms-bengaluru", label: "Showroom Glass Film", price: 105, group: "window-films" },
+  { slug: "glass-film-for-factories-warehouses-bengaluru", label: "Glass Film for Factories & Warehouses", price: 105, group: "window-films" },
 ];
 
 export const blogPosts = [
+  {
+    slug: "sun-control-film-price-bangalore",
+    title: "Sun Control Film Price per Sq.ft in Bangalore (2026): Full Breakdown",
+    description: "Installed price by film type and window size, what pushes the price up, and how to avoid overpaying.",
+    date: "2026-11-23",
+  },
+  {
+    slug: "best-window-film-for-home-bangalore",
+    title: "Best Window Film for Homes in Bangalore (2026): Room-by-Room Guide",
+    description: "Which film to choose for bathrooms, bedrooms, west-facing balconies, home offices and staircases.",
+    date: "2026-11-23",
+  },
+  {
+    slug: "frosted-film-vs-sandblasted-glass",
+    title: "Frosted Film vs Sandblasted Glass vs Frosted Glass: Which Is Best?",
+    description: "Cost, looks, privacy, cleaning and flexibility compared.",
+    date: "2026-11-23",
+  },
   {
     slug: "west-facing-window-heat-solutions",
     title: "West-Facing Rooms in Bangalore: 7 Ways to Beat the Afternoon Heat",

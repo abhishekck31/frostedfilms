@@ -10,10 +10,24 @@ import QuickQuoteForm from "@/components/forms/QuickQuoteForm";
 import TrustSignals from "@/components/sections/TrustSignals";
 import PricingTable from "@/components/sections/PricingTable";
 import Schema from "@/components/seo/Schema";
-import { areas, getArea } from "@/lib/areas";
+import { areas, getArea, getNearbyAreas, type Area } from "@/lib/areas";
 import { BUSINESS, SITE_URL, servicePages } from "@/lib/site";
 
 type Props = { params: { area: string } };
+
+// What we see most often in each part of the city, so every page explains the local context.
+const zoneContext: Record<Area["zone"], string> = {
+  North:
+    "North Bengaluru, from Hebbal and Manyata Tech Park up to Yelahanka and the airport road, is where our workshop is. New apartment towers and villa layouts here usually have big sliding doors and open views to the west, so heat rejection and privacy films are the most common jobs, and we can usually reach you the same day.",
+  East:
+    "East Bengaluru, covering Whitefield, the Outer Ring Road tech corridor, Marathahalli and Sarjapur Road, has Bengaluru's highest density of tech parks and gated apartments. Offices call us for cabin frosting, glass manifestation and glare control. Residents in high-rises call for society-approved sun control and balcony privacy film.",
+  South:
+    "South Bengaluru, from Koramangala and Jayanagar to Electronic City and the Hosur Road industrial belt, mixes established residential layouts, busy commercial streets and large factories. Jobs here range from bathroom window frosting and shopfront graphics to industrial blackout and safety film.",
+  West:
+    "West Bengaluru, from Rajajinagar and Vijayanagar to RR Nagar, Peenya and Nelamangala, has large independent homes, older buildings with clear glass, and Bengaluru's biggest industrial areas. Frosted film over old glass, west-side sun control and hard-wearing industrial films are what we install most.",
+  Central:
+    "Central Bengaluru, covering MG Road, the CBD, Shivajinagar and the old city around Chickpet, is about offices, retail and high-footfall shopfronts. Glass branding, one-way vision graphics, office frosting and clear heat rejection that keeps the façade looking premium are our main work here.",
+};
 
 export const dynamicParams = false;
 
@@ -35,7 +49,8 @@ export default function AreaPage({ params }: Props) {
   const area = getArea(params.area);
   if (!area) notFound();
 
-  const nearby = area.nearby.map(getArea).filter((a): a is NonNullable<typeof a> => Boolean(a));
+  const nearby = getNearbyAreas(area.slug);
+  const sameZone = areas.filter((a) => a.zone === area.zone && a.slug !== area.slug && !nearby.some((n) => n.slug === a.slug));
   const featured = servicePages.filter((s) =>
     [
       "frosted-film-bengaluru",
@@ -62,6 +77,10 @@ export default function AreaPage({ params }: Props) {
     {
       question: `How soon can you come to ${area.name}?`,
       answer: `Most site visits in ${area.name} can be scheduled within 24–48 hours. Small jobs like a bathroom window or a cabin door are usually installed the same day as the visit.`,
+    },
+    {
+      question: `Which glass film is most popular in ${area.name}?`,
+      answer: `In ${area.name}, the jobs we do most are ${area.commonJobs.map((j) => j.toLowerCase()).join(", ")}. We bring samples to the site visit so you can see each option on your own glass before you decide.`,
     },
     {
       question: "Can the film be removed later?",
@@ -121,6 +140,9 @@ export default function AreaPage({ params }: Props) {
                   ))}
                 </ul>
 
+                <h2>Glass Film in {area.zone} Bengaluru</h2>
+                <p>{zoneContext[area.zone]}</p>
+
                 <h2>How It Works</h2>
                 <ol>
                   <li><strong>Call or WhatsApp</strong> {BUSINESS.phoneDisplay} with photos or rough sizes of your glass.</li>
@@ -176,6 +198,22 @@ export default function AreaPage({ params }: Props) {
                       All areas →
                     </Link>
                   </div>
+                </div>
+              )}
+
+              {sameZone.length > 0 && (
+                <div className="mt-10">
+                  <h2 className="text-2xl font-serif text-charcoal mb-4">More Areas in {area.zone} Bengaluru</h2>
+                  <p className="text-sm text-gray-600 leading-relaxed">
+                    {sameZone.map((a, i) => (
+                      <span key={a.slug}>
+                        <Link href={`/glass-film/${a.slug}`} className="hover:text-mint-dark underline-offset-2 hover:underline">
+                          {a.name}
+                        </Link>
+                        {i < sameZone.length - 1 ? " · " : ""}
+                      </span>
+                    ))}
+                  </p>
                 </div>
               )}
             </div>

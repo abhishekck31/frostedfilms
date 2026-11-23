@@ -23,6 +23,9 @@ function InstagramIcon({ className }: { className?: string }) {
 
 const serviceLinks = [
   { label: "Frosted Film", href: "/frosted-film-bengaluru" },
+  { label: "Sun Film for Windows", href: "/sun-film-for-windows-bengaluru" },
+  { label: "Office Glass Film", href: "/office-glass-film-bengaluru" },
+  { label: "One Way Mirror Film", href: "/one-way-mirror-film-bengaluru" },
   { label: "Sun Control Film", href: "/sun-control-film-bengaluru" },
   { label: "Heat Rejection Film", href: "/heat-rejection-film-bengaluru" },
   { label: "Garware Sun Control Film", href: "/garware-sun-control-film-bengaluru" },
@@ -173,7 +176,7 @@ export default function Footer() {
                   href="/areas-we-serve"
                   className="inline-flex min-h-[36px] items-center text-sm font-medium text-mint-light"
                 >
-                  All 40+ areas →
+                  All 100 areas →
                 </Link>
               </li>
             </ul>
