@@ -1,4 +1,12 @@
 // Bengaluru neighbourhoods served. Each entry has local detail so area pages are not copies of each other.
+import { areaProfiles, type AreaProfile, type HomeType } from "@/lib/area-profiles";
+import { northAreas } from "@/lib/areas-new/north";
+import { eastAreas } from "@/lib/areas-new/east";
+import { southAreas } from "@/lib/areas-new/south";
+import { westAreas } from "@/lib/areas-new/west";
+import { centralAreas } from "@/lib/areas-new/central";
+
+export type { HomeType };
 
 export type Area = {
   slug: string;
@@ -10,9 +18,17 @@ export type Area = {
   /** The kinds of glass work most common in this area. */
   commonJobs: string[];
   nearby: string[];
+  /** Main building types, most common first. Drives the villa / apartment / office sections. */
+  homes: HomeType[];
+  /** Other spellings or names people search with. */
+  aka?: string[];
+  /** Blocks, stages, phases and sub-localities covered on this page. */
+  subAreas?: string[];
 };
 
-export const areas: Area[] = [
+type BaseArea = Omit<Area, "homes" | "aka" | "subAreas">;
+
+const baseAreas: BaseArea[] = [
   {
     slug: "hbr-layout", name: "HBR Layout", zone: "North", pincode: "560043",
     note: "HBR Layout is home base — our workshop is on 5th Cross, 2nd Block, so site visits here are usually same-day. Independent houses, new builder floors and ground-floor shops make up most of our local work.",
@@ -627,15 +643,29 @@ export const areas: Area[] = [
   },
 ];
 
+export const areas: Area[] = [
+  ...baseAreas.map((a): Area => {
+    const profile: AreaProfile | undefined = areaProfiles[a.slug];
+    return { ...a, ...profile, homes: profile?.homes ?? ["houses", "apartments"] };
+  }),
+  ...northAreas,
+  ...eastAreas,
+  ...southAreas,
+  ...westAreas,
+  ...centralAreas,
+];
+
+const bySlug = new Map(areas.map((a) => [a.slug, a]));
+
 export function getArea(slug: string): Area | undefined {
-  return areas.find((a) => a.slug === slug);
+  return bySlug.get(slug);
 }
 
 /**
  * Nearby areas for internal linking: the area's own list plus every area that lists it,
  * so older pages automatically link to newer neighbours.
  */
-export function getNearbyAreas(slug: string, max = 8): Area[] {
+export function getNearbyAreas(slug: string, max = 10): Area[] {
   const area = getArea(slug);
   if (!area) return [];
   const slugs = new Set(area.nearby);

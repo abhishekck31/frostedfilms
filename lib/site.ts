@@ -103,6 +103,11 @@ export const servicePages: ServicePage[] = [
   { slug: "glass-film-for-salons-spas-bengaluru", label: "Glass Film for Salons & Spas", price: 100, group: "printing" },
   { slug: "glass-film-for-showrooms-bengaluru", label: "Showroom Glass Film", price: 105, group: "window-films" },
   { slug: "glass-film-for-factories-warehouses-bengaluru", label: "Glass Film for Factories & Warehouses", price: 105, group: "window-films" },
+  // Added 2026-11-27
+  { slug: "gated-community-window-film-bengaluru", label: "Gated Community & Society Window Film", price: 100, group: "window-films" },
+  { slug: "window-film-for-independent-house-bengaluru", label: "Window Film for Independent Houses", price: 100, group: "privacy" },
+  { slug: "new-home-window-film-bengaluru", label: "Window Film for New Homes", price: 100, group: "window-films" },
+  { slug: "glass-film-for-builders-interior-designers-bengaluru", label: "Glass Film for Builders & Interior Designers", price: 100, group: "window-films" },
 ];
 
 /** English service slug -> Kannada version path. */

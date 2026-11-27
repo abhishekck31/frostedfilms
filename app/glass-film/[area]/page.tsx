@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CheckCircle2, MapPin, Phone } from "lucide-react";
+import { CheckCircle2, MapPin, MessageCircle, Phone } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
@@ -11,6 +11,7 @@ import TrustSignals from "@/components/sections/TrustSignals";
 import PricingTable from "@/components/sections/PricingTable";
 import Schema from "@/components/seo/Schema";
 import { areas, getArea, getNearbyAreas, type Area } from "@/lib/areas";
+import { homeFaqs, homeSection, popularRequests, titleFocus } from "@/lib/area-content";
 import { BUSINESS, SITE_URL, servicePages } from "@/lib/site";
 
 type Props = { params: { area: string } };
@@ -29,6 +30,15 @@ const zoneContext: Record<Area["zone"], string> = {
     "Central Bengaluru, covering MG Road, the CBD, Shivajinagar and the old city around Chickpet, is about offices, retail and high-footfall shopfronts. Glass branding, one-way vision graphics, office frosting and clear heat rejection that keeps the façade looking premium are our main work here.",
 };
 
+const homeLabel: Record<Area["homes"][number], string> = {
+  apartments: "apartments",
+  villas: "villas",
+  houses: "independent houses",
+  offices: "offices",
+  shops: "shops",
+  industrial: "factories",
+};
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -38,9 +48,14 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: Props): Metadata {
   const area = getArea(params.area);
   if (!area) return {};
+  const labels = area.homes.slice(0, 3).map((h) => homeLabel[h]);
+  const forWhom = labels.length > 1 ? `${labels.slice(0, -1).join(", ")} and ${labels[labels.length - 1]}` : labels[0];
+  const aka = area.aka?.length ? ` (${area.aka[0]})` : "";
+  const residential = area.homes.some((h) => h === "apartments" || h === "villas" || h === "houses");
+  const extras = residential ? "balcony and bathroom glass film" : "office cabin frosting and shopfront graphics";
   return {
     title: `Frosted Film & Sun Control Film in ${area.name}, Bangalore | From ₹100/sqft`,
-    description: `Glass film installation in ${area.name}, Bengaluru ${area.pincode}: frosted film, sun control & heat rejection film, office glass frosting and decorative film. Free site visit. Call ${BUSINESS.phoneDisplay}.`,
+    description: `Window film for ${forWhom} in ${area.name}${aka}, Bengaluru ${area.pincode}: sun control & heat rejection film, frosted privacy film, ${extras}. Free site visit. Call ${BUSINESS.phoneDisplay}.`,
     alternates: { canonical: `/glass-film/${area.slug}` },
   };
 }
@@ -56,14 +71,18 @@ export default function AreaPage({ params }: Props) {
       "frosted-film-bengaluru",
       "sun-control-film-bengaluru",
       "heat-rejection-film-bengaluru",
+      "window-film-for-apartments-bengaluru",
+      "window-film-for-villas-bengaluru",
+      "balcony-glass-film-bengaluru",
       "glass-partition-frosting-bengaluru",
       "office-cabin-frosted-film-bengaluru",
       "decorative-glass-film-bengaluru",
-      "one-way-vision-film-bengaluru",
       "bathroom-window-frosted-film-bengaluru",
-      "frosted-glass-sticker-bengaluru",
     ].includes(s.slug)
   );
+  const sections = area.homes.slice(0, 3).map((h) => homeSection(h, area));
+  const requests = popularRequests(area);
+  const whatsappText = encodeURIComponent(`Hi, I need a glass film quote in ${area.name}`);
 
   const faqs = [
     {
@@ -71,8 +90,8 @@ export default function AreaPage({ params }: Props) {
       answer: `Yes. We regularly install frosted film, sun control film and decorative glass film in ${area.name} (${area.pincode}) and nearby areas. Our team comes from HBR Layout, Bengaluru, for a free measurement visit.`,
     },
     {
-      question: `What is the frosted film price in ${area.name}?`,
-      answer: `Frosted film starts at ₹100 per sq.ft including material and installation, sun control film at ₹105 per sq.ft, office cabin line film at ₹115 per sq.ft and decorative film at ₹125 per sq.ft. The price is the same anywhere in Bengaluru — no extra travel charge for ${area.name}.`,
+      question: `What is the sun control and frosted film price in ${area.name}?`,
+      answer: `Frosted film starts at ₹100 per sq.ft including material and installation, sun control film at ₹105 per sq.ft, office cabin line film at ₹115 per sq.ft and decorative film at ₹125 per sq.ft. The price is the same anywhere in Bengaluru, with no extra travel charge for ${area.name}.`,
     },
     {
       question: `How soon can you come to ${area.name}?`,
@@ -81,6 +100,19 @@ export default function AreaPage({ params }: Props) {
     {
       question: `Which glass film is most popular in ${area.name}?`,
       answer: `In ${area.name}, the jobs we do most are ${area.commonJobs.map((j) => j.toLowerCase()).join(", ")}. We bring samples to the site visit so you can see each option on your own glass before you decide.`,
+    },
+    ...homeFaqs(area),
+    ...(area.subAreas?.length
+      ? [
+          {
+            question: `Do you cover all parts of ${area.name}?`,
+            answer: `Yes, including ${area.subAreas.join(", ")}. The price and the free site visit are the same everywhere.`,
+          },
+        ]
+      : []),
+    {
+      question: "Will sun control film make my room dark?",
+      answer: "Not if you choose the right shade. Light and nano ceramic films cut a large share of the heat while keeping the room bright, and we show samples on your own window before you decide.",
     },
     {
       question: "Can the film be removed later?",
@@ -99,7 +131,9 @@ export default function AreaPage({ params }: Props) {
           areaServed: {
             "@type": "Place",
             name: `${area.name}, Bengaluru`,
+            ...(area.aka?.length ? { alternateName: area.aka } : {}),
             address: { "@type": "PostalAddress", addressLocality: area.name, postalCode: area.pincode, addressRegion: "KA", addressCountry: "IN" },
+            ...(area.subAreas?.length ? { containsPlace: area.subAreas.map((s) => ({ "@type": "Place", name: s })) } : {}),
           },
           offers: { "@type": "Offer", price: "100", priceCurrency: "INR", unitText: "SQFT" },
         }}
@@ -121,15 +155,36 @@ export default function AreaPage({ params }: Props) {
               <p className="mb-3 inline-flex items-center gap-1.5 text-sm font-medium text-mint-dark">
                 <MapPin className="h-4 w-4" /> {area.name}, {area.zone} Bengaluru · {area.pincode}
               </p>
-              <h1 className="text-4xl md:text-5xl font-serif text-charcoal mb-6 leading-tight">
+              <h1 className="text-4xl md:text-5xl font-serif text-charcoal mb-4 leading-tight">
                 Frosted Film, Sun Control &amp; Glass Film Installation in {area.name}
               </h1>
+              <p className="text-lg text-gray-600 mb-6">
+                {titleFocus(area)} for {area.homes.map((h) => homeLabel[h]).join(", ")} in {area.name}. Free site visit, fixed written quote, from ₹100/sq.ft installed.
+                {area.aka?.length ? <> Also known as {area.aka.join(", ")}.</> : null}
+              </p>
+
+              <div className="mb-8 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href={BUSINESS.phoneHref}
+                  className="flex items-center justify-center gap-2 rounded-xl bg-charcoal px-6 py-4 font-semibold text-white transition-opacity hover:opacity-90"
+                >
+                  <Phone className="h-5 w-5" /> Call {BUSINESS.phoneDisplay}
+                </a>
+                <a
+                  href={`${BUSINESS.whatsappHref}?text=${whatsappText}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-4 font-semibold text-white transition-opacity hover:opacity-90"
+                >
+                  <MessageCircle className="h-5 w-5" /> WhatsApp photos for a price
+                </a>
+              </div>
 
               <div className="prose prose-lg max-w-none text-gray-600 mb-8">
                 <p>{area.note}</p>
                 <p>
                   Whether you need privacy for a bathroom window, heat control for a west-facing bedroom, or frosted
-                  partitions for an office cabin, we measure, supply and install everything ourselves — no middlemen and no
+                  partitions for an office cabin, we measure, supply and install everything ourselves, with no middlemen and no
                   sub-contractors. Prices start at <strong>₹100 per sq.ft installed</strong>, and the site visit in {area.name} is free.
                 </p>
 
@@ -140,13 +195,37 @@ export default function AreaPage({ params }: Props) {
                   ))}
                 </ul>
 
+                {sections.map((s) => (
+                  <section key={s.heading}>
+                    <h2>{s.heading}</h2>
+                    <p>{s.body}</p>
+                    <p className="text-base">
+                      {s.links.map((l, i) => (
+                        <span key={l.href}>
+                          <Link href={l.href}>{l.label}</Link>
+                          {i < s.links.length - 1 ? " · " : ""}
+                        </span>
+                      ))}
+                    </p>
+                  </section>
+                ))}
+
+                {area.subAreas?.length ? (
+                  <>
+                    <h2>Covering All of {area.name}</h2>
+                    <p>
+                      Same price and free site visit across {area.subAreas.join(", ")}, and the rest of {area.name} ({area.pincode}).
+                    </p>
+                  </>
+                ) : null}
+
                 <h2>Glass Film in {area.zone} Bengaluru</h2>
                 <p>{zoneContext[area.zone]}</p>
 
                 <h2>How It Works</h2>
                 <ol>
                   <li><strong>Call or WhatsApp</strong> {BUSINESS.phoneDisplay} with photos or rough sizes of your glass.</li>
-                  <li><strong>Free site visit</strong> in {area.name} — we measure and show film samples on your glass.</li>
+                  <li><strong>Free site visit</strong> in {area.name}: we measure and show film samples on your glass.</li>
                   <li><strong>Fixed written quote</strong> per sq.ft, with no hidden charges.</li>
                   <li><strong>Clean, bubble-free installation</strong>, usually completed in a few hours.</li>
                 </ol>
@@ -167,10 +246,21 @@ export default function AreaPage({ params }: Props) {
                 ))}
               </div>
 
+              <h2 className="text-2xl font-serif text-charcoal mb-4">Popular Requests from {area.name}</h2>
+              <ul className="mb-10 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                {requests.map((r) => (
+                  <li key={r.href}>
+                    <Link href={r.href} className="text-gray-700 underline-offset-2 hover:text-mint-dark hover:underline">
+                      {r.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+
               <TrustSignals />
 
               <div className="mt-12">
-                <h2 className="text-3xl font-serif text-charcoal mb-8">FAQs — Glass Film in {area.name}</h2>
+                <h2 className="text-3xl font-serif text-charcoal mb-8">FAQs: Glass Film in {area.name}</h2>
                 <div className="space-y-6">
                   {faqs.map((faq) => (
                     <div key={faq.question} className="bg-gray-50 rounded-xl p-6 border border-gray-100">

@@ -8,9 +8,8 @@ import { areas, type Area } from "@/lib/areas";
 import { BUSINESS } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Glass Film Installation Across Bangalore | 100 Areas Served — FrostedFilms",
-  description:
-    "Frosted film, sun control film and decorative glass film installed across all of Bengaluru — Whitefield, Koramangala, Indiranagar, HSR, Hebbal, Electronic City, RR Nagar, Yelahanka, Hoskote and 90+ more areas. Free site visit.",
+  title: `Glass Film Installation Across Bangalore | ${areas.length}+ Areas Served — FrostedFilms`,
+  description: `Sun control, frosted and decorative glass film for apartments, villas, homes and offices across all of Bengaluru: Whitefield, Sarjapur Road, Koramangala, HSR, Hebbal, Yelahanka, Electronic City, RR Nagar and ${areas.length - 8}+ more areas. Free site visit.`,
   alternates: { canonical: "/areas-we-serve" },
 };
 
@@ -28,7 +27,7 @@ export default function AreasPage() {
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mb-12">
             From our workshop in HBR Layout we cover the whole city — same prices everywhere, free site visits, and no
-            travel charges. Pick your area for local details, or call {" "}
+            travel charges. Apartments, gated villa communities, independent houses, offices, shops and factories. Pick your area for local details, or call {" "}
             <a href={BUSINESS.phoneHref} className="font-semibold text-charcoal underline">{BUSINESS.phoneDisplay}</a>.
           </p>
 
@@ -47,6 +46,9 @@ export default function AreasPage() {
                       >
                         <span className="block font-medium text-charcoal">Glass Film in {a.name}</span>
                         <span className="block text-sm text-gray-500">{a.commonJobs[0]} · {a.pincode}</span>
+                        {a.subAreas?.length ? (
+                          <span className="mt-1 block text-xs text-gray-400">Incl. {a.subAreas.slice(0, 4).join(", ")}{a.subAreas.length > 4 ? "…" : ""}</span>
+                        ) : null}
                       </Link>
                     ))}
                 </div>

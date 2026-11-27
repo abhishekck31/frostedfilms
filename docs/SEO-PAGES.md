@@ -246,6 +246,222 @@ Area coverage went from 43 to 100 localities. Area pages now link both ways to n
 | Chickpet | 560053 | https://www.frostedfilms.in/glass-film/chickpet |
 | Chamrajpet | 560018 | https://www.frostedfilms.in/glass-film/chamrajpet |
 
+
+## November 27, 2026 update (183 pages)
+
+179 new area pages and 4 new landing pages. Blocks, stages, phases and sectors (Jayanagar 1st–9th Block, JP Nagar phases, HSR sectors, Anjanapura blocks and so on) are covered on their parent area page instead of getting separate pages. This avoids near-duplicate doorway pages, which Google ranks lower. Every area page now also has apartment, villa, independent-house, office, shop or factory sections that match the area, a "Popular requests" list and extra FAQs.
+
+### New landing pages (4)
+
+- [Gated Community & Society Window Film](https://www.frostedfilms.in/gated-community-window-film-bengaluru)
+- [Window Film for Independent Houses](https://www.frostedfilms.in/window-film-for-independent-house-bengaluru)
+- [Window Film for New Homes](https://www.frostedfilms.in/new-home-window-film-bengaluru)
+- [Glass Film for Builders & Interior Designers](https://www.frostedfilms.in/glass-film-for-builders-interior-designers-bengaluru)
+
+### New areas: North Bengaluru (37)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Abbigere | 560090 | https://www.frostedfilms.in/glass-film/abbigere |
+| Agrahara | 560064 | https://www.frostedfilms.in/glass-film/agrahara |
+| Arkavathy Layout | 560077 | https://www.frostedfilms.in/glass-film/arkavathy-layout |
+| Bharatiya City | 560064 | https://www.frostedfilms.in/glass-film/bharatiya-city |
+| Byatarayanapura | 560092 | https://www.frostedfilms.in/glass-film/byatarayanapura |
+| Canara Bank Layout | 560097 | https://www.frostedfilms.in/glass-film/canara-bank-layout |
+| Chikkagubbi | 560077 | https://www.frostedfilms.in/glass-film/chikkagubbi |
+| Chikkajala | 562157 | https://www.frostedfilms.in/glass-film/chikkajala |
+| Chokkanahalli | 560064 | https://www.frostedfilms.in/glass-film/chokkanahalli |
+| Coffee Board Layout | 560024 | https://www.frostedfilms.in/glass-film/coffee-board-layout |
+| Dollars Colony | 560094 | https://www.frostedfilms.in/glass-film/dollars-colony |
+| Doddaballapur | 561203 | https://www.frostedfilms.in/glass-film/doddaballapur |
+| Doddaballapur Road | 560064 | https://www.frostedfilms.in/glass-film/doddaballapur-road |
+| Ganganagar | 560032 | https://www.frostedfilms.in/glass-film/ganganagar |
+| Gokula Extension | 560054 | https://www.frostedfilms.in/glass-film/gokula-extension |
+| Hesaraghatta | 560088 | https://www.frostedfilms.in/glass-film/hesaraghatta |
+| HMT Layout | 560032 | https://www.frostedfilms.in/glass-film/hmt-layout |
+| CIL Layout | 560094 | https://www.frostedfilms.in/glass-film/cil-layout |
+| Judicial Layout | 560065 | https://www.frostedfilms.in/glass-film/judicial-layout |
+| Kannur | 562149 | https://www.frostedfilms.in/glass-film/kannur |
+| Kodigehalli | 560092 | https://www.frostedfilms.in/glass-film/kodigehalli |
+| Kogilu | 560064 | https://www.frostedfilms.in/glass-film/kogilu |
+| Kyalasanahalli | 560077 | https://www.frostedfilms.in/glass-film/kyalasanahalli |
+| Lottegollahalli | 560094 | https://www.frostedfilms.in/glass-film/lottegollahalli |
+| P&T Colony | 560032 | https://www.frostedfilms.in/glass-film/p-and-t-colony |
+| Rachenahalli | 560077 | https://www.frostedfilms.in/glass-film/rachenahalli |
+| Rajanukunte | 560064 | https://www.frostedfilms.in/glass-film/rajanukunte |
+| RMV Extension | 560080 | https://www.frostedfilms.in/glass-film/rmv-extension |
+| Sadahalli | 562110 | https://www.frostedfilms.in/glass-film/sadahalli |
+| Dr. Shivaram Karanth Layout | 560064 | https://www.frostedfilms.in/glass-film/shivaram-karanth-layout |
+| Singapura | 560097 | https://www.frostedfilms.in/glass-film/singapura |
+| Soladevanahalli | 560107 | https://www.frostedfilms.in/glass-film/soladevanahalli |
+| Telecom Layout | 560064 | https://www.frostedfilms.in/glass-film/telecom-layout |
+| Thindlu | 560097 | https://www.frostedfilms.in/glass-film/thindlu |
+| Thirumagondanahalli | 560077 | https://www.frostedfilms.in/glass-film/thirumagondanahalli |
+| Yelahanka New Town | 560064 | https://www.frostedfilms.in/glass-film/yelahanka-new-town |
+| Yelahanka Satellite Town | 560064 | https://www.frostedfilms.in/glass-film/yelahanka-satellite-town |
+
+### New areas: East Bengaluru (39)
+
+| Area | Pincode | Link |
+|---|---|---|
+| AECS Layout | 560037 | https://www.frostedfilms.in/glass-film/aecs-layout |
+| A Narayanapura | 560016 | https://www.frostedfilms.in/glass-film/a-narayanapura |
+| Aavalahalli | 560049 | https://www.frostedfilms.in/glass-film/aavalahalli |
+| Anandapura | 560036 | https://www.frostedfilms.in/glass-film/anandapura |
+| Balagere | 560087 | https://www.frostedfilms.in/glass-film/balagere |
+| Benson Town | 560046 | https://www.frostedfilms.in/glass-film/benson-town |
+| Budigere | 562129 | https://www.frostedfilms.in/glass-film/budigere |
+| Byrasandra | 560093 | https://www.frostedfilms.in/glass-film/byrasandra |
+| Cambridge Layout | 560008 | https://www.frostedfilms.in/glass-film/cambridge-layout |
+| Channasandra | 560067 | https://www.frostedfilms.in/glass-film/channasandra |
+| Chinnappanahalli | 560037 | https://www.frostedfilms.in/glass-film/chinnappanahalli |
+| Cooke Town | 560005 | https://www.frostedfilms.in/glass-film/cooke-town |
+| Cox Town | 560005 | https://www.frostedfilms.in/glass-film/cox-town |
+| Defence Colony | 560038 | https://www.frostedfilms.in/glass-film/defence-colony |
+| Doddanekkundi | 560037 | https://www.frostedfilms.in/glass-film/doddanekkundi |
+| Dommasandra | 562125 | https://www.frostedfilms.in/glass-film/dommasandra |
+| Gunjur | 560087 | https://www.frostedfilms.in/glass-film/gunjur |
+| Green Glen Layout | 560103 | https://www.frostedfilms.in/glass-film/green-glen-layout |
+| HAL Layout | 560008 | https://www.frostedfilms.in/glass-film/hal-layout |
+| Kannamangala | 560067 | https://www.frostedfilms.in/glass-film/kannamangala |
+| Kodathi | 560035 | https://www.frostedfilms.in/glass-film/kodathi |
+| Kodihalli | 560008 | https://www.frostedfilms.in/glass-film/kodihalli |
+| Maruthi Seva Nagar | 560033 | https://www.frostedfilms.in/glass-film/maruthi-seva-nagar |
+| Medahalli | 560049 | https://www.frostedfilms.in/glass-film/medahalli |
+| Munnekollal | 560037 | https://www.frostedfilms.in/glass-film/munnekollal |
+| Murugeshpalya | 560017 | https://www.frostedfilms.in/glass-film/murugeshpalya |
+| Nagondanahalli | 560066 | https://www.frostedfilms.in/glass-film/nagondanahalli |
+| Nallurhalli | 560066 | https://www.frostedfilms.in/glass-film/nallurhalli |
+| NGEF Layout | 560038 | https://www.frostedfilms.in/glass-film/ngef-layout |
+| Nimbekaipura | 560049 | https://www.frostedfilms.in/glass-film/nimbekaipura |
+| NRI Layout | 560016 | https://www.frostedfilms.in/glass-film/nri-layout |
+| Panathur | 560103 | https://www.frostedfilms.in/glass-film/panathur |
+| Ramagondanahalli | 560066 | https://www.frostedfilms.in/glass-film/ramagondanahalli |
+| Sadananda Nagar | 560038 | https://www.frostedfilms.in/glass-film/sadananda-nagar |
+| Seetharampalya | 560048 | https://www.frostedfilms.in/glass-film/seetharampalya |
+| Thippasandra | 560075 | https://www.frostedfilms.in/glass-film/thippasandra |
+| Thubarahalli | 560066 | https://www.frostedfilms.in/glass-film/thubarahalli |
+| Vignan Nagar | 560075 | https://www.frostedfilms.in/glass-film/vignan-nagar |
+| Yemalur | 560037 | https://www.frostedfilms.in/glass-film/yamalur |
+
+### New areas: South Bengaluru (42)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Agara | 560102 | https://www.frostedfilms.in/glass-film/agara |
+| Anjanapura | 560108 | https://www.frostedfilms.in/glass-film/anjanapura |
+| Bannerghatta | 560083 | https://www.frostedfilms.in/glass-film/bannerghatta |
+| Bilekahalli | 560076 | https://www.frostedfilms.in/glass-film/bilekahalli |
+| Chandapura | 560099 | https://www.frostedfilms.in/glass-film/chandapura |
+| Chikkalsandra | 560061 | https://www.frostedfilms.in/glass-film/chikkalsandra |
+| Classic Paradise Layout | 560068 | https://www.frostedfilms.in/glass-film/classic-paradise-layout |
+| Doddakallasandra | 560062 | https://www.frostedfilms.in/glass-film/doddakallasandra |
+| Doddakammanahalli | 560083 | https://www.frostedfilms.in/glass-film/doddakammanahalli |
+| East End Layout | 560069 | https://www.frostedfilms.in/glass-film/east-end-layout |
+| Gottigere | 560083 | https://www.frostedfilms.in/glass-film/gottigere |
+| Gubbalala | 560061 | https://www.frostedfilms.in/glass-film/gubbalala |
+| Hongasandra | 560068 | https://www.frostedfilms.in/glass-film/hongasandra |
+| Hosur Road | 560068 | https://www.frostedfilms.in/glass-film/hosur-road |
+| ISRO Layout | 560078 | https://www.frostedfilms.in/glass-film/isro-layout |
+| ITI Layout | 560085 | https://www.frostedfilms.in/glass-film/iti-layout |
+| Jaraganahalli | 560078 | https://www.frostedfilms.in/glass-film/jarganahalli |
+| Kaggalipura | 560082 | https://www.frostedfilms.in/glass-film/kaggalipura |
+| Kalena Agrahara | 560076 | https://www.frostedfilms.in/glass-film/kalena-agrahara |
+| Kodichikkanahalli | 560076 | https://www.frostedfilms.in/glass-film/kodichikkanahalli |
+| Konanakunte | 560062 | https://www.frostedfilms.in/glass-film/konanakunte |
+| Koppa Gate | 560105 | https://www.frostedfilms.in/glass-film/koppa-gate |
+| LIC Colony | 560011 | https://www.frostedfilms.in/glass-film/lic-colony |
+| Marenahalli | 560076 | https://www.frostedfilms.in/glass-film/marenahalli |
+| Mico Layout | 560076 | https://www.frostedfilms.in/glass-film/mico-layout |
+| Mysore Bank Colony | 560050 | https://www.frostedfilms.in/glass-film/mysore-bank-colony |
+| Nisarga Layout | 560083 | https://www.frostedfilms.in/glass-film/nisarga-layout |
+| Puttenahalli | 560078 | https://www.frostedfilms.in/glass-film/puttenahalli |
+| Raghavendra Layout | 560061 | https://www.frostedfilms.in/glass-film/raghavendra-layout |
+| Raghuvanahalli | 560062 | https://www.frostedfilms.in/glass-film/raghuvanahalli |
+| Rajiv Gandhi Nagar | 560068 | https://www.frostedfilms.in/glass-film/rajiv-gandhi-nagar |
+| RBI Layout | 560078 | https://www.frostedfilms.in/glass-film/rbi-layout |
+| Shakambari Nagar | 560078 | https://www.frostedfilms.in/glass-film/shakambari-nagar |
+| Singasandra | 560068 | https://www.frostedfilms.in/glass-film/singasandra |
+| Somanahalli | 560082 | https://www.frostedfilms.in/glass-film/somanahalli |
+| Subramanyapura | 560061 | https://www.frostedfilms.in/glass-film/subramanyapura |
+| Surya Nagar | 562106 | https://www.frostedfilms.in/glass-film/surya-nagar |
+| Tavarekere | 560029 | https://www.frostedfilms.in/glass-film/tavarekere |
+| Teachers Colony | 560034 | https://www.frostedfilms.in/glass-film/teachers-colony |
+| Vasanthapura | 560061 | https://www.frostedfilms.in/glass-film/vasanthapura |
+| Vishwapriya Layout | 560068 | https://www.frostedfilms.in/glass-film/vishwapriya-layout |
+| Yelachenahalli | 560078 | https://www.frostedfilms.in/glass-film/yelachenahalli |
+
+### New areas: West Bengaluru (38)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Annapoorneshwari Nagar | 560091 | https://www.frostedfilms.in/glass-film/annapoorneshwari-nagar |
+| Attiguppe | 560040 | https://www.frostedfilms.in/glass-film/attiguppe |
+| Bidadi | 562109 | https://www.frostedfilms.in/glass-film/bidadi |
+| Chikkabanavara | 560090 | https://www.frostedfilms.in/glass-film/chikkabanavara |
+| Corporation Layout | 560056 | https://www.frostedfilms.in/glass-film/corporation-layout |
+| D Group Employees Layout | 560091 | https://www.frostedfilms.in/glass-film/d-group-employees-layout |
+| Dasanapura | 562123 | https://www.frostedfilms.in/glass-film/dasanapura |
+| Deepanjali Nagar | 560026 | https://www.frostedfilms.in/glass-film/deepanjali-nagar |
+| Doddabele | 560060 | https://www.frostedfilms.in/glass-film/doddabele |
+| Gopalapura | 560023 | https://www.frostedfilms.in/glass-film/gopalapura |
+| Hampinagar | 560104 | https://www.frostedfilms.in/glass-film/hampinagar |
+| Hegganahalli | 560091 | https://www.frostedfilms.in/glass-film/hegganahalli |
+| Hejjala | 562109 | https://www.frostedfilms.in/glass-film/hejjala |
+| Herohalli | 560091 | https://www.frostedfilms.in/glass-film/herohalli |
+| Hosahalli | 560040 | https://www.frostedfilms.in/glass-film/hosahalli |
+| Jnana Bharathi | 560056 | https://www.frostedfilms.in/glass-film/jnana-bharathi |
+| Kamakshipalya | 560079 | https://www.frostedfilms.in/glass-film/kamakshipalya |
+| Kengeri Satellite Town | 560060 | https://www.frostedfilms.in/glass-film/kengeri-satellite-town |
+| KHB Colony | 560079 | https://www.frostedfilms.in/glass-film/khb-colony |
+| Kottigepalya | 560091 | https://www.frostedfilms.in/glass-film/kottigepalya |
+| Laggere | 560058 | https://www.frostedfilms.in/glass-film/laggere |
+| Mahalakshmi Puram | 560086 | https://www.frostedfilms.in/glass-film/mahalakshmi-puram |
+| Mallathahalli | 560056 | https://www.frostedfilms.in/glass-film/mallathahalli |
+| Milk Colony | 560055 | https://www.frostedfilms.in/glass-film/milk-colony |
+| Nayandahalli | 560039 | https://www.frostedfilms.in/glass-film/nayandahalli |
+| Prashanth Nagar | 560079 | https://www.frostedfilms.in/glass-film/prashanth-nagar |
+| Saraswathipuram Layout | 560096 | https://www.frostedfilms.in/glass-film/saraswathipuram-layout |
+| Shankar Nagar | 560096 | https://www.frostedfilms.in/glass-film/shankar-nagar |
+| Shiva Shakthi Nagar | 560091 | https://www.frostedfilms.in/glass-film/shiva-shakthi-nagar |
+| Sir M Visvesvaraya Layout | 560056 | https://www.frostedfilms.in/glass-film/sir-mv-layout |
+| Srigandhada Kavalu | 560091 | https://www.frostedfilms.in/glass-film/srigandhada-kavalu |
+| Srirampura | 560021 | https://www.frostedfilms.in/glass-film/srirampura |
+| Subramanyanagar | 560021 | https://www.frostedfilms.in/glass-film/subramanyanagar |
+| Sunkadakatte | 560091 | https://www.frostedfilms.in/glass-film/sunkadakatte |
+| Tumkur Road | 560022 | https://www.frostedfilms.in/glass-film/tumkur-road |
+| Ullal | 560056 | https://www.frostedfilms.in/glass-film/ullal |
+| Vishwaneedam | 560091 | https://www.frostedfilms.in/glass-film/vishwaneedam |
+| Vyalikaval | 560003 | https://www.frostedfilms.in/glass-film/vyalikaval |
+
+### New areas: Central Bengaluru (23)
+
+| Area | Pincode | Link |
+|---|---|---|
+| Ashok Nagar | 560025 | https://www.frostedfilms.in/glass-film/ashok-nagar |
+| Brigade Road | 560025 | https://www.frostedfilms.in/glass-film/brigade-road |
+| Church Street | 560001 | https://www.frostedfilms.in/glass-film/church-street |
+| Commercial Street | 560001 | https://www.frostedfilms.in/glass-film/commercial-street |
+| Cottonpet | 560053 | https://www.frostedfilms.in/glass-film/cottonpet |
+| Cubbon Park | 560001 | https://www.frostedfilms.in/glass-film/cubbon-park |
+| Cunningham Road | 560052 | https://www.frostedfilms.in/glass-film/cunningham-road |
+| Gandhinagar | 560009 | https://www.frostedfilms.in/glass-film/gandhinagar |
+| Infantry Road | 560001 | https://www.frostedfilms.in/glass-film/infantry-road |
+| Johnson Market | 560025 | https://www.frostedfilms.in/glass-film/johnson-market |
+| Kalasipalya | 560002 | https://www.frostedfilms.in/glass-film/kalasipalya |
+| Kumara Park | 560020 | https://www.frostedfilms.in/glass-film/kumara-park |
+| Langford Town | 560025 | https://www.frostedfilms.in/glass-film/langford-town |
+| Lavelle Road | 560001 | https://www.frostedfilms.in/glass-film/lavelle-road |
+| Majestic | 560009 | https://www.frostedfilms.in/glass-film/majestic |
+| Millers Road | 560052 | https://www.frostedfilms.in/glass-film/millers-road |
+| Nehru Nagar | 560020 | https://www.frostedfilms.in/glass-film/nehru-nagar |
+| Palace Road | 560052 | https://www.frostedfilms.in/glass-film/palace-road |
+| Residency Road | 560025 | https://www.frostedfilms.in/glass-film/residency-road |
+| Richmond Road | 560025 | https://www.frostedfilms.in/glass-film/richmond-road |
+| Siddapura | 560027 | https://www.frostedfilms.in/glass-film/siddapura |
+| Sultanpet | 560053 | https://www.frostedfilms.in/glass-film/sultanpet |
+| Wilson Garden | 560027 | https://www.frostedfilms.in/glass-film/wilson-garden |
+
 ## For Google Search Console
 
 - Sitemap: https://www.frostedfilms.in/sitemap.xml

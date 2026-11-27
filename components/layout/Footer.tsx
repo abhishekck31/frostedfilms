@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getArea } from "@/lib/areas";
+import { areas, getArea } from "@/lib/areas";
 import { BUSINESS } from "@/lib/site";
 
 function InstagramIcon({ className }: { className?: string }) {
@@ -176,7 +176,7 @@ export default function Footer() {
                   href="/areas-we-serve"
                   className="inline-flex min-h-[36px] items-center text-sm font-medium text-mint-light"
                 >
-                  All 100 areas →
+                  All {areas.length} areas →
                 </Link>
               </li>
             </ul>

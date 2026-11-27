@@ -83,7 +83,7 @@ export default function WindowFilmDealersPage() {
           </ul>
 
           <p>
-            We serve all of Bengaluru, from Whitefield and Electronic City to Yelahanka, RR Nagar and Hoskote. <Link href="/areas-we-serve">See all 100 areas</Link> or call us for a free site visit.
+            We serve all of Bengaluru, from Whitefield and Electronic City to Yelahanka, RR Nagar and Hoskote. <Link href="/areas-we-serve">See all areas we serve</Link> or call us for a free site visit.
           </p>
         </>
       }
