@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Shower Glass Frosting Film in Bangalore | Shower Cubicle Privacy | ₹100/sqft",
   description: "Frosted film for shower glass partitions and cubicles in Bangalore. Privacy bands, full frosting, gradient and designer patterns. Water-resistant, easy to clean, from ₹100/sq.ft installed.",
   alternates: { canonical: "/shower-glass-film-bengaluru" },
-};
+});
 
 export default function ShowerGlassFilmPage() {
   const faqs = [

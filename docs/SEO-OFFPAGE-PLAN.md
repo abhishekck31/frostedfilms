@@ -67,7 +67,7 @@ Done the legitimate way, so it can't backfire on you:
 
 ## 5. Tracking (so you know which pages bring calls)
 
-- [ ] Submit `https://www.frostedfilms.in/sitemap.xml` in Google Search Console (Sitemaps → Add). It now lists 76 URLs.
+- [ ] Submit `https://www.frostedfilms.in/sitemap.xml` in Google Search Console (Sitemaps → Add). It lists every service, area and blog page (about 360 URLs).
 - [ ] Use **URL Inspection → Request indexing** for the 10 new landing pages and `/areas-we-serve`.
 - [ ] Add Google Analytics 4 and mark `tel:` clicks and WhatsApp clicks as conversions.
 - [ ] In Business Profile Insights, check calls and direction requests each month.

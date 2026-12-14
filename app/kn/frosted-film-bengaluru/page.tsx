@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import KannadaLayout from "@/components/layout/KannadaLayout";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "ಫ್ರಾಸ್ಟೆಡ್ ಫಿಲ್ಮ್ ಬೆಂಗಳೂರು | ಕಿಟಕಿ ಗಾಜಿಗೆ ಪ್ರೈವಸಿ ಫಿಲ್ಮ್ | ₹100/ಚದರ ಅಡಿ",
   description:
     "ಬಾತ್‌ರೂಮ್ ಕಿಟಕಿ, ಬೆಡ್‌ರೂಮ್, ಆಫೀಸ್ ಕ್ಯಾಬಿನ್ ಮತ್ತು ಗಾಜಿನ ಬಾಗಿಲುಗಳಿಗೆ ಫ್ರಾಸ್ಟೆಡ್ ಗ್ಲಾಸ್ ಫಿಲ್ಮ್. ಬೆಳಕು ಬರುತ್ತದೆ, ಒಳಗೆ ಕಾಣುವುದಿಲ್ಲ. ₹100/ಚದರ ಅಡಿಯಿಂದ, ಅಳವಡಿಕೆ ಸಹಿತ. ಉಚಿತ ಸೈಟ್ ಭೇಟಿ.",
   alternates: {
     canonical: "/kn/frosted-film-bengaluru",
-    languages: { "en-IN": "/frosted-film-bengaluru", "kn-IN": "/kn/frosted-film-bengaluru" },
+    languages: { "en-IN": "/frosted-film-bengaluru", "kn-IN": "/kn/frosted-film-bengaluru", "x-default": "/frosted-film-bengaluru" },
   },
-};
+});
 
 const faqs = [
   {

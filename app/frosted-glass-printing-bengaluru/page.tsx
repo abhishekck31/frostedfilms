@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Frosted Glass Printing in Bangalore | Printed Frosted Film with Logos & Designs",
   description: "Frosted glass printing in Bangalore: full-colour logos, patterns, images and text printed on frosted film for office partitions, clinic glass, shopfronts and homes. From ₹135/sq.ft installed.",
   alternates: { canonical: "/frosted-glass-printing-bengaluru" },
-};
+});
 
 export default function FrostedGlassPrintingPage() {
   const faqs = [

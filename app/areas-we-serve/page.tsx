@@ -7,11 +7,12 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { areas, type Area } from "@/lib/areas";
 import { BUSINESS } from "@/lib/site";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: `Glass Film Installation Across Bangalore | ${areas.length}+ Areas Served — FrostedFilms`,
   description: `Sun control, frosted and decorative glass film for apartments, villas, homes and offices across all of Bengaluru: Whitefield, Sarjapur Road, Koramangala, HSR, Hebbal, Yelahanka, Electronic City, RR Nagar and ${areas.length - 8}+ more areas. Free site visit.`,
   alternates: { canonical: "/areas-we-serve" },
-};
+});
 
 const zones: Area["zone"][] = ["North", "East", "South", "West", "Central"];
 

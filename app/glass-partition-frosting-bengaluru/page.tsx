@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Partition Frosting in Bangalore | Office Glass Film & Manifestation Strips",
   description: "Office glass partition frosting in Bangalore: full frost, privacy bands, gradients, lines and logo manifestation for cabins and meeting rooms. From ₹100/sqft installed. After-hours installation available.",
   alternates: {
     canonical: "/glass-partition-frosting-bengaluru",
   },
-};
+});
 
 export default function GlassPartitionFrostingPage() {
   const faqs = [

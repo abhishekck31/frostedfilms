@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "nano-ceramic-vs-reflective-film";
 const title = "Nano Ceramic vs Reflective Sun Film: Honest Comparison for Bangalore Homes";
 const description = "Nano ceramic or reflective mirror film? Compare heat rejection, privacy, looks, night-time behaviour, society rules and price before you choose.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

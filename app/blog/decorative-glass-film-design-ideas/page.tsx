@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "decorative-glass-film-design-ideas";
 const title = "Decorative Glass Film Design Ideas for Bangalore Homes and Offices (2026)";
 const description = "Fluted, gradient, etched, coloured and printed glass film ideas for wardrobes, pooja rooms, main doors, partitions and cafés, with prices per sq.ft in Bangalore.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

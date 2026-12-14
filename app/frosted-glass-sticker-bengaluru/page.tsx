@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Frosted Glass Stickers in Bangalore | Logo, Name & Door Stickers — FrostedFilms",
   description: "Custom frosted glass stickers in Bangalore — logos, company names, door signs, cabin numbers and safety dots, plotter-cut and installed. From ₹100/sqft. Free design proof.",
   alternates: {
     canonical: "/frosted-glass-sticker-bengaluru",
   },
-};
+});
 
 export default function FrostedGlassStickerPage() {
   const faqs = [

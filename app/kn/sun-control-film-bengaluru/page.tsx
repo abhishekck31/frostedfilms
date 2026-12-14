@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import KannadaLayout from "@/components/layout/KannadaLayout";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "ಸನ್ ಕಂಟ್ರೋಲ್ ಫಿಲ್ಮ್ ಬೆಂಗಳೂರು | ಕಿಟಕಿಗೆ ಸನ್ ಫಿಲ್ಮ್ | ₹105/ಚದರ ಅಡಿ",
   description:
     "ಮನೆ ಮತ್ತು ಆಫೀಸ್ ಕಿಟಕಿಗಳಿಗೆ ಸನ್ ಕಂಟ್ರೋಲ್ ಫಿಲ್ಮ್. ಬಿಸಿಲು, ಶಾಖ, ಕಣ್ಣು ಕೋರೈಸುವ ಬೆಳಕು ಮತ್ತು UV ಕಡಿಮೆ ಮಾಡುತ್ತದೆ. ₹105/ಚದರ ಅಡಿಯಿಂದ, ಅಳವಡಿಕೆ ಸಹಿತ. ಉಚಿತ ಸೈಟ್ ಭೇಟಿ.",
   alternates: {
     canonical: "/kn/sun-control-film-bengaluru",
-    languages: { "en-IN": "/sun-control-film-bengaluru", "kn-IN": "/kn/sun-control-film-bengaluru" },
+    languages: { "en-IN": "/sun-control-film-bengaluru", "kn-IN": "/kn/sun-control-film-bengaluru", "x-default": "/sun-control-film-bengaluru" },
   },
-};
+});
 
 const faqs = [
   {

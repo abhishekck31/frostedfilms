@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Heat Rejection Film for Windows in Bangalore | Nano Ceramic & Clear — ₹105/sqft",
   description: "Heat rejection window film in Bangalore that keeps rooms cool without darkening them. Nano ceramic and clear heat control films for homes, balconies, skylights and offices. ₹105/sqft installed.",
   alternates: {
     canonical: "/heat-rejection-film-bengaluru",
   },
-};
+});
 
 export default function HeatRejectionFilmPage() {
   const faqs = [

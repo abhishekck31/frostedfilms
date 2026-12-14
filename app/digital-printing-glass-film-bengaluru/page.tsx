@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Digital Printing on Glass Film Bengaluru | FrostedFilms",
   description: "Custom digital printing on frosted and clear glass films in Bengaluru. ₹135/sq.ft. Perfect for corporate branding, logos, and custom graphics.",
   alternates: {
     canonical: "/digital-printing-glass-film-bengaluru",
   },
-};
+});
 
 export default function DigitalPrintingFilmPage() {
   const faqs = [

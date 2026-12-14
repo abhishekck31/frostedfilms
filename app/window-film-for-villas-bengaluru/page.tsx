@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Window Film for Villas & Independent Houses in Bangalore | Privacy, Heat & Safety",
   description: "Complete window film solutions for villas and independent houses in Bangalore: sun control, privacy, decorative, safety and skylight films. One visit, one quote, whole-house installation.",
   alternates: { canonical: "/window-film-for-villas-bengaluru" },
-};
+});
 
 export default function VillaWindowFilmPage() {
   const faqs = [

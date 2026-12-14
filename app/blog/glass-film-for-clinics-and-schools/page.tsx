@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "glass-film-for-clinics-and-schools";
 const title = "Glass Film for Clinics and Schools: Privacy, Safety and Comfort Without Renovation";
 const description = "How clinics, hospitals, schools and play schools in Bangalore use glass film for patient privacy, child safety, cooler classrooms and wayfinding, without construction work.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

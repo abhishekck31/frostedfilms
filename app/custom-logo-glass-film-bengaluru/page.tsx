@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Custom Logo Glass Film Bengaluru | Corporate Branding Film",
   description: "Brand your office space with custom logo decorative film in Bangalore. Perfect for corporate branding, glass partitions, shop fronts, and conference rooms.",
   alternates: {
     canonical: "/custom-logo-glass-film-bengaluru",
   },
-};
+});
 
 export default function CustomLogoGlassFilmPage() {
   const faqs = [

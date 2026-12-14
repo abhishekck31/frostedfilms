@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "3D Decorative Glass Film in Bangalore | Textured, Prism & Patterned Window Film",
   description: "3D decorative glass film in Bangalore: textured, prism, fluted, crystal and patterned films that add depth and privacy to windows, doors and partitions. From ₹125/sq.ft installed.",
   alternates: { canonical: "/3d-decorative-glass-film-bengaluru" },
-};
+});
 
 export default function ThreeDDecorativeFilmPage() {
   const faqs = [

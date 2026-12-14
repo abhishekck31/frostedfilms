@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Removable Window Film for Rented Homes in Bangalore | No Glass Damage | ₹100/sqft",
   description: "Removable privacy and sun control window film for rented flats and leased offices in Bangalore. Peels off cleanly at move-out, no damage to glass or deposit. From ₹100/sq.ft installed.",
   alternates: { canonical: "/removable-window-film-bengaluru" },
-};
+});
 
 export default function RemovableWindowFilmPage() {
   const faqs = [

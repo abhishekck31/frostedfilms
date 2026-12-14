@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "frosted-film-vs-sandblasted-glass";
 const title = "Frosted Film vs Sandblasted Glass vs Frosted Glass: Which Is Best?";
 const description = "Cost, looks, privacy, durability and flexibility compared for frosted film, sandblasted glass and factory frosted glass in Bangalore homes and offices.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

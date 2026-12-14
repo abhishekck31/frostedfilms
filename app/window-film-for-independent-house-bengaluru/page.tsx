@@ -2,12 +2,13 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Window Film for Independent Houses in Bangalore | Privacy & Heat Control from ₹100/sqft",
   description:
     "Frosted privacy film, sun control film and decorative glass film for independent houses and duplexes in Bangalore. Fix clear glass without replacing it. Free site visit, same-day installation.",
   alternates: { canonical: "/window-film-for-independent-house-bengaluru" },
-};
+});
 
 export default function IndependentHousePage() {
   const faqs = [

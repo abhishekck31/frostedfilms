@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import KannadaLayout from "@/components/layout/KannadaLayout";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "ಆಫೀಸ್ ಗ್ಲಾಸ್ ಫಿಲ್ಮ್ ಬೆಂಗಳೂರು | ಕ್ಯಾಬಿನ್ ಫ್ರಾಸ್ಟಿಂಗ್ ಮತ್ತು ಲೋಗೋ | ₹100/ಚದರ ಅಡಿ",
   description:
     "ಆಫೀಸ್ ಕ್ಯಾಬಿನ್, ಮೀಟಿಂಗ್ ರೂಮ್ ಮತ್ತು ಗಾಜಿನ ಪಾರ್ಟಿಷನ್‌ಗಳಿಗೆ ಫ್ರಾಸ್ಟೆಡ್ ಫಿಲ್ಮ್, ಸ್ಟ್ರೈಪ್ಸ್, ಕಂಪನಿ ಲೋಗೋ ಮತ್ತು ಸನ್ ಕಂಟ್ರೋಲ್ ಫಿಲ್ಮ್. ₹100/ಚದರ ಅಡಿಯಿಂದ. ಉಚಿತ ಸೈಟ್ ಭೇಟಿ.",
   alternates: {
     canonical: "/kn/office-glass-film-bengaluru",
-    languages: { "en-IN": "/office-glass-film-bengaluru", "kn-IN": "/kn/office-glass-film-bengaluru" },
+    languages: { "en-IN": "/office-glass-film-bengaluru", "kn-IN": "/kn/office-glass-film-bengaluru", "x-default": "/office-glass-film-bengaluru" },
   },
-};
+});
 
 const faqs = [
   {

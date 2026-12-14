@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "glass-door-safety-stickers-guide";
 const title = "Glass Door Safety Stickers: Heights, Designs and Costs (2026 Guide)";
 const description = "Why people walk into glass doors, where to place safety stickers and manifestation strips, design ideas that match your brand, and what it costs in Bangalore.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

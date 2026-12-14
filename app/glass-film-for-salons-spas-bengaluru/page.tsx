@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film for Salons, Spas & Beauty Parlours in Bangalore | Privacy + Branding",
   description: "Frosted privacy film, decorative glass and printed branding for salons, spas, beauty parlours and nail studios in Bangalore. Elegant shopfronts and private treatment rooms. Free site visit.",
   alternates: { canonical: "/glass-film-for-salons-spas-bengaluru" },
-};
+});
 
 export default function SalonsSpasGlassFilmPage() {
   const faqs = [

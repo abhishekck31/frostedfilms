@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Sun Film for Windows in Bangalore | Home & Office | ₹105/sqft Installed",
   description: "Sun film for house and office windows in Bangalore: cuts heat, glare and UV. Black, silver, bronze, blue and clear-view shades. Installed from ₹105/sq.ft with free site visit. Call +91 80883 20993.",
   alternates: { canonical: "/sun-film-for-windows-bengaluru" },
-};
+});
 
 export default function SunFilmForWindowsPage() {
   const faqs = [

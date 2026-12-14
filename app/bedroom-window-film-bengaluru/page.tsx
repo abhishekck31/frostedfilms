@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Bedroom Window Film in Bangalore | Privacy, Blackout & Heat Control | ₹100/sqft",
   description: "Bedroom window film in Bangalore for privacy from neighbours, darker mornings and a cooler room. Frosted, blackout, black tint and heat rejection options from ₹100/sq.ft installed.",
   alternates: { canonical: "/bedroom-window-film-bengaluru" },
-};
+});
 
 export default function BedroomWindowFilmPage() {
   const faqs = [

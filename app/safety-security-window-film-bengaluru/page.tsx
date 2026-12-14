@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Safety & Security Window Film in Bangalore | Shatter-Resistant & Anti-Graffiti Film",
   description: "Safety and security window film in Bangalore that holds broken glass together, plus anti-graffiti film for shops and lifts. From ₹120/sqft installed. Homes, schools, offices and showrooms.",
   alternates: {
     canonical: "/safety-security-window-film-bengaluru",
   },
-};
+});
 
 export default function SafetySecurityFilmPage() {
   const faqs = [

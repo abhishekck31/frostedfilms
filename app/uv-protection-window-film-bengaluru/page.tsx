@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "UV Protection Window Film in Bangalore | Blocks 99% UV Rays | ₹105/sqft",
   description: "UV protection window film in Bangalore that blocks up to 99% of UV rays, stops furniture and floor fading, and keeps the view clear. Installed from ₹105/sq.ft. Free site visit.",
   alternates: { canonical: "/uv-protection-window-film-bengaluru" },
-};
+});
 
 export default function UvProtectionFilmPage() {
   const faqs = [

@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Old Window Film Removal & Replacement in Bangalore | Bubbled, Peeling, Faded Film",
   description: "Remove old, bubbled, peeling or faded window film and replace it with new frosted or sun control film in Bangalore. Clean removal without damaging glass. New film from ₹100/sq.ft installed.",
   alternates: { canonical: "/window-film-replacement-bengaluru" },
-};
+});
 
 export default function WindowFilmReplacementPage() {
   const faqs = [

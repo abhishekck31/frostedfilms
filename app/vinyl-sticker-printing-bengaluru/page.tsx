@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Vinyl Sticker Printing Bengaluru | Die Cut & Custom Labels",
   description: "High-quality vinyl sticker printing in Bangalore. We offer die cut vinyl stickers, waterproof labels, transparent, matte, and glossy vinyl stickers for products and packaging.",
   alternates: {
     canonical: "/vinyl-sticker-printing-bengaluru",
   },
-};
+});
 
 export default function VinylStickerPrintingPage() {
   const faqs = [

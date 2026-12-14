@@ -2,14 +2,15 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Office Glass Film in Bangalore | Frosting, Branding, Sun Control | From ₹100/sqft",
   description: "Complete office glass film in Bangalore: cabin and meeting-room frosting, logo manifestation, sun control, anti-glare and safety film. Fast fit-outs with minimal disruption. Free site visit.",
   alternates: {
     canonical: "/office-glass-film-bengaluru",
-    languages: { "en-IN": "/office-glass-film-bengaluru", "kn-IN": "/kn/office-glass-film-bengaluru" },
+    languages: { "en-IN": "/office-glass-film-bengaluru", "kn-IN": "/kn/office-glass-film-bengaluru", "x-default": "/office-glass-film-bengaluru" },
   },
-};
+});
 
 export default function OfficeGlassFilmPage() {
   const faqs = [

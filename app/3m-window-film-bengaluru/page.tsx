@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "3M Window Film in Bangalore | 3M Sun Control & Frosted Film Installation",
   description: "Genuine 3M window film in Bangalore: 3M sun control, heat rejection, frosted, decorative and safety films for homes and offices, supplied and installed by FrostedFilms. Free site visit.",
   alternates: {
     canonical: "/3m-window-film-bengaluru",
   },
-};
+});
 
 export default function ThreeMWindowFilmPage() {
   const faqs = [

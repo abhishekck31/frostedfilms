@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Sandblast Effect Glass Film in Bangalore | Etched Glass Look at ₹100/sqft",
   description: "Get the sandblasted / acid-etched glass look with sandblast effect film in Bangalore. Fine dusted finish for doors, partitions, windows and pooja rooms. ₹100/sqft installed, removable.",
   alternates: {
     canonical: "/sandblast-glass-film-bengaluru",
   },
-};
+});
 
 export default function SandblastGlassFilmPage() {
   const faqs = [

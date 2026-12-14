@@ -7,13 +7,14 @@ import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import Link from "next/link";
 import Schema from "@/components/seo/Schema";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film Price in Bangalore 2026: Frosted, Sun Control & Decorative Film Rates",
   description: "What frosted film, sun control film and decorative film really cost per sq.ft in Bangalore in 2026 — material-only vs installed prices, hidden costs, and how to compare quotes.",
   alternates: {
     canonical: "/blog/glass-film-price-bangalore-2026",
   },
-};
+});
 
 const faqs = [
   {
@@ -41,7 +42,12 @@ export default function BlogPage() {
       "@type": "Organization",
       name: "FrostedFilms",
       url: "https://www.frostedfilms.in"
-    }
+    },
+    url: "https://www.frostedfilms.in/blog/glass-film-price-bangalore-2026",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.frostedfilms.in/blog/glass-film-price-bangalore-2026" },
+    image: "https://www.frostedfilms.in/opengraph-image",
+    inLanguage: "en-IN",
+    publisher: { "@id": "https://www.frostedfilms.in/#business" },
   };
 
   return (

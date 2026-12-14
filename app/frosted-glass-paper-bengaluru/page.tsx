@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Frosted Glass Paper for Windows in Bangalore | Installed ₹100/sqft",
   description: "Frosted glass paper (frosted film) for bathroom, bedroom and office windows in Bangalore. Privacy with daylight, professionally fitted, no bubbles. From ₹100/sq.ft installed. Free site visit.",
   alternates: { canonical: "/frosted-glass-paper-bengaluru" },
-};
+});
 
 export default function FrostedGlassPaperPage() {
   const faqs = [

@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "One Way Vision Film Bengaluru | Daytime Privacy — FrostedFilms",
   description: "Get one-way vision reflective glass film installed in Bengaluru for daytime privacy and heat control. ₹130/sq.ft. See out, but others can't see in.",
   alternates: {
     canonical: "/one-way-vision-film-bengaluru",
   },
-};
+});
 
 export default function OneWayVisionFilmPage() {
   const faqs = [

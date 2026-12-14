@@ -53,6 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: siteTitle,
     description: siteDescription,
+    url: "/",
     siteName: "FrostedFilms",
     type: "website",
     locale: "en_IN",
@@ -84,6 +85,22 @@ export default function RootLayout({
     <html lang="en-IN">
       <body className={`${inter.variable} ${playfair.variable} antialiased`}>
         <Schema type="LocalBusiness" data={{}} />
+        {/* Tells Google the site's name, shown above the URL in search results. */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "@id": "https://www.frostedfilms.in/#website",
+              name: "FrostedFilms",
+              alternateName: ["Frosted Films", "frostedfilms.in"],
+              url: "https://www.frostedfilms.in/",
+              inLanguage: ["en-IN", "kn-IN"],
+              publisher: { "@id": "https://www.frostedfilms.in/#business" },
+            }),
+          }}
+        />
         <Analytics />
         <LenisProvider>
           {children}

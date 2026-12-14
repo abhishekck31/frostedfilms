@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Staircase, Duplex & Glass Railing Film in Bangalore | Heat & Privacy | ₹100/sqft",
   description: "Film for staircase windows, duplex double-height glass and glass railings in Bangalore. Cuts heat, glare and adds privacy and safety. Installed from ₹100/sq.ft with free site visit.",
   alternates: { canonical: "/staircase-glass-film-bengaluru" },
-};
+});
 
 export default function StaircaseGlassFilmPage() {
   const faqs = [

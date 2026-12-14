@@ -2,12 +2,13 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film Contractor for Builders, Architects & Interior Designers in Bangalore",
   description:
     "Trade glass film installation for builders, architects and interior designers in Bangalore: frosted, sun control, decorative and printed films for apartments, villas and offices. Trade pricing, GST invoices, on-schedule installs.",
   alternates: { canonical: "/glass-film-for-builders-interior-designers-bengaluru" },
-};
+});
 
 export default function TradePage() {
   const faqs = [

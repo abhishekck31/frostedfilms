@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Coloured Glass Film in Bangalore | Tinted & Stained Glass Effect Window Film",
   description: "Coloured glass film in Bangalore: transparent and frosted colour films, stained-glass effects and brand-colour tints for windows, partitions, doors and shopfronts. From ₹125/sq.ft installed.",
   alternates: { canonical: "/coloured-glass-film-bengaluru" },
-};
+});
 
 export default function ColouredGlassFilmPage() {
   const faqs = [

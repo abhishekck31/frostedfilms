@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Anti Glare Window Film in Bangalore | Glare Control Film for Offices & Home Offices",
   description: "Anti-glare window film in Bangalore that cuts screen and TV glare, eye strain and heat while keeping daylight. For offices, home offices, classrooms and living rooms. From ₹105/sq.ft installed.",
   alternates: { canonical: "/anti-glare-window-film-bengaluru" },
-};
+});
 
 export default function AntiGlareFilmPage() {
   const faqs = [

@@ -3,6 +3,9 @@
 
 export const SITE_URL = "https://www.frostedfilms.in";
 
+/** Last real content update to the service and area pages (used as sitemap lastmod). */
+export const SITE_CONTENT_UPDATED = "2026-12-14";
+
 export const BUSINESS = {
   name: "FrostedFilms",
   legalName: "FrostedFilms Glass Films & Printing",

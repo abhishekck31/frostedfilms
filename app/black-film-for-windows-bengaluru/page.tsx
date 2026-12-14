@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Black Film for House & Office Windows in Bangalore | ₹105/sqft",
   description: "Black sun film and smoke tint for house and office windows in Bangalore. Cuts heat and glare, adds privacy. Light to dark shades from ₹105/sq.ft installed. Free site visit.",
   alternates: { canonical: "/black-film-for-windows-bengaluru" },
-};
+});
 
 export default function BlackFilmPage() {
   const faqs = [

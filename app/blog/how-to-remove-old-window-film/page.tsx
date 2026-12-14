@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "how-to-remove-old-window-film";
 const title = "How to Remove Old Window Film (and When to Call a Professional)";
 const description = "Step-by-step guide to removing old, bubbled or purple window film and sticky glue from glass, the tools you need, mistakes that scratch glass, and when DIY isn't worth it.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

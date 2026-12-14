@@ -48,7 +48,7 @@ export default function KannadaLayout({
           url: `${SITE_URL}/${path}`,
           description,
           inLanguage: "kn",
-          offers: { "@type": "Offer", price, priceCurrency: "INR", unitText: "SQFT" },
+          offers: { "@type": "Offer", price: price, priceCurrency: "INR", availability: "https://schema.org/InStock", priceSpecification: { "@type": "UnitPriceSpecification", price: price, priceCurrency: "INR", unitCode: "FTK", unitText: "per sq.ft, installed" } },
         }}
       />
       <Schema type="FAQPage" data={faqs} />

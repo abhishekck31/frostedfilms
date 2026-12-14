@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "shop-window-graphics-ideas";
 const title = "12 Shop Window Graphics Ideas That Bring Walk-In Customers (Bangalore 2026)";
 const description = "Shopfront glass ideas for retail shops, cafés, clinics and salons in Bangalore: what to put on your window, which film to use, and mistakes to avoid.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

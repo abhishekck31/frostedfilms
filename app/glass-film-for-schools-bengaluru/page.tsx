@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film for Schools & Colleges in Bangalore | Safety, Heat & Privacy Film",
   description: "Safety, sun control, anti-glare and decorative glass film for schools, play schools, colleges and coaching centres in Bangalore. Safer glass, cooler classrooms. Installed during holidays. From ₹100/sq.ft.",
   alternates: { canonical: "/glass-film-for-schools-bengaluru" },
-};
+});
 
 export default function SchoolGlassFilmPage() {
   const faqs = [

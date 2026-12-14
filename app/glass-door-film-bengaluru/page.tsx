@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Door Film & Stickers in Bangalore | Frosted, Decorative & Safety Film for Glass Doors",
   description: "Film for glass doors in Bangalore: frosted privacy film, decorative designs, logos, safety strips and safety film for main doors, sliding doors, office doors and shower doors. From ₹100/sq.ft installed.",
   alternates: { canonical: "/glass-door-film-bengaluru" },
-};
+});
 
 export default function GlassDoorFilmPage() {
   const faqs = [

@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "best-window-film-for-home-bangalore";
 const title = "Best Window Film for Homes in Bangalore (2026): Room-by-Room Guide";
 const description = "Which window film to choose for each room in a Bangalore home, from bathrooms and bedrooms to west-facing balconies, home offices and staircases.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

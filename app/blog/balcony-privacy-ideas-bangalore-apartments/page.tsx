@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "balcony-privacy-ideas-bangalore-apartments";
 const title = "Balcony Privacy Ideas for Bangalore Apartments (That Your Society Will Allow)";
 const description = "Neighbouring tower looking straight in? Practical balcony and window privacy ideas for Bangalore apartments and villas: films, gradients, plants and blinds, compared.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

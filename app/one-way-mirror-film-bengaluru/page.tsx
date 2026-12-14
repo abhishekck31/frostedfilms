@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "One Way Mirror Film for Windows in Bangalore | Daytime Privacy | ₹105/sqft",
   description: "One way mirror film for home and office windows in Bangalore. See out, not in, during the day, plus heat and glare cut. Installed from ₹105/sq.ft. Free site visit. Call +91 80883 20993.",
   alternates: { canonical: "/one-way-mirror-film-bengaluru" },
-};
+});
 
 export default function OneWayMirrorFilmPage() {
   const faqs = [

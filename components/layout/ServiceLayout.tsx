@@ -47,12 +47,8 @@ export default function ServiceLayout({
     serviceType: title,
     url: `${SITE_URL}/${slug}`,
     description: description,
-    offers: {
-      "@type": "Offer",
-      price: price,
-      priceCurrency: "INR",
-      unitText: "SQFT"
-    }
+    image: `${SITE_URL}${imagePath}`,
+    offers: { "@type": "Offer", price: price, priceCurrency: "INR", availability: "https://schema.org/InStock", priceSpecification: { "@type": "UnitPriceSpecification", price: price, priceCurrency: "INR", unitCode: "FTK", unitText: "per sq.ft, installed" } }
   };
 
   return (

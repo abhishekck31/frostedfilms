@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Blackout Window Film Bengaluru | 100% Light Blocking | FrostedFilms",
   description: "Get total darkness with blackout window film installation in Bengaluru. ₹110/sq.ft. Perfect for bedrooms, home theaters, and dark rooms.",
   alternates: {
     canonical: "/blackout-film-bengaluru",
   },
-};
+});
 
 export default function BlackoutFilmPage() {
   const faqs = [

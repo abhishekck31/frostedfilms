@@ -7,13 +7,14 @@ import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import Link from "next/link";
 import Schema from "@/components/seo/Schema";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "How Much Does Frosted Film Cost in Bengaluru (2026 Pricing Guide)",
   description: "A comprehensive guide to frosted glass film pricing in Bengaluru for 2026. Compare costs per sq.ft for home, office, and decorative films.",
   alternates: {
     canonical: "/blog/frosted-film-cost-bengaluru-guide",
   },
-};
+});
 
 export default function BlogPage() {
   const schemaData = {
@@ -26,7 +27,12 @@ export default function BlogPage() {
       "@type": "Organization",
       name: "FrostedFilms",
       url: "https://www.frostedfilms.in"
-    }
+    },
+    url: "https://www.frostedfilms.in/blog/frosted-film-cost-bengaluru-guide",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.frostedfilms.in/blog/frosted-film-cost-bengaluru-guide" },
+    image: "https://www.frostedfilms.in/opengraph-image",
+    inLanguage: "en-IN",
+    publisher: { "@id": "https://www.frostedfilms.in/#business" },
   };
 
   return (

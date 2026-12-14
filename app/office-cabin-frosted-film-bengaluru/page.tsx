@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Office Cabin Frosted Film Bengaluru | ₹115/sqft — FrostedFilms",
   description: "Professional office cabin frosted film with lines & patterns in Bengaluru. ₹115/sq.ft. Modernize your workspace with elegant glass partitions.",
   alternates: {
     canonical: "/office-cabin-frosted-film-bengaluru",
   },
-};
+});
 
 export default function OfficeCabinFilmPage() {
   const faqs = [

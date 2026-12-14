@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Manifestation Film in Bangalore | Safety Strips & Dots for Glass Doors and Partitions",
   description: "Glass manifestation strips, dots and logo bands in Bangalore for office glass doors, partitions and shopfronts. Stop people walking into glass and meet fit-out safety requirements. From ₹115/sq.ft.",
   alternates: { canonical: "/glass-manifestation-film-bengaluru" },
-};
+});
 
 export default function GlassManifestationPage() {
   const faqs = [

@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Window Film for Apartments in Bangalore | Balcony Privacy & Heat Control",
   description: "Privacy and sun control window film for Bangalore apartments and gated communities — balcony sliding doors, bedrooms, bathrooms and living rooms. Removable and rental-friendly, from ₹100/sqft.",
   alternates: {
     canonical: "/window-film-for-apartments-bengaluru",
   },
-};
+});
 
 export default function ApartmentWindowFilmPage() {
   const faqs = [

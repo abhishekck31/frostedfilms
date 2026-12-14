@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Vinyl Printing Services Bengaluru | Custom Stickers & Banners",
   description: "Top-rated vinyl printing in Bangalore. We offer custom vinyl sticker printing, flex & outdoor vinyl banner printing, and bulk digital vinyl printing.",
   alternates: {
     canonical: "/vinyl-printing-bengaluru",
   },
-};
+});
 
 export default function VinylPrintingPage() {
   const faqs = [

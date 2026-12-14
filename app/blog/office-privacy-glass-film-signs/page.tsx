@@ -7,13 +7,14 @@ import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import Link from "next/link";
 import Schema from "@/components/seo/Schema";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "5 Signs Your Office Needs Privacy Glass Film | FrostedFilms",
   description: "Is your open-plan office too distracting? Learn the 5 signs that indicate you need to install privacy glass film in your Bengaluru workspace.",
   alternates: {
     canonical: "/blog/office-privacy-glass-film-signs",
   },
-};
+});
 
 export default function BlogPage() {
   const schemaData = {
@@ -26,7 +27,12 @@ export default function BlogPage() {
       "@type": "Organization",
       name: "FrostedFilms",
       url: "https://www.frostedfilms.in"
-    }
+    },
+    url: "https://www.frostedfilms.in/blog/office-privacy-glass-film-signs",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.frostedfilms.in/blog/office-privacy-glass-film-signs" },
+    image: "https://www.frostedfilms.in/opengraph-image",
+    inLanguage: "en-IN",
+    publisher: { "@id": "https://www.frostedfilms.in/#business" },
   };
 
   return (

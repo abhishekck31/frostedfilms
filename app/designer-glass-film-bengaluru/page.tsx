@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Designer Glass Film Bengaluru | Stained & Patterned Film",
   description: "Enhance your interiors with designer glass film in Bangalore. We offer stained glass window film, patterned window film, geometric, and 3D decorative film.",
   alternates: {
     canonical: "/designer-glass-film-bengaluru",
   },
-};
+});
 
 export default function DesignerGlassFilmPage() {
   const faqs = [

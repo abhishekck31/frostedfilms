@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import Link from "next/link";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Commercial Sun Control Film Bengaluru | Office Window Tinting",
   description: "Energy efficient commercial sun control film in Bangalore. We offer bulk architectural window film and building heat control film for offices and commercial spaces.",
   alternates: {
     canonical: "/commercial-sun-control-film-bengaluru",
   },
-};
+});
 
 export default function CommercialSunControlFilmPage() {
   const faqs = [

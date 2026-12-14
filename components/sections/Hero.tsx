@@ -6,7 +6,7 @@ import { motion, AnimatePresence, useScroll, useTransform, MotionValue } from "f
 import { ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { AmbientOrbs } from "@/components/ui/AmbientOrbs";
-import { RevealText, SplitReveal } from "@/components/ui/AnimatedText";
+import { RevealText } from "@/components/ui/AnimatedText";
 import { useEffect, useState, useRef } from "react";
 
 const phrases = [
@@ -117,13 +117,16 @@ export default function Hero() {
       <div className="container-xl relative z-10 grid lg:grid-cols-2 gap-12 lg:gap-8 items-center px-6 pt-12 pb-28 md:pt-16 md:pb-32">
         <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
           <motion.div style={{ y: eyebrowY }}>
-             <SplitReveal as="p" className="mb-6 text-[13px] font-medium uppercase tracking-[0.15em] text-mint-dark">
-               Bengaluru&apos;s Premier Glass Film Studio
-             </SplitReveal>
+             {/* The page's H1 carries the services and city people search for; the large
+                 animated line below is visual only, so it is a <p>. Plain text (not split into
+                 per-letter spans or hidden by an entry animation) so search engines read it as one phrase. */}
+             <h1 className="mb-6 text-[13px] font-medium uppercase tracking-[0.15em] text-mint-dark">
+               Frosted Film, Sun Control Film &amp; Glass Film Installation in Bengaluru
+             </h1>
           </motion.div>
 
           <motion.div style={{ y: h1Y }} className="relative flex flex-col items-center lg:items-start w-full">
-            <h1 className="headline text-[36px] sm:text-[42px] md:text-[64px] font-normal leading-[1.1] tracking-tight text-deep">
+            <p className="headline text-[36px] sm:text-[42px] md:text-[64px] font-normal leading-[1.1] tracking-tight text-deep">
               <RevealText
                 as="span"
                 delay={0.2}
@@ -145,7 +148,7 @@ export default function Hero() {
                   </motion.span>
                 </AnimatePresence>
               </span>
-            </h1>
+            </p>
           </motion.div>
 
           <motion.p

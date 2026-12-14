@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Reflective Mirror Sun Film in Bangalore | Daytime Privacy + Heat Cut — ₹105/sqft",
   description: "Silver reflective (mirror) sun control film for windows in Bangalore. See out while nobody sees in during the day, and block heat and glare. From ₹105/sqft installed.",
   alternates: {
     canonical: "/reflective-sun-film-bengaluru",
   },
-};
+});
 
 export default function ReflectiveSunFilmPage() {
   const faqs = [

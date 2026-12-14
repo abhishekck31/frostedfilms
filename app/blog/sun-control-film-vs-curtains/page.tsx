@@ -7,13 +7,14 @@ import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import Link from "next/link";
 import Schema from "@/components/seo/Schema";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Sun Control Film vs Curtains: Which Saves More on AC Bills?",
   description: "Discover why sun control window film is more effective than curtains at reducing heat and lowering AC bills in Bengaluru homes and offices.",
   alternates: {
     canonical: "/blog/sun-control-film-vs-curtains",
   },
-};
+});
 
 export default function BlogPage() {
   const schemaData = {
@@ -26,7 +27,12 @@ export default function BlogPage() {
       "@type": "Organization",
       name: "FrostedFilms",
       url: "https://www.frostedfilms.in"
-    }
+    },
+    url: "https://www.frostedfilms.in/blog/sun-control-film-vs-curtains",
+    mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.frostedfilms.in/blog/sun-control-film-vs-curtains" },
+    image: "https://www.frostedfilms.in/opengraph-image",
+    inLanguage: "en-IN",
+    publisher: { "@id": "https://www.frostedfilms.in/#business" },
   };
 
   return (

@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "uv-film-vs-heat-rejection-film";
 const title = "UV Film vs Heat Rejection Film: Which Do You Need in Bangalore?";
 const description = "UV film stops fading. Heat rejection film stops heat. Here is how they differ, what each costs in Bangalore, and how to choose for your home or office.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

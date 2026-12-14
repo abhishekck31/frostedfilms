@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Skylight & Glass Roof Film in Bangalore | Heat Control Film for Skylights",
   description: "Sun control film for skylights, glass roofs, pergolas and atriums in Bangalore. Cuts heat and glare from overhead glass while keeping daylight. Installed from ₹105/sq.ft. Free site visit.",
   alternates: { canonical: "/skylight-glass-film-bengaluru" },
-};
+});
 
 export default function SkylightFilmPage() {
   const faqs = [

@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film for Gyms & Fitness Studios in Bangalore | Branding, Privacy, Heat",
   description: "Window graphics, frosted privacy film, sun control and mirror film for gyms, yoga studios and fitness centres in Bangalore. Branded glass that pulls in members. Free site visit.",
   alternates: { canonical: "/glass-film-for-gyms-bengaluru" },
-};
+});
 
 export default function GymsGlassFilmPage() {
   const faqs = [

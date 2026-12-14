@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Privacy Window Film Bengaluru | One Way & Frosted Privacy",
   description: "Get premium privacy window film for home and office in Bangalore. We offer removable privacy film, frosted glass film for bathrooms, and one-way privacy film.",
   alternates: {
     canonical: "/privacy-window-film-bengaluru",
   },
-};
+});
 
 export default function PrivacyWindowFilmPage() {
   const faqs = [

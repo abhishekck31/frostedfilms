@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "west-facing-window-heat-solutions";
 const title = "West-Facing Rooms in Bangalore: 7 Ways to Beat the Afternoon Heat";
 const description = "Why west-facing flats and rooms in Bangalore get so hot, and seven fixes from free to permanent: films, shading, skylights, balcony doors and more.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

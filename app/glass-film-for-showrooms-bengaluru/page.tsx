@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Showroom Glass Film in Bangalore | UV Protection, Sun Control & Branding",
   description: "Glass film for car, furniture, jewellery, clothing and electronics showrooms in Bangalore. Stops stock fading, cuts heat and glare without hiding displays, plus window branding. Free site visit.",
   alternates: { canonical: "/glass-film-for-showrooms-bengaluru" },
-};
+});
 
 export default function ShowroomsGlassFilmPage() {
   const faqs = [

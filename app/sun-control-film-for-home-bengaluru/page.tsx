@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Sun Control Film for Home Bengaluru | Heat Reduction & UV Protection",
   description: "Keep your home cool with residential sun control window film in Bangalore. We offer heat reducing window film, UV protection, and energy saving window film.",
   alternates: {
     canonical: "/sun-control-film-for-home-bengaluru",
   },
-};
+});
 
 export default function HomeSunControlFilmPage() {
   const faqs = [

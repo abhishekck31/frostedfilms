@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Garware Sun Control Film in Bangalore | Supply & Installation — FrostedFilms",
   description: "Genuine Garware sun control film for home and office windows in Bangalore, supplied and installed by FrostedFilms. Heat, glare and UV control in light, dark and reflective shades. Free site visit.",
   alternates: {
     canonical: "/garware-sun-control-film-bengaluru",
   },
-};
+});
 
 export default function GarwareSunControlFilmPage() {
   const faqs = [

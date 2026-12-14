@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film Installation in Bangalore | Frosted, Sun Control & Decorative — ₹100/sqft",
   description: "Complete glass film installation in Bangalore: frosted film, sun control, heat rejection, decorative, one way and office partition films. Supply + fitting from ₹100/sqft. Free site visit across Bengaluru.",
   alternates: {
     canonical: "/glass-film-installation-bengaluru",
   },
-};
+});
 
 export default function GlassFilmInstallationPage() {
   const faqs = [

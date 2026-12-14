@@ -2,12 +2,13 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Window Film for New Flats & New Homes in Bangalore | Before You Move In",
   description:
     "Just got your new flat or villa handover in Bangalore? Fit sun control, privacy and bathroom frosting before you move in. One visit, one quote, from ₹100/sqft installed. Free site visit.",
   alternates: { canonical: "/new-home-window-film-bengaluru" },
-};
+});
 
 export default function NewHomePage() {
   const faqs = [

@@ -6,12 +6,13 @@ import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { blogPosts } from "@/lib/site";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film Guides & Price Guides for Bengaluru | FrostedFilms Blog",
   description:
     "Honest guides on frosted film, sun control film and office glass film in Bengaluru — prices, comparisons and how to choose.",
   alternates: { canonical: "/blog" },
-};
+});
 
 export default function BlogIndexPage() {
   return (

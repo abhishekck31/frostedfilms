@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film for Hospitals & Clinics in Bangalore | Patient Privacy Frosted Film",
   description: "Privacy, branding and heat control glass film for hospitals, clinics, dental and diagnostic centres in Bangalore. Frosted consultation rooms, wayfinding, manifestation and sun control. From ₹100/sq.ft.",
   alternates: { canonical: "/glass-film-for-hospitals-clinics-bengaluru" },
-};
+});
 
 export default function ClinicGlassFilmPage() {
   const faqs = [

@@ -1,9 +1,11 @@
 import { MetadataRoute } from "next";
-import { SITE_URL, blogPosts, kannadaPages, servicePages } from "@/lib/site";
+import { SITE_CONTENT_UPDATED, SITE_URL, blogPosts, kannadaPages, servicePages } from "@/lib/site";
 import { areas } from "@/lib/areas";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  // A fixed date, not the build time: if every URL claims to change on every deploy,
+  // Google stops trusting lastmod. Bump this when page content actually changes.
+  const now = new Date(SITE_CONTENT_UPDATED);
 
   return [
     { url: SITE_URL, lastModified: now, changeFrequency: "weekly", priority: 1.0 },

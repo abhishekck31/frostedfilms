@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Gradient Frosted Film in Bangalore | Fade Glass Film for Offices, Homes & Bathrooms",
   description: "Gradient frosted glass film in Bangalore that fades from frosted to clear. Privacy at eye level with light and openness above. For offices, cabins, bathrooms and balconies. From ₹115/sq.ft installed.",
   alternates: { canonical: "/gradient-frosted-film-bengaluru" },
-};
+});
 
 export default function GradientFrostedFilmPage() {
   const faqs = [

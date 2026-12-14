@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Balcony Glass Film in Bangalore | Privacy & Sun Film for Balcony Doors and Railings",
   description: "Privacy and sun control film for balcony sliding doors, glass railings and balcony enclosures in Bangalore apartments. Cut heat, block neighbours' view, keep light. From ₹100/sq.ft installed.",
   alternates: { canonical: "/balcony-glass-film-bengaluru" },
-};
+});
 
 export default function BalconyGlassFilmPage() {
   const faqs = [

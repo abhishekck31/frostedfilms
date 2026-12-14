@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Car Sun Control Film Bengaluru | Auto Window Tinting",
   description: "Premium car sun control film and window tinting in Bangalore. Reduce heat, block UV rays, and protect your vehicle's interior with high-quality auto films.",
   alternates: {
     canonical: "/car-sun-control-film-bengaluru",
   },
-};
+});
 
 export default function CarSunControlFilmPage() {
   const faqs = [

@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Vinyl Banner Printing Bengaluru | Flex & Hoarding Signage",
   description: "Professional large format vinyl banner printing in Bangalore. Get outdoor weatherproof vinyl banners, flex printing, promotional hoardings, and retail signage.",
   alternates: {
     canonical: "/vinyl-banner-printing-bengaluru",
   },
-};
+});
 
 export default function VinylBannerPrintingPage() {
   const faqs = [

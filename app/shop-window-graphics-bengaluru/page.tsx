@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Shop Window Graphics in Bangalore | Glass Branding, Shopfront Stickers & Window Vinyl",
   description: "Shop window graphics and glass branding in Bangalore: printed window vinyl, one-way vision, frosted logos, opening hours and sale graphics for shops, showrooms, salons and clinics. From ₹135/sq.ft.",
   alternates: { canonical: "/shop-window-graphics-bengaluru" },
-};
+});
 
 export default function ShopWindowGraphicsPage() {
   const faqs = [

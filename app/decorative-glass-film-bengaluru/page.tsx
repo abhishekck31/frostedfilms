@@ -1,13 +1,14 @@
 import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Decorative Window Film Bengaluru | Patterned & Stained Glass Film",
   description: "Enhance interiors with decorative window film in Bengaluru. ₹125/sq.ft. Frosted, stained, and custom logo decorative film for office & home privacy.",
   alternates: {
     canonical: "/decorative-glass-film-bengaluru",
   },
-};
+});
 
 export default function DecorativeGlassFilmPage() {
   const faqs = [

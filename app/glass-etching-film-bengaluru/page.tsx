@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Etching Film in Bangalore | Etched Glass Look Without Acid or Sandblasting",
   description: "Etched glass film in Bangalore: get the look of acid-etched or sandblasted glass on windows, doors, partitions and cabinets, with custom designs, logos and borders. From ₹100/sq.ft installed.",
   alternates: { canonical: "/glass-etching-film-bengaluru" },
-};
+});
 
 export default function GlassEtchingFilmPage() {
   const faqs = [

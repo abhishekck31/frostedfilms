@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Window Tinting in Bangalore for Homes & Offices | ₹105/sqft — FrostedFilms",
   description: "Residential and commercial window tinting in Bangalore. Cut heat, glare and UV with professionally installed tint film from ₹105/sqft. Light, dark, reflective and clear tints. Free site visit.",
   alternates: {
     canonical: "/window-tinting-bengaluru",
   },
-};
+});
 
 export default function WindowTintingPage() {
   const faqs = [

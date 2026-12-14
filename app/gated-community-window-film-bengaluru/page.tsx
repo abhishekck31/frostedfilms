@@ -2,12 +2,13 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Window Film for Gated Communities & Apartment Societies in Bangalore | Bulk Rates",
   description:
     "Sun control and privacy window film for gated apartment communities and villa societies in Bangalore. Association-approved films, a uniform look on every tower, bulk rates and on-site sample days. Call +91 80883 20993.",
   alternates: { canonical: "/gated-community-window-film-bengaluru" },
-};
+});
 
 export default function GatedCommunityPage() {
   const faqs = [

@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film for Factories & Warehouses in Bangalore | Heat, Safety, Blackout",
   description: "Industrial window film for factories, warehouses and labs in Peenya, Bommasandra, Jigani, Hoskote and Nelamangala. Sun control, safety, blackout and frosted film. Free site survey.",
   alternates: { canonical: "/glass-film-for-factories-warehouses-bengaluru" },
-};
+});
 
 export default function FactoriesWarehousesGlassFilmPage() {
   const faqs = [

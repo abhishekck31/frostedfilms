@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Nano Ceramic Window Film in Bangalore | Clear Heat Rejection Film for Homes & Offices",
   description: "Nano ceramic window film in Bangalore: high heat rejection with a near-clear, non-mirror look and no mobile signal interference. Installed for homes and offices. Free site visit and samples.",
   alternates: { canonical: "/nano-ceramic-window-film-bengaluru" },
-};
+});
 
 export default function NanoCeramicFilmPage() {
   const faqs = [

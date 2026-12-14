@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Radium Sticker Printing in Bangalore | Reflective Stickers, Radium Logos for Bikes & Cars",
   description: "Radium (reflective) sticker printing and cutting in Bangalore: radium logos for bikes and cars, reflective safety signs, number plates graphics, shop and gate signage. Custom designs, fast turnaround.",
   alternates: { canonical: "/radium-sticker-printing-bengaluru" },
-};
+});
 
 export default function RadiumStickerPage() {
   const faqs = [

@@ -9,12 +9,13 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { BUSINESS, SITE_URL, servicePages } from "@/lib/site";
 import { work, workSrc, type WorkCategory } from "@/lib/work";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Our Work: Glass Film Installations in Bengaluru | Photos | FrostedFilms",
   description:
     "Photos of real frosted film, office glass frosting, sun control film, decorative film and printed window graphics installed by FrostedFilms across Bengaluru.",
   alternates: { canonical: "/our-work" },
-};
+});
 
 const sections: { category: WorkCategory; heading: string; intro: string }[] = [
   { category: "Office", heading: "Office Glass Frosting & Branding", intro: "Cabin and partition frosting, line film, logos and custom designs for offices across Bengaluru." },

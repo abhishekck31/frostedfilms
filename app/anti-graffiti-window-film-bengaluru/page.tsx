@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Anti Graffiti Window Film in Bangalore | Scratch & Vandalism Protection for Glass",
   description: "Anti-graffiti and anti-scratch window film in Bangalore for shopfronts, ATMs, bus shelters, lifts and mirrors. Replace the film, not the glass, after vandalism. From ₹120/sq.ft installed.",
   alternates: { canonical: "/anti-graffiti-window-film-bengaluru" },
-};
+});
 
 export default function AntiGraffitiFilmPage() {
   const faqs = [

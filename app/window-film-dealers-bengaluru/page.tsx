@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Window Film Dealers & Installers in Bangalore | Sun Control, Frosted, Decorative",
   description: "Looking for window film dealers in Bangalore? FrostedFilms supplies and installs sun control, frosted, decorative and safety films for homes, offices, builders and interior contractors. Since 2018. Call +91 80883 20993.",
   alternates: { canonical: "/window-film-dealers-bengaluru" },
-};
+});
 
 export default function WindowFilmDealersPage() {
   const faqs = [

@@ -2,13 +2,14 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Bathroom Window Frosted Film in Bangalore | Privacy Glass Film from ₹100/sqft",
   description: "Frosted film for bathroom windows, shower glass and toilet ventilators in Bangalore. Complete privacy that still lets light in, water-resistant. ₹100/sqft installed, usually done in under an hour.",
   alternates: {
     canonical: "/bathroom-window-frosted-film-bengaluru",
   },
-};
+});
 
 export default function BathroomWindowFilmPage() {
   const faqs = [

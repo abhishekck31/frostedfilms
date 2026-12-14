@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "sun-control-film-price-bangalore";
 const title = "Sun Control Film Price per Sq.ft in Bangalore (2026): Full Breakdown";
 const description = "What sun control film really costs per sq.ft in Bangalore in 2026, by film type and window size, plus what pushes the price up and how to avoid overpaying.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

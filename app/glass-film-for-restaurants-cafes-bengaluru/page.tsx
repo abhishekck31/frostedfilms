@@ -2,11 +2,12 @@ import ServiceLayout from "@/components/layout/ServiceLayout";
 import { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+import { withSocial } from "@/lib/seo";
+export const metadata: Metadata = withSocial({
   title: "Glass Film for Restaurants & Cafés in Bangalore | Branding, Privacy & Sun Control",
   description: "Glass film for restaurants, cafés, bars and cloud kitchens in Bangalore: window branding, frosted logos, decorative partitions, sun control for outdoor-facing seating. From ₹100/sq.ft installed.",
   alternates: { canonical: "/glass-film-for-restaurants-cafes-bengaluru" },
-};
+});
 
 export default function RestaurantGlassFilmPage() {
   const faqs = [

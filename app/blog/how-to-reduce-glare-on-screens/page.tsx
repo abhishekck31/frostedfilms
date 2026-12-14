@@ -2,15 +2,16 @@ import { Metadata } from "next";
 import Link from "next/link";
 import BlogLayout from "@/components/layout/BlogLayout";
 
+import { withSocial } from "@/lib/seo";
 const slug = "how-to-reduce-glare-on-screens";
 const title = "How to Reduce Glare on Screens at Home and in the Office";
 const description = "Practical ways to stop window glare on laptops, monitors and TVs: desk placement, blinds, and anti-glare window film. What works in Bangalore homes and offices.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: `${title} | FrostedFilms`,
   description,
   alternates: { canonical: `/blog/${slug}` },
-};
+});
 
 const faqs = [
   {

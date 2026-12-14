@@ -13,6 +13,7 @@ import Schema from "@/components/seo/Schema";
 import { areas, getArea, getNearbyAreas, type Area } from "@/lib/areas";
 import { homeFaqs, homeSection, popularRequests, titleFocus } from "@/lib/area-content";
 import { BUSINESS, SITE_URL, servicePages } from "@/lib/site";
+import { withSocial } from "@/lib/seo";
 
 type Props = { params: { area: string } };
 
@@ -53,11 +54,11 @@ export function generateMetadata({ params }: Props): Metadata {
   const aka = area.aka?.length ? ` (${area.aka[0]})` : "";
   const residential = area.homes.some((h) => h === "apartments" || h === "villas" || h === "houses");
   const extras = residential ? "balcony and bathroom glass film" : "office cabin frosting and shopfront graphics";
-  return {
+  return withSocial({
     title: `Frosted Film & Sun Control Film in ${area.name}, Bangalore | From ₹100/sqft`,
     description: `Window film for ${forWhom} in ${area.name}${aka}, Bengaluru ${area.pincode}: sun control & heat rejection film, frosted privacy film, ${extras}. Free site visit. Call ${BUSINESS.phoneDisplay}.`,
     alternates: { canonical: `/glass-film/${area.slug}` },
-  };
+  });
 }
 
 export default function AreaPage({ params }: Props) {
@@ -135,7 +136,7 @@ export default function AreaPage({ params }: Props) {
             address: { "@type": "PostalAddress", addressLocality: area.name, postalCode: area.pincode, addressRegion: "KA", addressCountry: "IN" },
             ...(area.subAreas?.length ? { containsPlace: area.subAreas.map((s) => ({ "@type": "Place", name: s })) } : {}),
           },
-          offers: { "@type": "Offer", price: "100", priceCurrency: "INR", unitText: "SQFT" },
+          offers: { "@type": "Offer", price: "100", priceCurrency: "INR", availability: "https://schema.org/InStock", priceSpecification: { "@type": "UnitPriceSpecification", price: "100", priceCurrency: "INR", unitCode: "FTK", unitText: "per sq.ft, installed" } },
         }}
       />
       <Schema type="FAQPage" data={faqs} />
